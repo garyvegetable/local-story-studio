@@ -1,0 +1,29 @@
+# Dependencies & local runtimes
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Precompiled native binaries (rebuild locally with assets/b6/studio/build.py)
+assets/b6/studio/bin/*
+!assets/b6/studio/bin/.gitkeep
+
+# Heavy offline audio library & upstream B6 demo media (fetch via ./scripts/fetch-audio-library.sh)
+assets/b-audio-library/audio/
+assets/b6/studio/reference/
+assets/b6/studio/sound/
+
+# Project scratch / duplicated media intermediates (keep final MP4s, PNGs, scripts, JSON & CREDITS.md)
+projects/*/silent*.mp4
+projects/*/mixed*.wav
+projects/*/narration.wav
+projects/*/narration.m4a
+projects/*/tts_lines/
+projects/*/audio/audio/
+projects/*/audio/*.mp3
+projects/*/audio/*.wav
+projects/*/audio/*.ogg
+projects/*/audio/*.flac
+projects/*/audio/evidence/
+projects/*/audio/licenses/

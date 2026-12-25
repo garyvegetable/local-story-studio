@@ -1,0 +1,298 @@
+{
+  "strokes": [
+    {
+      "id": "s1_000",
+      "scene": 1,
+      "gid": "bed",
+      "start": 0.05,
+      "end": 0.4
+    },
+    {
+      "id": "s1_001",
+      "scene": 1,
+      "gid": "bed",
+      "start": 0.43,
+      "end": 0.59
+    },
+    {
+      "id": "s1_002",
+      "scene": 1,
+      "gid": "bed",
+      "start": 0.62,
+      "end": 0.78
+    },
+    {
+      "id": "s1_003",
+      "scene": 1,
+      "gid": "pillow",
+      "start": 0.81,
+      "end": 1.05
+    },
+    {
+      "id": "s1_004",
+      "scene": 1,
+      "gid": "blanket",
+      "start": 1.08,
+      "end": 1.43
+    },
+    {
+      "id": "s1_005",
+      "scene": 1,
+      "gid": "head",
+      "start": 1.46,
+      "end": 1.76
+    },
+    {
+      "id": "s1_006",
+      "scene": 1,
+      "gid": "eyes",
+      "start": 1.79,
+      "end": 1.89
+    },
+    {
+      "id": "s1_007",
+      "scene": 1,
+      "gid": "eyes",
+      "start": 1.92,
+      "end": 2.02
+    },
+    {
+      "id": "s1_008",
+      "scene": 1,
+      "gid": "mouth",
+      "start": 2.05,
+      "end": 2.14
+    },
+    {
+      "id": "s1_009",
+      "scene": 1,
+      "gid": "clock",
+      "start": 2.17,
+      "end": 2.59
+    },
+    {
+      "id": "s1_010",
+      "scene": 1,
+      "gid": "clock_hand",
+      "start": 2.62,
+      "end": 2.78
+    },
+    {
+      "id": "s1_011",
+      "scene": 1,
+      "gid": "clock_hand",
+      "start": 2.81,
+      "end": 2.96
+    },
+    {
+      "id": "s1_012",
+      "scene": 1,
+      "gid": "zap",
+      "start": 2.99,
+      "end": 3.15
+    },
+    {
+      "id": "s1_013",
+      "scene": 1,
+      "gid": "zap",
+      "start": 3.18,
+      "end": 3.34
+    },
+    {
+      "id": "s2_014",
+      "scene": 2,
+      "gid": "box_sleep",
+      "start": 5.152,
+      "end": 5.702
+    },
+    {
+      "id": "s2_015",
+      "scene": 2,
+      "gid": "arrow",
+      "start": 5.732,
+      "end": 6.032
+    },
+    {
+      "id": "s2_016",
+      "scene": 2,
+      "gid": "arrow_tip",
+      "start": 6.062,
+      "end": 6.242
+    },
+    {
+      "id": "s2_017",
+      "scene": 2,
+      "gid": "box_exam",
+      "start": 6.272,
+      "end": 6.852
+    },
+    {
+      "id": "s2_018",
+      "scene": 2,
+      "gid": "exam_line",
+      "start": 6.882,
+      "end": 7.062
+    },
+    {
+      "id": "s2_019",
+      "scene": 2,
+      "gid": "exam_line",
+      "start": 7.092,
+      "end": 7.242
+    },
+    {
+      "id": "s2_020",
+      "scene": 2,
+      "gid": "hero2",
+      "start": 7.272,
+      "end": 7.522
+    },
+    {
+      "id": "s2_021",
+      "scene": 2,
+      "gid": "hero2",
+      "start": 7.552,
+      "end": 7.702
+    },
+    {
+      "id": "s2_022",
+      "scene": 2,
+      "gid": "hero2",
+      "start": 7.732,
+      "end": 7.852
+    },
+    {
+      "id": "s2_023",
+      "scene": 2,
+      "gid": "hero2",
+      "start": 7.882,
+      "end": 8.002
+    },
+    {
+      "id": "s3_024",
+      "scene": 3,
+      "gid": "gauge",
+      "start": 10.462,
+      "end": 10.912
+    },
+    {
+      "id": "s3_025",
+      "scene": 3,
+      "gid": "gauge_base",
+      "start": 10.942,
+      "end": 11.192
+    },
+    {
+      "id": "s3_026",
+      "scene": 3,
+      "gid": "needle",
+      "start": 11.222,
+      "end": 11.442
+    },
+    {
+      "id": "s3_027",
+      "scene": 3,
+      "gid": "needle_hub",
+      "start": 11.472,
+      "end": 11.592
+    },
+    {
+      "id": "s3_028",
+      "scene": 3,
+      "gid": "ekg",
+      "start": 11.622,
+      "end": 12.272
+    },
+    {
+      "id": "s3_029",
+      "scene": 3,
+      "gid": "heart",
+      "start": 12.302,
+      "end": 12.662
+    },
+    {
+      "id": "s4_030",
+      "scene": 4,
+      "gid": "bad_box",
+      "start": 15.636,
+      "end": 16.056
+    },
+    {
+      "id": "s4_031",
+      "scene": 4,
+      "gid": "bad_x",
+      "start": 16.086,
+      "end": 16.266
+    },
+    {
+      "id": "s4_032",
+      "scene": 4,
+      "gid": "bad_x",
+      "start": 16.296,
+      "end": 16.476
+    },
+    {
+      "id": "s4_033",
+      "scene": 4,
+      "gid": "s4_arrow",
+      "start": 16.506,
+      "end": 16.756
+    },
+    {
+      "id": "s4_034",
+      "scene": 4,
+      "gid": "s4_arrow",
+      "start": 16.786,
+      "end": 16.946
+    },
+    {
+      "id": "s4_035",
+      "scene": 4,
+      "gid": "s4_bed",
+      "start": 16.976,
+      "end": 17.256
+    },
+    {
+      "id": "s4_036",
+      "scene": 4,
+      "gid": "s4_blanket",
+      "start": 17.286,
+      "end": 17.586
+    },
+    {
+      "id": "s4_037",
+      "scene": 4,
+      "gid": "s4_head",
+      "start": 17.616,
+      "end": 17.896
+    },
+    {
+      "id": "s4_038",
+      "scene": 4,
+      "gid": "s4_eye",
+      "start": 17.926,
+      "end": 18.006
+    },
+    {
+      "id": "s4_039",
+      "scene": 4,
+      "gid": "s4_eye",
+      "start": 18.036,
+      "end": 18.116
+    },
+    {
+      "id": "s4_040",
+      "scene": 4,
+      "gid": "s4_smile",
+      "start": 18.146,
+      "end": 18.246
+    },
+    {
+      "id": "s4_041",
+      "scene": 4,
+      "gid": "wave",
+      "start": 18.276,
+      "end": 18.656
+    }
+  ]
+}
