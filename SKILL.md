@@ -33,7 +33,7 @@ description: "零 API 成本、中文优先的本地火柴人/白板/像素/CRT/
 - **配音与词级时间戳（双引擎，默认推荐离线 Qwen3-TTS）**：
   - **100% 离线可商用（推荐 · Apache-2.0 / MIT）**：
     - `.venv-tts/bin/python scripts/qwen3-tts-narrate.py script.json out_dir --speaker dylan`
-    - 引擎：`mlx-audio` + `mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit` + `Qwen3-ForcedAligner-0.6B-8bit`（Apple M5 实测 **RTF 0.681**，91 个中文逐字毫秒时间戳，支持 `--instruct` 情绪控制与 `dylan`/`uncle_fu`/`vivian`/`serena` 等 9 个音色；需在非沙盒 Metal GPU 环境下运行）。
+    - 引擎：`mlx-audio` + `Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit`（默认，快，**注意：`0b6` 在 `mlx_audio` 中会静默丢弃 `instruct`**）或 **`Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit`**（真正支持 `instruct`）+ `Qwen3-ForcedAligner-0.6B-8bit`；支持逐句独立种子、`-54 dB` 柔尾裁剪、`--cps-min/--cps-max` 自动语速闸门重试与 `dylan`/`uncle_fu`/`vivian`/`serena`/`sohee` 等 9 个音色；需在非沙盒 Metal GPU 环境下运行。
   - **免下载在线备选（Edge 非官方接口）**：
     - `node scripts/edge-tts-narrate.mjs script.json out_dir`
     - 默认音色：`zh-CN-YunxiNeural`；免 Key 免费，无 SLA 保证，长期商用建议切回上面的 `qwen3-tts-narrate.py`。
@@ -56,6 +56,7 @@ description: "零 API 成本、中文优先的本地火柴人/白板/像素/CRT/
 - `assets/b6/studio/bin/*`（预编译二进制已删，启用 B6 时在本机跑 `.venv/bin/python assets/b6/studio/build.py` 由 `src/stage.cpp` 自编）
 - 原仓 114 份审查/返佣文档与 ~900 MB 演示视频
 
-## 标题框架参考
+## 标题与睡前故事配方参考
 
 - `references/youtube-title-formats.md`（保留的 30 套高点击标题结构）
+- `references/bedtime-story-recipe.md`（儿童睡前故事已实测锁定的黄金语速 `0.80×` 暖毡 EQ、`140 字/分钟`、音色选型、`Meditation Impromptu 01` + `ylmir-rain` 混音及画面暗灯规范）
