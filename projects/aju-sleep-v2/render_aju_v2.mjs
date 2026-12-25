@@ -26,9 +26,19 @@ const byShot = Object.fromEntries(shots.map(s => [s.shot, s]));
 const words = timings.words;
 const captions = timings.captions;
 
+const joined = [];
+const charStarts = [];
+for (const w of words) {
+  const s = w.clean || String(w.word || '');
+  for (let i = 0; i < s.length; i++) {
+    joined.push(s[i]);
+    charStarts.push(w.start + ((w.end - w.start) * i) / Math.max(1, s.length));
+  }
+}
+const fullChars = joined.join('');
 const wordTime = (sub, fb) => {
-  const w = words.find(x => x.word.includes(sub));
-  return w ? w.start : fb;
+  const idx = fullChars.indexOf(sub);
+  return idx >= 0 ? charStarts[idx] : fb;
 };
 
 const T = {

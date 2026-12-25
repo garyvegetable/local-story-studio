@@ -1,6 +1,7 @@
 # Dependencies & local runtimes
 node_modules/
 .venv/
+.venv-tts/
 __pycache__/
 *.pyc
 .DS_Store

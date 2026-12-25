@@ -30,10 +30,13 @@ description: "零 API 成本、中文优先的本地火柴人/白板/像素/CRT/
 ## 默认工具链（中文优先）
 
 - **Python 环境**：使用本目录 `.venv/bin/python`（Python 3.12，避免 Python 3.14 轮子兼容坑）。
-- **配音与词级时间戳**（默认免费）：
-  - `node scripts/edge-tts-narrate.mjs script.json out_dir`
-  - 默认音色：`zh-CN-YunxiNeural`（科普男声）；可选 `zh-CN-XiaoxiaoNeural`（温暖女声）、`zh-CN-YunjianNeural`（沉稳解说）、`en-US-AndrewMultilingualNeural`（英文）。
-  - 注意：`edge-tts` 走微软 Edge 非官方在线接口（免 Key 免费，无 SLA 保证；若用于长期商业矩阵，请预留本地离线 TTS 方案如 Kokoro-82M / 开源中文 TTS + `faster-whisper`）。
+- **配音与词级时间戳（双引擎，默认推荐离线 Qwen3-TTS）**：
+  - **100% 离线可商用（推荐 · Apache-2.0 / MIT）**：
+    - `.venv-tts/bin/python scripts/qwen3-tts-narrate.py script.json out_dir --speaker dylan`
+    - 引擎：`mlx-audio` + `mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit` + `Qwen3-ForcedAligner-0.6B-8bit`（Apple M5 实测 **RTF 0.681**，91 个中文逐字毫秒时间戳，支持 `--instruct` 情绪控制与 `dylan`/`uncle_fu`/`vivian`/`serena` 等 9 个音色；需在非沙盒 Metal GPU 环境下运行）。
+  - **免下载在线备选（Edge 非官方接口）**：
+    - `node scripts/edge-tts-narrate.mjs script.json out_dir`
+    - 默认音色：`zh-CN-YunxiNeural`；免 Key 免费，无 SLA 保证，长期商用建议切回上面的 `qwen3-tts-narrate.py`。
 - **中文字体**：调用 `cjk_fonts.py`（`hand`=翩翩体 `HanziPen SC`、`marker`=手札体 `Hannotate SC`、`round`=圆体 `Yuanti SC`、`sans`=苹方 `PingFang SC`）。内置 `assets/fonts/*.ttf` 仅为拉丁/西里尔/越南文 OFL 字体，**不含中文**。
 - **离线音效与 BGM**：`assets/b-audio-library/`（774 个音效/转场 + 31 首 BGM + 85 个 stinger）。
   - 检索与导出：`node scripts/audio-library.mjs recommend --style B9 --beat diagram --limit 5`、`export --ids ... --out <project>/audio`

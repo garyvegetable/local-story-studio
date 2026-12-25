@@ -11,9 +11,19 @@ const byShot = Object.fromEntries(timings.shots.map(s => [s.shot, s]));
 const words = timings.words;
 
 // Lookup exact spoken word timestamp (single timeline contract!)
+const joined = [];
+const charStarts = [];
+for (const w of words) {
+  const s = w.clean || String(w.word || '');
+  for (let i = 0; i < s.length; i++) {
+    joined.push(s[i]);
+    charStarts.push(w.start + ((w.end - w.start) * i) / Math.max(1, s.length));
+  }
+}
+const fullChars = joined.join('');
 const wordTime = (substr, fallback) => {
-  const hit = words.find(w => w.word.includes(substr));
-  return hit ? hit.start : fallback;
+  const idx = fullChars.indexOf(substr);
+  return idx >= 0 ? charStarts[idx] : fallback;
 };
 
 const tClock = wordTime('十一点', byShot[1].start + 0.67);
