@@ -1,0 +1,1218 @@
+{
+  "title": "晚安，桃子妹妹和花花",
+  "character_dir": "../../characters/huahua",
+  "audio_path": "mixed_5min.wav",
+  "timings_path": "timings.json",
+  "audio_offset": 0.0,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "transition_sec": 0.3,
+  "dim_start_sec": 253.23,
+  "dim_max": 0.34,
+  "captions": [
+    {
+      "start": 1.4,
+      "end": 11.41,
+      "text": "天慢慢黑下来啦，桃子妹妹，窗外的小风也停下来休息了。",
+      "shot": 1
+    },
+    {
+      "start": 12.08,
+      "end": 22.102,
+      "text": "你把香香的小被子拉到下巴边，怀里紧紧抱着毛绒绒的灰色小花猫花花。",
+      "shot": 1
+    },
+    {
+      "start": 22.772,
+      "end": 38.885,
+      "text": "月光悄悄爬上拱形的小窗户，花花轻手轻脚踮起软软的小肉垫，转头朝你温柔地挥了挥手。",
+      "shot": 1
+    },
+    {
+      "start": 39.555,
+      "end": 49.881,
+      "text": "今晚花花有一个温暖的小任务，要把四颗迷路的小星星，一颗一颗送回睡觉的地方。",
+      "shot": 1
+    },
+    {
+      "start": 50.551,
+      "end": 62.677,
+      "text": "花花坐进挂着暖黄星灯的木头月亮船，轻轻一划，飘进了一片紫蓝色的云朵海。",
+      "shot": 2
+    },
+    {
+      "start": 63.347,
+      "end": 75.971,
+      "text": "一朵胖乎乎的小云朵闭着眼睛，软绵绵地浮在月光里，悄悄打了个大哈欠。",
+      "shot": 2
+    },
+    {
+      "start": 76.641,
+      "end": 87.169,
+      "text": "花花俯下身子，把第一颗小星星，轻轻放在了小云朵软软的头顶上。",
+      "shot": 2
+    },
+    {
+      "start": 87.839,
+      "end": 99.067,
+      "text": "暖黄的星光一下子裹住了它，小云朵变得像刚晒过太阳的大棉花糖。",
+      "shot": 2
+    },
+    {
+      "start": 99.737,
+      "end": 108.047,
+      "text": "晚安啦，小云朵，小星星陪着你，慢慢闭上眼，呼——",
+      "shot": 2
+    },
+    {
+      "start": 109.067,
+      "end": 117.971,
+      "text": "告别了小云朵，花花沿着软软的草地小路，来到安静的月光花园。",
+      "shot": 3
+    },
+    {
+      "start": 118.741,
+      "end": 130.872,
+      "text": "绿绿的大树在夜风里轻轻晃动，远处山坡上的小木屋亮着一扇暖黄色的窗。",
+      "shot": 3
+    },
+    {
+      "start": 131.642,
+      "end": 144.469,
+      "text": "一只穿着浅紫色睡衣的小兔子，抱紧粉粉的软抱枕，靠在花园边直打盹。",
+      "shot": 3
+    },
+    {
+      "start": 145.239,
+      "end": 156.359,
+      "text": "花花把第二颗小星星放在小提灯旁，像一盏安心的小夜灯，挥手和小兔子道别。",
+      "shot": 3
+    },
+    {
+      "start": 157.129,
+      "end": 165.256,
+      "text": "晚安啦，小兔子，小星星陪着你，慢慢闭上眼，呼——",
+      "shot": 3
+    },
+    {
+      "start": 166.476,
+      "end": 178.203,
+      "text": "继续往前走呀，穿过垂柳轻轻摇曳的小岸边，花花来到了一片静静的月光荷塘。",
+      "shot": 4
+    },
+    {
+      "start": 178.973,
+      "end": 189.399,
+      "text": "圆圆的月亮倒映在水面上，几朵粉嫩的荷花也合拢花瓣准备睡着了。",
+      "shot": 4
+    },
+    {
+      "start": 190.169,
+      "end": 202.27,
+      "text": "大大的荷叶上坐着一只绿绿的小青蛙，眯起眼睛微笑着，一动也不想动。",
+      "shot": 4
+    },
+    {
+      "start": 203.04,
+      "end": 217.356,
+      "text": "花花轻轻伏在木板小岸边，放飞第三颗小星星，陪萤火虫一起照亮温柔的荷塘。",
+      "shot": 4
+    },
+    {
+      "start": 218.126,
+      "end": 228.047,
+      "text": "晚安啦，小青蛙，小星星陪着你，慢慢闭上眼，呼——",
+      "shot": 4
+    },
+    {
+      "start": 229.267,
+      "end": 238.291,
+      "text": "现在，花花怀里只剩下最后一颗，最暖最温柔的小星星啦。",
+      "shot": 5
+    },
+    {
+      "start": 239.261,
+      "end": 250.874,
+      "text": "月亮船顺着亮晶晶的星河慢慢飘回来，轻轻停在安静的卧室小窗前。",
+      "shot": 5
+    },
+    {
+      "start": 251.844,
+      "end": 262.149,
+      "text": "花花捧着暖暖的星光，悄悄穿过飘动的白纱窗帘，回到你的小床边。",
+      "shot": 5
+    },
+    {
+      "start": 263.119,
+      "end": 275.032,
+      "text": "床头柜上的小提灯亮着柔柔的黄光，花花把最后一颗小星星安安静静放进你的枕头边。",
+      "shot": 6
+    },
+    {
+      "start": 276.202,
+      "end": 290.116,
+      "text": "现在，桃子妹妹的小脚丫暖暖的，小手轻轻松开，小肚子像小波浪一样慢慢一起一伏。",
+      "shot": 6
+    },
+    {
+      "start": 291.286,
+      "end": 303.117,
+      "text": "花花也轻轻蜷起灰灰的小身子，露出软软的粉色肉垫，暖暖地贴在你的手边。",
+      "shot": 6
+    },
+    {
+      "start": 304.287,
+      "end": 312.218,
+      "text": "晚安啦，花花，小星星陪着你，慢慢闭上眼，呼——",
+      "shot": 7,
+      "noCaption": true
+    },
+    {
+      "start": 314.088,
+      "end": 319.729,
+      "text": "晚安啦，桃子妹妹，做个香香甜甜的好梦吧。",
+      "shot": 7,
+      "noCaption": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 22.437,
+      "scene": {
+        "theme": "cozy_bedroom",
+        "seed": 42
+      },
+      "actor_mode": "standing",
+      "action": "rest",
+      "framing": {
+        "size0": 755,
+        "size1": 790,
+        "cx0": 725,
+        "cx1": 725,
+        "foot_y": 922,
+        "foot_frac": 0.935,
+        "pan_x0": -20,
+        "pan_x1": 16,
+        "shadow": true
+      },
+      "head_turns": [
+        {
+          "t": 0.0,
+          "view": "front"
+        },
+        {
+          "t": 11.67,
+          "view": "34_L"
+        }
+      ],
+      "eye_beats": [
+        {
+          "t": 0.0,
+          "eye": "open"
+        },
+        {
+          "t": 7.63,
+          "eye": "happy"
+        },
+        {
+          "t": 7.79,
+          "eye": "open"
+        },
+        {
+          "t": 15.26,
+          "eye": "happy"
+        },
+        {
+          "t": 15.42,
+          "eye": "open"
+        },
+        {
+          "t": 18.4,
+          "eye": "happy"
+        }
+      ],
+      "props": [
+        {
+          "kind": "bedside_pillow",
+          "layer": "back",
+          "x": 1520,
+          "y": 815,
+          "scale": 1.12,
+          "bob_amp": 0.0
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x": 295,
+          "y": 310,
+          "scale": 0.34,
+          "phase": 0.0
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x": 385,
+          "y": 425,
+          "scale": 0.3,
+          "phase": 1.3
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x": 515,
+          "y": 325,
+          "scale": 0.32,
+          "phase": 2.4
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x": 565,
+          "y": 445,
+          "scale": 0.28,
+          "phase": 3.7
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 22.437,
+      "end": 50.216,
+      "scene": {
+        "theme": "cozy_bedroom",
+        "seed": 42
+      },
+      "actor_mode": "standing",
+      "action": "wave_right_to_both",
+      "framing": {
+        "size0": 780,
+        "size1": 825,
+        "cx0": 735,
+        "cx1": 735,
+        "foot_y": 925,
+        "foot_frac": 0.935,
+        "pan_x0": 16,
+        "pan_x1": -16,
+        "shadow": true
+      },
+      "head_turns": [
+        {
+          "t": 0.0,
+          "view": "34_L"
+        },
+        {
+          "t": 12.5,
+          "view": "front"
+        }
+      ],
+      "eye_beats": [
+        {
+          "t": 0.0,
+          "eye": "open"
+        },
+        {
+          "t": 9.44,
+          "eye": "happy"
+        },
+        {
+          "t": 9.6,
+          "eye": "open"
+        },
+        {
+          "t": 18.89,
+          "eye": "happy"
+        },
+        {
+          "t": 19.05,
+          "eye": "open"
+        },
+        {
+          "t": 22.78,
+          "eye": "happy"
+        }
+      ],
+      "props": [
+        {
+          "kind": "bedside_pillow",
+          "layer": "back",
+          "x": 1525,
+          "y": 818,
+          "scale": 1.12,
+          "bob_amp": 0.0
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x0": 410,
+          "y0": 290,
+          "x1": 1075,
+          "y1": 345,
+          "arc_y": 140,
+          "move_start": 1.5,
+          "move_end": 16.111819999999998,
+          "scale": 0.56,
+          "phase": 0.2
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x0": 350,
+          "y0": 330,
+          "x1": 1195,
+          "y1": 405,
+          "arc_y": 150,
+          "move_start": 2.8,
+          "move_end": 18.33414,
+          "scale": 0.48,
+          "phase": 1.4
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x0": 480,
+          "y0": 270,
+          "x1": 1315,
+          "y1": 475,
+          "arc_y": 130,
+          "move_start": 4.2,
+          "move_end": 20.55646,
+          "scale": 0.44,
+          "phase": 2.6
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x0": 520,
+          "y0": 370,
+          "x1": 1145,
+          "y1": 525,
+          "arc_y": 115,
+          "move_start": 5.5,
+          "move_end": 22.223200000000002,
+          "scale": 0.42,
+          "phase": 3.8
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 50.216,
+      "end": 87.504,
+      "scene": {
+        "theme": "cloud_sea",
+        "seed": 108,
+        "palette": {
+          "include_boat": false
+        }
+      },
+      "actor_mode": "standing",
+      "action": "wave_right",
+      "framing": {
+        "size0": 715,
+        "size1": 745,
+        "cx0": 555,
+        "cx1": 585,
+        "foot_y": 858,
+        "foot_frac": 0.935,
+        "pan_x0": -28,
+        "pan_x1": 28,
+        "shadow": false
+      },
+      "head_turns": [
+        {
+          "t": 0.0,
+          "view": "34_R"
+        },
+        {
+          "t": 23.12,
+          "view": "front"
+        }
+      ],
+      "eye_beats": [
+        {
+          "t": 0.0,
+          "eye": "open"
+        },
+        {
+          "t": 12.68,
+          "eye": "happy"
+        },
+        {
+          "t": 12.84,
+          "eye": "open"
+        },
+        {
+          "t": 25.36,
+          "eye": "happy"
+        },
+        {
+          "t": 25.52,
+          "eye": "open"
+        }
+      ],
+      "props": [
+        {
+          "kind": "moon_boat",
+          "layer": "back",
+          "x0": 540,
+          "y0": 818,
+          "x1": 570,
+          "y1": 818,
+          "move_start": 0.0,
+          "move_end": 37.288000000000004,
+          "scale": 0.86,
+          "bob_amp": 4.0,
+          "bob_freq": 1.1
+        },
+        {
+          "kind": "sleepy_cloud",
+          "layer": "back",
+          "variant": "yawn",
+          "lit_after": 25.36,
+          "x": 1390,
+          "y": 595,
+          "scale": 1.08,
+          "bob_amp": 9.0,
+          "bob_freq": 1.2
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x0": 735,
+          "y0": 565,
+          "x1": 1390,
+          "y1": 405,
+          "arc_y": 145,
+          "move_start": 13.42,
+          "move_end": 26.1,
+          "scale": 0.88,
+          "phase": 0.5
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 87.504,
+      "end": 108.557,
+      "scene": {
+        "theme": "cloud_sea",
+        "seed": 108,
+        "palette": {
+          "include_boat": false
+        }
+      },
+      "actor_mode": "standing",
+      "action": "cradle_cozy",
+      "framing": {
+        "size0": 760,
+        "size1": 795,
+        "cx0": 595,
+        "cx1": 610,
+        "foot_y": 866,
+        "foot_frac": 0.935,
+        "pan_x0": 16,
+        "pan_x1": -16,
+        "bg_zoom0": 1.1,
+        "bg_zoom1": 1.16,
+        "zoom_anchor_y": 0.32,
+        "shadow": false
+      },
+      "head_turns": [
+        {
+          "t": 0.0,
+          "view": "34_R"
+        },
+        {
+          "t": 9.68,
+          "view": "front"
+        }
+      ],
+      "eye_beats": [
+        {
+          "t": 0.0,
+          "eye": "open"
+        },
+        {
+          "t": 7.16,
+          "eye": "happy"
+        },
+        {
+          "t": 7.32,
+          "eye": "open"
+        },
+        {
+          "t": 14.32,
+          "eye": "happy"
+        },
+        {
+          "t": 14.48,
+          "eye": "open"
+        },
+        {
+          "t": 11.79,
+          "eye": "sleepy"
+        },
+        {
+          "t": 17.68,
+          "eye": "happy"
+        }
+      ],
+      "props": [
+        {
+          "kind": "moon_boat",
+          "layer": "back",
+          "x0": 580,
+          "y0": 822,
+          "x1": 595,
+          "y1": 822,
+          "move_start": 0.0,
+          "move_end": 21.052999999999997,
+          "scale": 0.9,
+          "bob_amp": 4.0,
+          "bob_freq": 1.0
+        },
+        {
+          "kind": "sleepy_cloud",
+          "layer": "back",
+          "variant": "lit",
+          "x": 1395,
+          "y": 575,
+          "scale": 1.18,
+          "bob_amp": 7.0,
+          "bob_freq": 1.1
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x": 1395,
+          "y": 372,
+          "scale": 0.96,
+          "bob_amp": 7.0,
+          "bob_freq": 1.1,
+          "phase": 0.5
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "start": 108.557,
+      "end": 144.854,
+      "scene": {
+        "theme": "moonlit_garden",
+        "seed": 77
+      },
+      "actor_mode": "standing",
+      "action": "wave_right",
+      "framing": {
+        "size0": 745,
+        "size1": 780,
+        "cx0": 635,
+        "cx1": 650,
+        "foot_y": 924,
+        "foot_frac": 0.935,
+        "pan_x0": -24,
+        "pan_x1": 24,
+        "shadow": true
+      },
+      "head_turns": [
+        {
+          "t": 0.0,
+          "view": "34_R"
+        },
+        {
+          "t": 21.05,
+          "view": "front"
+        }
+      ],
+      "eye_beats": [
+        {
+          "t": 0.0,
+          "eye": "open"
+        },
+        {
+          "t": 12.34,
+          "eye": "happy"
+        },
+        {
+          "t": 12.5,
+          "eye": "open"
+        },
+        {
+          "t": 24.68,
+          "eye": "happy"
+        },
+        {
+          "t": 24.84,
+          "eye": "open"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sleepy_bunny",
+          "layer": "back",
+          "x": 1465,
+          "y": 655,
+          "scale": 1.02,
+          "bob_amp": 0.0
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x0": 820,
+          "y0": 585,
+          "x1": 1155,
+          "y1": 835,
+          "arc_y": 145,
+          "move_start": 15.24,
+          "move_end": 27.59,
+          "scale": 0.8,
+          "phase": 1.0
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "start": 144.854,
+      "end": 165.866,
+      "scene": {
+        "theme": "moonlit_garden",
+        "seed": 77
+      },
+      "actor_mode": "standing",
+      "action": "cradle_cozy",
+      "framing": {
+        "size0": 820,
+        "size1": 860,
+        "cx0": 655,
+        "cx1": 655,
+        "foot_y": 935,
+        "foot_frac": 0.935,
+        "pan_x0": 16,
+        "pan_x1": -16,
+        "bg_zoom0": 1.08,
+        "bg_zoom1": 1.14,
+        "zoom_anchor_y": 0.45,
+        "shadow": true
+      },
+      "head_turns": [
+        {
+          "t": 0.0,
+          "view": "34_R"
+        },
+        {
+          "t": 9.67,
+          "view": "front"
+        }
+      ],
+      "eye_beats": [
+        {
+          "t": 0.0,
+          "eye": "open"
+        },
+        {
+          "t": 7.14,
+          "eye": "happy"
+        },
+        {
+          "t": 7.3,
+          "eye": "open"
+        },
+        {
+          "t": 14.29,
+          "eye": "happy"
+        },
+        {
+          "t": 14.45,
+          "eye": "open"
+        },
+        {
+          "t": 11.77,
+          "eye": "sleepy"
+        },
+        {
+          "t": 17.65,
+          "eye": "happy"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sleepy_bunny",
+          "layer": "back",
+          "x": 1465,
+          "y": 645,
+          "scale": 1.08,
+          "bob_amp": 0.0
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x": 1145,
+          "y": 832,
+          "scale": 0.86,
+          "bob_amp": 4.0,
+          "bob_freq": 1.2,
+          "phase": 1.0
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "start": 165.866,
+      "end": 202.655,
+      "scene": {
+        "theme": "lotus_pond",
+        "seed": 314
+      },
+      "actor_mode": "standing",
+      "action": "wave_right",
+      "framing": {
+        "size0": 755,
+        "size1": 790,
+        "cx0": 625,
+        "cx1": 640,
+        "foot_y": 932,
+        "foot_frac": 0.935,
+        "pan_x0": -24,
+        "pan_x1": 24,
+        "shadow": true
+      },
+      "head_turns": [
+        {
+          "t": 0.0,
+          "view": "34_R"
+        },
+        {
+          "t": 22.07,
+          "view": "front"
+        }
+      ],
+      "eye_beats": [
+        {
+          "t": 0.0,
+          "eye": "open"
+        },
+        {
+          "t": 12.51,
+          "eye": "happy"
+        },
+        {
+          "t": 12.67,
+          "eye": "open"
+        },
+        {
+          "t": 25.02,
+          "eye": "happy"
+        },
+        {
+          "t": 25.18,
+          "eye": "open"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sleepy_frog",
+          "layer": "back",
+          "x": 1360,
+          "y": 738,
+          "scale": 1.08,
+          "bob_amp": 3.0,
+          "bob_freq": 1.2
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x0": 815,
+          "y0": 580,
+          "x1": 1360,
+          "y1": 510,
+          "arc_y": 135,
+          "move_start": 15.45,
+          "move_end": 28.7,
+          "scale": 0.86,
+          "phase": 2.1
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "start": 202.655,
+      "end": 228.657,
+      "scene": {
+        "theme": "lotus_pond",
+        "seed": 314
+      },
+      "actor_mode": "standing",
+      "action": "cradle_cozy",
+      "framing": {
+        "size0": 815,
+        "size1": 855,
+        "cx0": 640,
+        "cx1": 640,
+        "foot_y": 938,
+        "foot_frac": 0.935,
+        "pan_x0": 14,
+        "pan_x1": -14,
+        "bg_zoom0": 1.06,
+        "bg_zoom1": 1.12,
+        "zoom_anchor_y": 0.46,
+        "shadow": true
+      },
+      "head_turns": [
+        {
+          "t": 0.0,
+          "view": "34_R"
+        },
+        {
+          "t": 11.7,
+          "view": "front"
+        }
+      ],
+      "eye_beats": [
+        {
+          "t": 0.0,
+          "eye": "open"
+        },
+        {
+          "t": 8.84,
+          "eye": "happy"
+        },
+        {
+          "t": 9.0,
+          "eye": "open"
+        },
+        {
+          "t": 17.68,
+          "eye": "happy"
+        },
+        {
+          "t": 17.84,
+          "eye": "open"
+        },
+        {
+          "t": 14.56,
+          "eye": "sleepy"
+        },
+        {
+          "t": 21.84,
+          "eye": "happy"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sleepy_frog",
+          "layer": "back",
+          "x": 1370,
+          "y": 745,
+          "scale": 1.14,
+          "bob_amp": 3.0,
+          "bob_freq": 1.2
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x": 1370,
+          "y": 500,
+          "scale": 0.94,
+          "bob_amp": 7.0,
+          "bob_freq": 1.4,
+          "phase": 2.1
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "start": 228.657,
+      "end": 262.634,
+      "scene": {
+        "theme": "cloud_sea",
+        "seed": 209,
+        "palette": {
+          "include_boat": false
+        }
+      },
+      "actor_mode": "prone",
+      "action": "talk_cozy",
+      "framing": {
+        "size0": 775,
+        "size1": 810,
+        "cx0": 785,
+        "cx1": 995,
+        "foot_y": 908,
+        "foot_frac": 0.86,
+        "pan_x0": 30,
+        "pan_x1": -30,
+        "shadow": false
+      },
+      "head_turns": [
+        {
+          "t": 0.0,
+          "view": "front"
+        }
+      ],
+      "eye_beats": [
+        {
+          "t": 0.0,
+          "eye": "open"
+        },
+        {
+          "t": 11.55,
+          "eye": "happy"
+        },
+        {
+          "t": 11.71,
+          "eye": "open"
+        },
+        {
+          "t": 23.1,
+          "eye": "happy"
+        },
+        {
+          "t": 23.26,
+          "eye": "open"
+        },
+        {
+          "t": 19.03,
+          "eye": "sleepy"
+        },
+        {
+          "t": 28.54,
+          "eye": "happy"
+        }
+      ],
+      "props": [
+        {
+          "kind": "moon_boat",
+          "layer": "back",
+          "x0": 770,
+          "y0": 820,
+          "x1": 980,
+          "y1": 820,
+          "move_start": 0.0,
+          "move_end": 33.977000000000004,
+          "scale": 0.9,
+          "bob_amp": 5.0,
+          "bob_freq": 1.0
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x0": 1185,
+          "y0": 540,
+          "x1": 1395,
+          "y1": 515,
+          "arc_y": 28,
+          "move_start": 0.0,
+          "move_end": 33.977000000000004,
+          "scale": 1.02,
+          "bob_amp": 7.0,
+          "phase": 0.8
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "start": 262.634,
+      "end": 290.701,
+      "scene": {
+        "theme": "cozy_bedroom",
+        "seed": 88
+      },
+      "actor_mode": "standing",
+      "action": "cradle_cozy",
+      "framing": {
+        "size0": 820,
+        "size1": 860,
+        "cx0": 690,
+        "cx1": 690,
+        "foot_y": 932,
+        "foot_frac": 0.935,
+        "pan_x0": -16,
+        "pan_x1": 16,
+        "bg_zoom0": 1.06,
+        "bg_zoom1": 1.12,
+        "zoom_anchor_y": 0.44,
+        "shadow": true
+      },
+      "head_turns": [
+        {
+          "t": 0.0,
+          "view": "34_R"
+        },
+        {
+          "t": 14.03,
+          "view": "front"
+        }
+      ],
+      "eye_beats": [
+        {
+          "t": 0.0,
+          "eye": "open"
+        },
+        {
+          "t": 9.54,
+          "eye": "happy"
+        },
+        {
+          "t": 9.7,
+          "eye": "open"
+        },
+        {
+          "t": 19.09,
+          "eye": "happy"
+        },
+        {
+          "t": 19.25,
+          "eye": "open"
+        },
+        {
+          "t": 15.72,
+          "eye": "sleepy"
+        },
+        {
+          "t": 23.58,
+          "eye": "happy"
+        }
+      ],
+      "props": [
+        {
+          "kind": "bedside_pillow",
+          "layer": "back",
+          "x": 1505,
+          "y": 805,
+          "scale": 1.15,
+          "bob_amp": 0.0
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x0": 850,
+          "y0": 635,
+          "x1": 1335,
+          "y1": 665,
+          "arc_y": 105,
+          "move_start": 3.37,
+          "move_end": 15.72,
+          "scale": 0.9,
+          "phase": 0.4
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "start": 290.701,
+      "end": 303.702,
+      "scene": {
+        "theme": "cozy_bedroom",
+        "seed": 88
+      },
+      "actor_mode": "prone",
+      "action": "talk_cozy",
+      "framing": {
+        "size0": 830,
+        "size1": 865,
+        "cx0": 800,
+        "cx1": 835,
+        "foot_y": 946,
+        "foot_frac": 0.86,
+        "pan_x0": -14,
+        "pan_x1": 14,
+        "shadow": true
+      },
+      "head_turns": [
+        {
+          "t": 0.0,
+          "view": "front"
+        }
+      ],
+      "eye_beats": [
+        {
+          "t": 0.0,
+          "eye": "sleepy"
+        },
+        {
+          "t": 8.45,
+          "eye": "happy"
+        }
+      ],
+      "props": [
+        {
+          "kind": "bedside_pillow",
+          "layer": "back",
+          "x": 1510,
+          "y": 812,
+          "scale": 1.15,
+          "bob_amp": 0.0
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x": 1320,
+          "y": 672,
+          "scale": 0.86,
+          "bob_amp": 5.0,
+          "phase": 0.4
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "start": 303.702,
+      "end": 328.229,
+      "scene": {
+        "theme": "cozy_bedroom",
+        "seed": 88
+      },
+      "actor_mode": "sleeping",
+      "action": "deep_sleep",
+      "framing": {
+        "size0": 875,
+        "size1": 925,
+        "cx0": 920,
+        "cx1": 935,
+        "foot_y": 950,
+        "foot_frac": 0.82,
+        "pan_x0": -12,
+        "pan_x1": 12,
+        "bg_zoom0": 1.04,
+        "bg_zoom1": 1.1,
+        "zoom_anchor_y": 0.44,
+        "shadow": true
+      },
+      "head_turns": [
+        {
+          "t": 0.0,
+          "view": "front"
+        }
+      ],
+      "eye_beats": [
+        {
+          "t": 0.0,
+          "eye": "happy"
+        }
+      ],
+      "props": [
+        {
+          "kind": "bedside_pillow",
+          "layer": "back",
+          "x": 1520,
+          "y": 818,
+          "scale": 1.16,
+          "bob_amp": 0.0
+        },
+        {
+          "kind": "glowing_star",
+          "layer": "front",
+          "x": 1285,
+          "y": 680,
+          "scale": 0.84,
+          "bob_amp": 4.0,
+          "bob_freq": 1.0,
+          "phase": 0.4
+        }
+      ]
+    }
+  ]
+}

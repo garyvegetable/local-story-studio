@@ -1,49 +1,51 @@
-# Stickman Free Studio（阿橘 IP · 零付费 API 中文动画工坊）
+# Local Story Studio（零付费 API 本地中文动画与绘本工坊）
 
-> **0 付费生图 API · 0 视频模型账单 · 0 赞助商引导**  
-> 基于 [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director)（MIT）剥离重构的轻量化本地动画工坊：保留纯代码渲染核心与中文字体/混音管线，新增原创参数化 IP 角色 **「阿橘 · A-Ju」** 与 Skia 2D 动画管线，开箱即用生成 **1080p 中文配音 + 逐字高亮字幕 + 侧链闪避混音** 短视频。
+> **0 付费生图 API · 0 视频模型账单 · 0 订阅锁定 · 100% 本机可复现**  
+> 一套面向中文创作者的本地 1080p 动画工坊，共享离线 **Qwen3-TTS 1.7B + ForcedAligner（MLX）** 配音对齐管线、睡前暖毡音频配方与中文字体/混音工具，内置**三大不同用途的成熟动画引擎路线**，开箱即用。
 
-![阿橘解说 16:9 封面](projects/aju-sleep-v2/cover_aju_1080p.png)
+![花花 5 分钟晚安动画 12 镜终审总览](projects/huahua-studio/episodes/goodnight-taozi-5min/final_5min_qc_sheet.png)
 
-## 原创 IP：「阿橘 · A-Ju」
+---
 
-摆脱单线火柴人，全部由 [`assets/ip/a_ju.mjs`](assets/ip/a_ju.mjs) 在 `@napi-rs/canvas`（Skia 2D）中纯代码绘制——**零生图 API、无限分辨率、角色零漂移**：
+## 三大零成本动画路线（按用途选用）
 
-- **标志轮廓**：焦糖橘罗纹针织冷帽（物理晃动毛球 + 缺口猫耳）、琥珀金圆框大眼镜（支持红光警报雷达反射）、鼠尾草绿连帽衫 + 金扣抽绳、暖棕墨线 + 三阶赛璐璐体积光影。
-- **动态表演**：7 套表情预设（`awake` / `sleepy` / `panic` / `thinking` / `calm` / `sleeping` / `happy`）、5 套站姿、周期性眨眼包络、30fps 音频 RMS 口型驱动、凹陷软枕头专属卧床绑定 `drawAJuInBed`。
+| 路线 | 代表作品 / 目录 | 渲染架构 | 最适合的场景 | 关键亮点 |
+| :--- | :--- | :--- | :--- | :--- |
+| **① 阿橘矢量骨骼引擎** | [`assets/ip/a_ju.mjs`](assets/ip/a_ju.mjs)<br>[`projects/aju-sleep-v2/`](projects/aju-sleep-v2/) | Node `@napi-rs/canvas` (Skia 2D) | 知识科普、职场心理、商业解说、高频日更 | 纯代码矢量角色零漂移、7 表情 + 5 站姿、真实词级逐字金色高亮、`-16.4 LUFS` 侧链闪避 |
+| **② 绘本插画电影流** | [`projects/star-postman-5min/`](projects/star-postman-5min/) | 16:9 绘本底图 + `@napi-rs/canvas` 2.5D 动效 | 高审美儿童绘本、情绪短片、极简催眠视频 | 柔和 Ken Burns 运镜、星尘/萤火虫、最后 95s 渐变暗灯、无字幕睡前尾声 |
+| **③ 花花 2D 水彩骨骼 + 程序化场景引擎** | [`projects/huahua-studio/`](projects/huahua-studio/) | Python 2D ARAP 网格变形 + `resvg_py` 程序化水彩场景 | 带真实中文口型、肢体表演、多场景复用的系列 IP 动画 | 64 件分层水彩资产包（`0.00px` 肚子牵连、`0.17px` 趴卧锁脸）、8 口型中文强制对齐、4 套参数化水彩背景 + 可复用故事配角、`story_runner.py` 6 秒极速预览 & 多核并行渲染 |
 
-![阿橘 IP 设定卡](projects/aju-sleep-v2/aju_model_sheet.png)
+---
 
-## v1 火柴人 vs v2 原创 IP 实测对比
+## 路线 ③ 亮点：花花 2D 水彩骨骼 + 程序化场景引擎（`projects/huahua-studio/`）
 
-| 维度 | v1 白板火柴人（`zh-mvp-demo`） | v2 阿橘 IP（`aju-sleep-v2`） |
-| :--- | :--- | :--- |
-| 渲染引擎 | Python PIL 单笔白板 (`b9_sketch_kit.py`) | Node `@napi-rs/canvas` (Skia 2D) |
-| 成品视频 | [zh_mvp_b9_1080p.mp4](projects/zh-mvp-demo/zh_mvp_b9_1080p.mp4)（0.85 MB） | [aju_sleep_v2_1080p.mp4](projects/aju-sleep-v2/aju_sleep_v2_1080p.mp4)（11.28 MB） |
-| 画质与音质 | 1920×1080 · 30 fps · 固定 BGM 增益 | 1920×1080 · 30 fps · 侧链闪避 `-16.4 LUFS` / `-1.5 dBFS` / `48 kHz` |
-| 字幕 | 底部静态手写体 | 磨砂胶囊 + **53 个真实中文词级时间戳金色逐字高亮** |
-| API 成本 | **$0.00** | **$0.00** |
+- **原创水彩 IP「花花 · HuaHua」资产包**（[`characters/huahua/manifest.json`](projects/huahua-studio/characters/huahua/manifest.json)）：64 张分层透明 PNG，涵盖站姿分体（无臂躯干 + 正/背掌双臂 + 正面 / 左 3/4 / 右 3/4 头部）、趴卧、蜷睡三态与 4 眼型 × 8 中文口型。
+- **程序化水彩绘本舞台**（[`engine/watercolor_stage.py`](projects/huahua-studio/engine/watercolor_stage.py) + [`engine/story_props.py`](projects/huahua-studio/engine/story_props.py)）：零一次性 AI 底图，基于冷压 300gsm 水彩纸肌理、湿边颜料沉淀与 4 平面 2.5D 视差，内置 `cozy_bedroom` / `moonlit_garden` / `cloud_sea` / `lotus_pond` 四套主题与可复用配角道具（小云朵、门廊小兔子、荷叶小青蛙、月亮船、飞行星光），换 `seed` 即可为新故事无限生成新画面。
+- **声明式 JSON 分镜与多核并行渲染**（[`story_runner.py`](projects/huahua-studio/story_runner.py)）：
+  - 精选 4 场景 1080p 有声演示样片：[huahua_phase3_demo_1080p.mp4](projects/huahua-studio/huahua_phase3_demo_1080p.mp4)（`5.95 MB`）
+  - 5 分钟完整剧集剧本、分镜 JSON 与终审拼图：[`episodes/goodnight-taozi-5min/`](projects/huahua-studio/episodes/goodnight-taozi-5min/)（长成片未入库，本地可一键重建）
 
-| 深夜卧室（23:59 翻表） | 羊皮纸 KPI 考核（印章撞击） |
+![花花四套程序化水彩背景融合验收](projects/huahua-studio/phase3_backgrounds_proof.png)
+
+---
+
+## 路线 ① & ② 视觉一览
+
+| 路线 ①：阿橘 IP 科普解说（[成片 11.3 MB](projects/aju-sleep-v2/aju_sleep_v2_1080p.mp4)） | 路线 ②：绘本插画电影流（[`projects/star-postman-5min/`](projects/star-postman-5min/)） |
 | :---: | :---: |
-| ![Scene 1](projects/aju-sleep-v2/qc_frames/v2_1_s1_1.2s.png) | ![Scene 2](projects/aju-sleep-v2/qc_frames/v2_3_s2_9.7s.png) |
-| **绯红警报控制室（EKG 加速）** | **月夜呼吸场（真实软枕安睡）** |
-| ![Scene 3](projects/aju-sleep-v2/qc_frames/v2_4_s3_12.1s.png) | ![Scene 4](projects/aju-sleep-v2/qc_frames/v2_5_s4_20.2s.png) |
+| ![阿橘解说封面](projects/aju-sleep-v2/cover_aju_1080p.png) | ![晚安绘本封面](projects/star-postman-5min/cover_taozi_5min.png) |
 
-## 内置引擎（全部纯代码 · 零生图 API）
+---
 
-- **IP 插画解说（推荐）**：`assets/ip/a_ju.mjs` + `@napi-rs/canvas`
+## 其他内置纯代码引擎
+
 - **B9 · 逐笔白板手绘**：`scripts/b9_sketch_kit.py` + `scripts/b9_check_stroke_schedule.py` + `cjk_fonts.py`
 - **B7 · 像素剧场**：`scripts/b7_pure_pixel_kit.py` + `scripts/b7_pixel_primitives.py`
 - **B3 · 复古 CRT 电视**：`scripts/b3_crt_engine.py` / `scripts/b3-graphics.mjs`
 - **B10 · 生活哲思风**：`scripts/b10_captions.py` + `examples/b10-window/`
-- **B6 · Studio 62（3D 手绘 / WebGPU）**：`assets/b6/studio/` + `scripts/b6_author/`（已在 Apple M5 Metal 验证）
+- **B6 · Studio 62（3D 手绘 / WebGPU）**：`assets/b6/studio/` + `scripts/b6_author/`
 
-## 与上游仓库的差异（已物理剥离）
-
-- 已删除：`scripts/apimart-image.mjs`、`scripts/openspeaker-tts.mjs`、`scripts/gemini-media.mjs`、`scripts/b4-lock-region.mjs`、所有赞助商/返佣引导文档及 ~900 MB 演示视频。
-- 已修改：`scripts/edge-tts-narrate.mjs` 默认切换为中文 `zh-CN-YunxiNeural`、自动无空格拼接中文并优先使用 `.venv/bin/python`；`scripts/b-style-check.mjs` 移除失效路径。
-- 本仓为轻仓模式（不含 248 MB 离线音频二进制与预编译 `.dylib`），按需通过下方脚本拉取/编译。
+---
 
 ## 快速开始（macOS Apple Silicon 实测）
 
@@ -54,26 +56,36 @@ brew install ffmpeg python@3.12
 # 2. 安装 Node 与 Python 隔离依赖
 npm install --omit=dev
 python3.12 -m venv .venv
-.venv/bin/pip install pillow numpy scipy edge-tts
-# 可选：启用 B6 Studio 62 (WebGPU 3D 手绘) 并本机编译动态库
-# .venv/bin/pip install -r assets/b6/studio/requirements.txt
-# .venv/bin/python assets/b6/studio/build.py
+.venv/bin/pip install pillow numpy scipy resvg-py edge-tts
 
-# 3. 拉取 890 个离线 CC0/CC-BY 音效与 BGM（约 248 MB）
+# 3. 可选：拉取 890 个离线 CC0/CC-BY 音效与 BGM（约 248 MB）
 chmod +x scripts/fetch-audio-library.sh
 ./scripts/fetch-audio-library.sh
+```
 
-# 4. 跑阿橘 IP 示范工程（合成中文配音 → 渲染 1080p → 侧链闪避混音）
+### 按路线一键试跑
+
+```bash
+# 路线 ③ · 花花 2D 水彩骨骼动画（先 4 秒预览分镜，再 4–6 核并行渲染 1080p）
+.venv/bin/python projects/huahua-studio/test_character_pack.py
+.venv/bin/python projects/huahua-studio/test_phase3_engine.py
+.venv/bin/python projects/huahua-studio/story_runner.py \
+  projects/huahua-studio/stories/phase3_demo.json \
+  --preview projects/huahua-studio/phase3_preview.png \
+  --output projects/huahua-studio/huahua_phase3_demo_1080p.mp4 --workers 4
+
+# 路线 ① · 阿橘 IP 科普解说
 node scripts/edge-tts-narrate.mjs projects/aju-sleep-v2/script.json projects/aju-sleep-v2
 node projects/aju-sleep-v2/render_aju_v2.mjs
 node projects/aju-sleep-v2/mix_v2_ducked.mjs
 ```
 
-> 详见 [`SKILL.md`](SKILL.md)。中文渲染优先使用 macOS 系统字体（`HanziPen SC` / `Yuanti SC` / `PingFang SC`）；若在 Linux/Windows 上运行，请在 `cjk_fonts.py` 与渲染脚本中替换为本地开源中文字体（如思源黑体 / 霞鹜文楷）。
+> 离线配音与睡前黄金暖声配方（`Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit` `serena` + `atempo=0.80` 暖毡 EQ + `ForcedAligner`）详见 [`SKILL.md`](SKILL.md) 与 [`references/bedtime-story-recipe.md`](references/bedtime-story-recipe.md)。
+
+---
 
 ## 许可与致谢
 
-- 代码部分保留上游 [MIT License](LICENSE)（Copyright (c) 2026 Stickman Video Director contributors，上游仓库：[doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director)）。
-- 字体 `assets/fonts/` 采用 **SIL Open Font License 1.1**（拉丁/西里尔/越南文，不含 CJK）。
-- 音频元数据与证据留存于 `assets/b-audio-library/`（825 个 `CC0-1.0`、59 个 `CC-BY-4.0`、6 个 `CC-BY-3.0`）。公开发布使用了 CC-BY 音乐/音效的成片时，请附带导出目录中的 `CREDITS.md` 署名（参见 [projects/aju-sleep-v2/audio/CREDITS.md](projects/aju-sleep-v2/audio/CREDITS.md)）。
-- **配音说明**：`edge-tts` 调用微软 Edge 非官方在线朗读接口（免 Key 免费，无 SLA 保证）；若用于长期稳定商用矩阵，建议接入本地开源 TTS（如 Kokoro-82M / 开源中文 TTS + `faster-whisper`）。
+- 代码部分沿用 MIT 开源许可（参见 [LICENSE](LICENSE)，早期通用脚本框架参考 [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) 并已彻底剥离所有外部付费 API 脚本与演示素材）。
+- 离线配音采用 Apache-2.0 / MIT 开源生态（`mlx-audio` + Qwen3-TTS / Qwen3-ForcedAligner）。
+- 音频元数据与署名见各项目目录 `CREDITS.md`（例如 `Meditation Impromptu 01` 为 Kevin MacLeod `CC-BY-4.0`，公开发布成片时请保留署名）。

@@ -1,0 +1,105 @@
+{
+  "title": "晚安，桃子妹妹和花花（Phase 3 程序化水彩多场景演示）",
+  "character_dir": "../characters/huahua",
+  "audio_path": "../../star-postman-5min/mixed_5min.wav",
+  "timings_path": "../../star-postman-5min/timings.json",
+  "audio_offset": 368.80,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "transition_sec": 0.24,
+  "captions": [
+    {"start": 0.25, "end": 4.70, "text": "晚安啦，花花，小星星陪着你"},
+    {"start": 4.95, "end": 9.35, "text": "慢慢闭上眼，呼——"},
+    {"start": 9.95, "end": 12.60, "text": "晚安啦，桃子妹妹"},
+    {"start": 12.85, "end": 15.80, "text": "做个香香甜甜的好梦吧。"}
+  ],
+  "shots": [
+    {
+      "id": "S1",
+      "start": 0.00,
+      "end": 4.85,
+      "scene": {"theme": "cozy_bedroom", "seed": 42},
+      "actor_mode": "standing",
+      "action": "wave_right_to_both",
+      "framing": {
+        "size0": 780, "size1": 830,
+        "cx0": 960, "cx1": 960,
+        "foot_y": 922, "foot_frac": 0.935,
+        "pan_x0": -24, "pan_x1": 24,
+        "shadow": true
+      },
+      "head_turns": [
+        {"t": 0.00, "view": "34_L"},
+        {"t": 2.28, "view": "front"}
+      ],
+      "eye_beats": [
+        {"t": 0.00, "eye": "open"},
+        {"t": 2.20, "eye": "happy"},
+        {"t": 2.36, "eye": "open"},
+        {"t": 4.05, "eye": "happy"}
+      ]
+    },
+    {
+      "id": "S2",
+      "start": 4.85,
+      "end": 9.65,
+      "scene": {"theme": "moonlit_garden", "seed": 77},
+      "actor_mode": "standing",
+      "action": "cradle_cozy",
+      "framing": {
+        "size0": 1080, "size1": 1130,
+        "cx0": 960, "cx1": 960,
+        "foot_y": 1155, "foot_frac": 0.96,
+        "pan_x0": 26, "pan_x1": -26,
+        "bg_zoom0": 1.32, "bg_zoom1": 1.38, "zoom_anchor_y": 0.28,
+        "shadow": false
+      },
+      "head_turns": [
+        {"t": 0.00, "view": "34_R"},
+        {"t": 1.77, "view": "front"}
+      ],
+      "eye_beats": [
+        {"t": 0.00, "eye": "open"},
+        {"t": 1.69, "eye": "sleepy"},
+        {"t": 3.35, "eye": "happy"}
+      ]
+    },
+    {
+      "id": "S3",
+      "start": 9.65,
+      "end": 12.75,
+      "scene": {"theme": "cloud_sea", "seed": 108},
+      "actor_mode": "prone",
+      "action": "talk_cozy",
+      "framing": {
+        "size0": 860, "size1": 900,
+        "cx0": 950, "cx1": 970,
+        "foot_y": 946, "foot_frac": 0.86,
+        "pan_x0": -28, "pan_x1": 28,
+        "shadow": true
+      },
+      "eye_beats": [
+        {"t": 0.00, "eye": "open"},
+        {"t": 1.43, "eye": "happy"},
+        {"t": 1.59, "eye": "open"},
+        {"t": 2.50, "eye": "happy"}
+      ]
+    },
+    {
+      "id": "S4",
+      "start": 12.75,
+      "end": 16.40,
+      "scene": {"theme": "lotus_pond", "seed": 314},
+      "actor_mode": "sleeping",
+      "action": "deep_sleep",
+      "framing": {
+        "size0": 900, "size1": 955,
+        "cx0": 960, "cx1": 960,
+        "foot_y": 948, "foot_frac": 0.82,
+        "pan_x0": -18, "pan_x1": 18,
+        "shadow": true
+      }
+    }
+  ]
+}

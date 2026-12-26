@@ -1,0 +1,7086 @@
+{
+  "engine": "qwen3-tts-mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+  "aligner": "mlx-community/Qwen3-ForcedAligner-0.6B-8bit",
+  "voice": "serena",
+  "instruct": "用温柔温暖、自然流畅的妈妈讲睡前故事语气，声音柔和清晰，语速稳定连贯，像轻声聊天一样舒服",
+  "instructSupported": true,
+  "supported_speakers": [
+    "serena",
+    "vivian",
+    "uncle_fu",
+    "ryan",
+    "aiden",
+    "ono_anna",
+    "sohee",
+    "eric",
+    "dylan"
+  ],
+  "leadSec": 1.2,
+  "tailSec": 7.5,
+  "duration": 315.866,
+  "words": [
+    {
+      "index": 0,
+      "word": "天",
+      "clean": "天",
+      "start": 1.2,
+      "end": 1.84
+    },
+    {
+      "index": 1,
+      "word": "慢",
+      "clean": "慢",
+      "start": 1.92,
+      "end": 2.16
+    },
+    {
+      "index": 2,
+      "word": "慢",
+      "clean": "慢",
+      "start": 2.16,
+      "end": 2.4
+    },
+    {
+      "index": 3,
+      "word": "黑",
+      "clean": "黑",
+      "start": 2.4,
+      "end": 2.72
+    },
+    {
+      "index": 4,
+      "word": "下",
+      "clean": "下",
+      "start": 2.72,
+      "end": 2.88
+    },
+    {
+      "index": 5,
+      "word": "来",
+      "clean": "来",
+      "start": 2.88,
+      "end": 3.12
+    },
+    {
+      "index": 6,
+      "word": "啦",
+      "clean": "啦",
+      "start": 3.12,
+      "end": 3.52
+    },
+    {
+      "index": 7,
+      "word": "桃",
+      "clean": "桃",
+      "start": 4.4,
+      "end": 4.64
+    },
+    {
+      "index": 8,
+      "word": "子",
+      "clean": "子",
+      "start": 4.64,
+      "end": 4.8
+    },
+    {
+      "index": 9,
+      "word": "妹",
+      "clean": "妹",
+      "start": 4.8,
+      "end": 5.04
+    },
+    {
+      "index": 10,
+      "word": "妹",
+      "clean": "妹",
+      "start": 5.04,
+      "end": 5.52
+    },
+    {
+      "index": 11,
+      "word": "窗",
+      "clean": "窗",
+      "start": 5.68,
+      "end": 6.0
+    },
+    {
+      "index": 12,
+      "word": "外",
+      "clean": "外",
+      "start": 6.0,
+      "end": 6.16
+    },
+    {
+      "index": 13,
+      "word": "的",
+      "clean": "的",
+      "start": 6.16,
+      "end": 6.24
+    },
+    {
+      "index": 14,
+      "word": "小",
+      "clean": "小",
+      "start": 6.24,
+      "end": 6.56
+    },
+    {
+      "index": 15,
+      "word": "风",
+      "clean": "风",
+      "start": 6.56,
+      "end": 6.96
+    },
+    {
+      "index": 16,
+      "word": "也",
+      "clean": "也",
+      "start": 7.36,
+      "end": 7.52
+    },
+    {
+      "index": 17,
+      "word": "停",
+      "clean": "停",
+      "start": 7.52,
+      "end": 7.76
+    },
+    {
+      "index": 18,
+      "word": "下",
+      "clean": "下",
+      "start": 7.76,
+      "end": 7.92
+    },
+    {
+      "index": 19,
+      "word": "来",
+      "clean": "来",
+      "start": 7.92,
+      "end": 8.08
+    },
+    {
+      "index": 20,
+      "word": "休",
+      "clean": "休",
+      "start": 8.08,
+      "end": 8.48
+    },
+    {
+      "index": 21,
+      "word": "息",
+      "clean": "息",
+      "start": 8.48,
+      "end": 8.72
+    },
+    {
+      "index": 22,
+      "word": "了",
+      "clean": "了",
+      "start": 8.72,
+      "end": 8.96
+    },
+    {
+      "index": 23,
+      "word": "你",
+      "clean": "你",
+      "start": 9.6518,
+      "end": 9.8118
+    },
+    {
+      "index": 24,
+      "word": "把",
+      "clean": "把",
+      "start": 9.8118,
+      "end": 10.0518
+    },
+    {
+      "index": 25,
+      "word": "香",
+      "clean": "香",
+      "start": 10.0518,
+      "end": 10.2918
+    },
+    {
+      "index": 26,
+      "word": "香",
+      "clean": "香",
+      "start": 10.2918,
+      "end": 10.5318
+    },
+    {
+      "index": 27,
+      "word": "的",
+      "clean": "的",
+      "start": 10.5318,
+      "end": 10.6118
+    },
+    {
+      "index": 28,
+      "word": "小",
+      "clean": "小",
+      "start": 10.6118,
+      "end": 10.8518
+    },
+    {
+      "index": 29,
+      "word": "被",
+      "clean": "被",
+      "start": 10.8518,
+      "end": 11.0918
+    },
+    {
+      "index": 30,
+      "word": "子",
+      "clean": "子",
+      "start": 11.0918,
+      "end": 11.4118
+    },
+    {
+      "index": 31,
+      "word": "拉",
+      "clean": "拉",
+      "start": 11.4918,
+      "end": 11.7318
+    },
+    {
+      "index": 32,
+      "word": "到",
+      "clean": "到",
+      "start": 11.7318,
+      "end": 11.8118
+    },
+    {
+      "index": 33,
+      "word": "下",
+      "clean": "下",
+      "start": 11.8118,
+      "end": 11.9718
+    },
+    {
+      "index": 34,
+      "word": "巴",
+      "clean": "巴",
+      "start": 11.9718,
+      "end": 12.1318
+    },
+    {
+      "index": 35,
+      "word": "边",
+      "clean": "边",
+      "start": 12.1318,
+      "end": 12.5318
+    },
+    {
+      "index": 36,
+      "word": "怀",
+      "clean": "怀",
+      "start": 13.1718,
+      "end": 13.4918
+    },
+    {
+      "index": 37,
+      "word": "里",
+      "clean": "里",
+      "start": 13.4918,
+      "end": 13.7318
+    },
+    {
+      "index": 38,
+      "word": "紧",
+      "clean": "紧",
+      "start": 13.7318,
+      "end": 14.0518
+    },
+    {
+      "index": 39,
+      "word": "紧",
+      "clean": "紧",
+      "start": 14.0518,
+      "end": 14.3718
+    },
+    {
+      "index": 40,
+      "word": "抱",
+      "clean": "抱",
+      "start": 14.3718,
+      "end": 14.5318
+    },
+    {
+      "index": 41,
+      "word": "着",
+      "clean": "着",
+      "start": 14.5318,
+      "end": 14.6918
+    },
+    {
+      "index": 42,
+      "word": "软",
+      "clean": "软",
+      "start": 14.6918,
+      "end": 14.9318
+    },
+    {
+      "index": 43,
+      "word": "软",
+      "clean": "软",
+      "start": 14.9318,
+      "end": 15.0918
+    },
+    {
+      "index": 44,
+      "word": "的",
+      "clean": "的",
+      "start": 15.0918,
+      "end": 15.1718
+    },
+    {
+      "index": 45,
+      "word": "小",
+      "clean": "小",
+      "start": 15.1718,
+      "end": 15.4118
+    },
+    {
+      "index": 46,
+      "word": "花",
+      "clean": "花",
+      "start": 15.4118,
+      "end": 15.6518
+    },
+    {
+      "index": 47,
+      "word": "猫",
+      "clean": "猫",
+      "start": 15.6518,
+      "end": 15.9718
+    },
+    {
+      "index": 48,
+      "word": "花",
+      "clean": "花",
+      "start": 16.5318,
+      "end": 16.9318
+    },
+    {
+      "index": 49,
+      "word": "花",
+      "clean": "花",
+      "start": 16.9318,
+      "end": 17.3318
+    },
+    {
+      "index": 50,
+      "word": "快",
+      "clean": "快",
+      "start": 18.0308,
+      "end": 18.1908
+    },
+    {
+      "index": 51,
+      "word": "看",
+      "clean": "看",
+      "start": 18.1908,
+      "end": 18.3508
+    },
+    {
+      "index": 52,
+      "word": "窗",
+      "clean": "窗",
+      "start": 18.3508,
+      "end": 18.6708
+    },
+    {
+      "index": 53,
+      "word": "外",
+      "clean": "外",
+      "start": 18.6708,
+      "end": 18.9908
+    },
+    {
+      "index": 54,
+      "word": "一",
+      "clean": "一",
+      "start": 19.9508,
+      "end": 20.0308
+    },
+    {
+      "index": 55,
+      "word": "艘",
+      "clean": "艘",
+      "start": 20.0308,
+      "end": 20.2708
+    },
+    {
+      "index": 56,
+      "word": "木",
+      "clean": "木",
+      "start": 20.2708,
+      "end": 20.5108
+    },
+    {
+      "index": 57,
+      "word": "头",
+      "clean": "头",
+      "start": 20.5108,
+      "end": 20.7508
+    },
+    {
+      "index": 58,
+      "word": "做",
+      "clean": "做",
+      "start": 20.7508,
+      "end": 20.9108
+    },
+    {
+      "index": 59,
+      "word": "的",
+      "clean": "的",
+      "start": 20.9108,
+      "end": 20.9908
+    },
+    {
+      "index": 60,
+      "word": "月",
+      "clean": "月",
+      "start": 20.9908,
+      "end": 21.1508
+    },
+    {
+      "index": 61,
+      "word": "亮",
+      "clean": "亮",
+      "start": 21.1508,
+      "end": 21.3108
+    },
+    {
+      "index": 62,
+      "word": "船",
+      "clean": "船",
+      "start": 21.3108,
+      "end": 21.7908
+    },
+    {
+      "index": 63,
+      "word": "挂",
+      "clean": "挂",
+      "start": 22.1908,
+      "end": 22.3508
+    },
+    {
+      "index": 64,
+      "word": "着",
+      "clean": "着",
+      "start": 22.3508,
+      "end": 22.5108
+    },
+    {
+      "index": 65,
+      "word": "发",
+      "clean": "发",
+      "start": 22.5108,
+      "end": 22.7508
+    },
+    {
+      "index": 66,
+      "word": "光",
+      "clean": "光",
+      "start": 22.7508,
+      "end": 22.9108
+    },
+    {
+      "index": 67,
+      "word": "的",
+      "clean": "的",
+      "start": 22.9108,
+      "end": 22.9908
+    },
+    {
+      "index": 68,
+      "word": "小",
+      "clean": "小",
+      "start": 22.9908,
+      "end": 23.2308
+    },
+    {
+      "index": 69,
+      "word": "星",
+      "clean": "星",
+      "start": 23.2308,
+      "end": 23.5508
+    },
+    {
+      "index": 70,
+      "word": "灯",
+      "clean": "灯",
+      "start": 23.5508,
+      "end": 23.8708
+    },
+    {
+      "index": 71,
+      "word": "轻",
+      "clean": "轻",
+      "start": 24.4308,
+      "end": 24.7508
+    },
+    {
+      "index": 72,
+      "word": "轻",
+      "clean": "轻",
+      "start": 24.7508,
+      "end": 24.9908
+    },
+    {
+      "index": 73,
+      "word": "划",
+      "clean": "划",
+      "start": 24.9908,
+      "end": 25.2308
+    },
+    {
+      "index": 74,
+      "word": "过",
+      "clean": "过",
+      "start": 25.2308,
+      "end": 25.3908
+    },
+    {
+      "index": 75,
+      "word": "云",
+      "clean": "云",
+      "start": 25.3908,
+      "end": 25.6308
+    },
+    {
+      "index": 76,
+      "word": "海",
+      "clean": "海",
+      "start": 25.6308,
+      "end": 26.1108
+    },
+    {
+      "index": 77,
+      "word": "戴",
+      "clean": "戴",
+      "start": 26.7992,
+      "end": 26.9592
+    },
+    {
+      "index": 78,
+      "word": "着",
+      "clean": "着",
+      "start": 26.9592,
+      "end": 27.1192
+    },
+    {
+      "index": 79,
+      "word": "橘",
+      "clean": "橘",
+      "start": 27.1192,
+      "end": 27.3592
+    },
+    {
+      "index": 80,
+      "word": "色",
+      "clean": "色",
+      "start": 27.3592,
+      "end": 27.5192
+    },
+    {
+      "index": 81,
+      "word": "毛",
+      "clean": "毛",
+      "start": 27.5192,
+      "end": 27.7592
+    },
+    {
+      "index": 82,
+      "word": "线",
+      "clean": "线",
+      "start": 27.7592,
+      "end": 27.9192
+    },
+    {
+      "index": 83,
+      "word": "帽",
+      "clean": "帽",
+      "start": 27.9192,
+      "end": 28.0792
+    },
+    {
+      "index": 84,
+      "word": "的",
+      "clean": "的",
+      "start": 28.0792,
+      "end": 28.1592
+    },
+    {
+      "index": 85,
+      "word": "小",
+      "clean": "小",
+      "start": 28.1592,
+      "end": 28.3992
+    },
+    {
+      "index": 86,
+      "word": "橘",
+      "clean": "橘",
+      "start": 28.3992,
+      "end": 28.5592
+    },
+    {
+      "index": 87,
+      "word": "猫",
+      "clean": "猫",
+      "start": 28.5592,
+      "end": 28.7192
+    },
+    {
+      "index": 88,
+      "word": "阿",
+      "clean": "阿",
+      "start": 28.7192,
+      "end": 28.8792
+    },
+    {
+      "index": 89,
+      "word": "橘",
+      "clean": "橘",
+      "start": 28.8792,
+      "end": 29.4392
+    },
+    {
+      "index": 90,
+      "word": "背",
+      "clean": "背",
+      "start": 30.1592,
+      "end": 30.3992
+    },
+    {
+      "index": 91,
+      "word": "上",
+      "clean": "上",
+      "start": 30.3992,
+      "end": 30.9592
+    },
+    {
+      "index": 92,
+      "word": "棕",
+      "clean": "棕",
+      "start": 31.0392,
+      "end": 31.2792
+    },
+    {
+      "index": 93,
+      "word": "色",
+      "clean": "色",
+      "start": 31.2792,
+      "end": 31.5192
+    },
+    {
+      "index": 94,
+      "word": "邮",
+      "clean": "邮",
+      "start": 31.5192,
+      "end": 31.7592
+    },
+    {
+      "index": 95,
+      "word": "差",
+      "clean": "差",
+      "start": 31.7592,
+      "end": 31.9192
+    },
+    {
+      "index": 96,
+      "word": "包",
+      "clean": "包",
+      "start": 31.9192,
+      "end": 32.3192
+    },
+    {
+      "index": 97,
+      "word": "手",
+      "clean": "手",
+      "start": 33.0392,
+      "end": 33.4392
+    },
+    {
+      "index": 98,
+      "word": "里",
+      "clean": "里",
+      "start": 33.4392,
+      "end": 33.9992
+    },
+    {
+      "index": 99,
+      "word": "捧",
+      "clean": "捧",
+      "start": 34.1592,
+      "end": 34.4792
+    },
+    {
+      "index": 100,
+      "word": "着",
+      "clean": "着",
+      "start": 34.4792,
+      "end": 34.6392
+    },
+    {
+      "index": 101,
+      "word": "一",
+      "clean": "一",
+      "start": 34.6392,
+      "end": 34.7192
+    },
+    {
+      "index": 102,
+      "word": "颗",
+      "clean": "颗",
+      "start": 34.7192,
+      "end": 35.0392
+    },
+    {
+      "index": 103,
+      "word": "暖",
+      "clean": "暖",
+      "start": 35.0392,
+      "end": 35.4392
+    },
+    {
+      "index": 104,
+      "word": "暖",
+      "clean": "暖",
+      "start": 35.4392,
+      "end": 35.5192
+    },
+    {
+      "index": 105,
+      "word": "的",
+      "clean": "的",
+      "start": 35.5192,
+      "end": 35.6792
+    },
+    {
+      "index": 106,
+      "word": "小",
+      "clean": "小",
+      "start": 35.6792,
+      "end": 35.9192
+    },
+    {
+      "index": 107,
+      "word": "星",
+      "clean": "星",
+      "start": 35.9192,
+      "end": 36.3192
+    },
+    {
+      "index": 108,
+      "word": "星",
+      "clean": "星",
+      "start": 36.3192,
+      "end": 36.7192
+    },
+    {
+      "index": 109,
+      "word": "今",
+      "clean": "今",
+      "start": 37.4165,
+      "end": 37.8965
+    },
+    {
+      "index": 110,
+      "word": "晚",
+      "clean": "晚",
+      "start": 37.8965,
+      "end": 38.1365
+    },
+    {
+      "index": 111,
+      "word": "它",
+      "clean": "它",
+      "start": 38.1365,
+      "end": 38.3765
+    },
+    {
+      "index": 112,
+      "word": "的",
+      "clean": "的",
+      "start": 38.3765,
+      "end": 38.4565
+    },
+    {
+      "index": 113,
+      "word": "任",
+      "clean": "任",
+      "start": 38.4565,
+      "end": 38.8565
+    },
+    {
+      "index": 114,
+      "word": "务",
+      "clean": "务",
+      "start": 38.9365,
+      "end": 39.0965
+    },
+    {
+      "index": 115,
+      "word": "是",
+      "clean": "是",
+      "start": 39.6565,
+      "end": 39.9765
+    },
+    {
+      "index": 116,
+      "word": "把",
+      "clean": "把",
+      "start": 39.9765,
+      "end": 40.1365
+    },
+    {
+      "index": 117,
+      "word": "五",
+      "clean": "五",
+      "start": 40.1365,
+      "end": 40.2965
+    },
+    {
+      "index": 118,
+      "word": "颗",
+      "clean": "颗",
+      "start": 40.2965,
+      "end": 40.5365
+    },
+    {
+      "index": 119,
+      "word": "迷",
+      "clean": "迷",
+      "start": 40.5365,
+      "end": 40.7765
+    },
+    {
+      "index": 120,
+      "word": "路",
+      "clean": "路",
+      "start": 40.7765,
+      "end": 41.0165
+    },
+    {
+      "index": 121,
+      "word": "的",
+      "clean": "的",
+      "start": 41.0165,
+      "end": 41.0965
+    },
+    {
+      "index": 122,
+      "word": "小",
+      "clean": "小",
+      "start": 41.0965,
+      "end": 41.4165
+    },
+    {
+      "index": 123,
+      "word": "星",
+      "clean": "星",
+      "start": 41.4165,
+      "end": 41.7365
+    },
+    {
+      "index": 124,
+      "word": "星",
+      "clean": "星",
+      "start": 41.7365,
+      "end": 42.2165
+    },
+    {
+      "index": 125,
+      "word": "一",
+      "clean": "一",
+      "start": 42.6965,
+      "end": 42.8565
+    },
+    {
+      "index": 126,
+      "word": "颗",
+      "clean": "颗",
+      "start": 42.8565,
+      "end": 43.0965
+    },
+    {
+      "index": 127,
+      "word": "一",
+      "clean": "一",
+      "start": 43.0965,
+      "end": 43.1765
+    },
+    {
+      "index": 128,
+      "word": "颗",
+      "clean": "颗",
+      "start": 43.1765,
+      "end": 43.4965
+    },
+    {
+      "index": 129,
+      "word": "送",
+      "clean": "送",
+      "start": 43.4965,
+      "end": 43.7365
+    },
+    {
+      "index": 130,
+      "word": "回",
+      "clean": "回",
+      "start": 43.7365,
+      "end": 43.8965
+    },
+    {
+      "index": 131,
+      "word": "睡",
+      "clean": "睡",
+      "start": 43.8965,
+      "end": 44.1365
+    },
+    {
+      "index": 132,
+      "word": "觉",
+      "clean": "觉",
+      "start": 44.1365,
+      "end": 44.4565
+    },
+    {
+      "index": 133,
+      "word": "的",
+      "clean": "的",
+      "start": 44.4565,
+      "end": 44.6165
+    },
+    {
+      "index": 134,
+      "word": "地",
+      "clean": "地",
+      "start": 44.6165,
+      "end": 44.7765
+    },
+    {
+      "index": 135,
+      "word": "方",
+      "clean": "方",
+      "start": 44.7765,
+      "end": 45.1765
+    },
+    {
+      "index": 136,
+      "word": "月",
+      "clean": "月",
+      "start": 46.1752,
+      "end": 46.3352
+    },
+    {
+      "index": 137,
+      "word": "亮",
+      "clean": "亮",
+      "start": 46.3352,
+      "end": 46.5752
+    },
+    {
+      "index": 138,
+      "word": "船",
+      "clean": "船",
+      "start": 46.5752,
+      "end": 46.9752
+    },
+    {
+      "index": 139,
+      "word": "飘",
+      "clean": "飘",
+      "start": 46.9752,
+      "end": 47.2952
+    },
+    {
+      "index": 140,
+      "word": "呀",
+      "clean": "呀",
+      "start": 47.2952,
+      "end": 47.5352
+    },
+    {
+      "index": 141,
+      "word": "飘",
+      "clean": "飘",
+      "start": 47.5352,
+      "end": 47.9352
+    },
+    {
+      "index": 142,
+      "word": "先",
+      "clean": "先",
+      "start": 48.6552,
+      "end": 48.9752
+    },
+    {
+      "index": 143,
+      "word": "停",
+      "clean": "停",
+      "start": 48.9752,
+      "end": 49.2152
+    },
+    {
+      "index": 144,
+      "word": "在",
+      "clean": "在",
+      "start": 49.2152,
+      "end": 49.3752
+    },
+    {
+      "index": 145,
+      "word": "了",
+      "clean": "了",
+      "start": 49.3752,
+      "end": 49.4552
+    },
+    {
+      "index": 146,
+      "word": "一",
+      "clean": "一",
+      "start": 49.4552,
+      "end": 49.6152
+    },
+    {
+      "index": 147,
+      "word": "片",
+      "clean": "片",
+      "start": 49.6152,
+      "end": 49.9352
+    },
+    {
+      "index": 148,
+      "word": "紫",
+      "clean": "紫",
+      "start": 49.9352,
+      "end": 50.1752
+    },
+    {
+      "index": 149,
+      "word": "色",
+      "clean": "色",
+      "start": 50.1752,
+      "end": 50.4152
+    },
+    {
+      "index": 150,
+      "word": "的",
+      "clean": "的",
+      "start": 50.4152,
+      "end": 50.4952
+    },
+    {
+      "index": 151,
+      "word": "云",
+      "clean": "云",
+      "start": 50.4952,
+      "end": 50.7352
+    },
+    {
+      "index": 152,
+      "word": "朵",
+      "clean": "朵",
+      "start": 50.7352,
+      "end": 50.8952
+    },
+    {
+      "index": 153,
+      "word": "海",
+      "clean": "海",
+      "start": 50.8952,
+      "end": 51.1352
+    },
+    {
+      "index": 154,
+      "word": "边",
+      "clean": "边",
+      "start": 51.1352,
+      "end": 51.5352
+    },
+    {
+      "index": 155,
+      "word": "一",
+      "clean": "一",
+      "start": 52.2833,
+      "end": 52.6033
+    },
+    {
+      "index": 156,
+      "word": "朵",
+      "clean": "朵",
+      "start": 52.6033,
+      "end": 53.0832
+    },
+    {
+      "index": 157,
+      "word": "胖",
+      "clean": "胖",
+      "start": 53.0832,
+      "end": 53.4833
+    },
+    {
+      "index": 158,
+      "word": "乎",
+      "clean": "乎",
+      "start": 53.4833,
+      "end": 53.7233
+    },
+    {
+      "index": 159,
+      "word": "乎",
+      "clean": "乎",
+      "start": 53.7233,
+      "end": 53.8833
+    },
+    {
+      "index": 160,
+      "word": "的",
+      "clean": "的",
+      "start": 53.8833,
+      "end": 54.0433
+    },
+    {
+      "index": 161,
+      "word": "小",
+      "clean": "小",
+      "start": 54.0433,
+      "end": 54.3633
+    },
+    {
+      "index": 162,
+      "word": "云",
+      "clean": "云",
+      "start": 54.3633,
+      "end": 54.6033
+    },
+    {
+      "index": 163,
+      "word": "朵",
+      "clean": "朵",
+      "start": 54.6033,
+      "end": 55.0832
+    },
+    {
+      "index": 164,
+      "word": "闭",
+      "clean": "闭",
+      "start": 55.1633,
+      "end": 55.4032
+    },
+    {
+      "index": 165,
+      "word": "着",
+      "clean": "着",
+      "start": 55.4032,
+      "end": 55.4833
+    },
+    {
+      "index": 166,
+      "word": "眼",
+      "clean": "眼",
+      "start": 55.4833,
+      "end": 55.9633
+    },
+    {
+      "index": 167,
+      "word": "睛",
+      "clean": "睛",
+      "start": 55.9633,
+      "end": 56.4433
+    },
+    {
+      "index": 168,
+      "word": "粉",
+      "clean": "粉",
+      "start": 57.1633,
+      "end": 57.5633
+    },
+    {
+      "index": 169,
+      "word": "粉",
+      "clean": "粉",
+      "start": 57.5633,
+      "end": 57.7233
+    },
+    {
+      "index": 170,
+      "word": "的",
+      "clean": "的",
+      "start": 57.7233,
+      "end": 57.8033
+    },
+    {
+      "index": 171,
+      "word": "脸",
+      "clean": "脸",
+      "start": 57.8033,
+      "end": 58.1232
+    },
+    {
+      "index": 172,
+      "word": "蛋",
+      "clean": "蛋",
+      "start": 58.1232,
+      "end": 58.4433
+    },
+    {
+      "index": 173,
+      "word": "红",
+      "clean": "红",
+      "start": 58.6833,
+      "end": 59.0033
+    },
+    {
+      "index": 174,
+      "word": "扑",
+      "clean": "扑",
+      "start": 59.0033,
+      "end": 59.2433
+    },
+    {
+      "index": 175,
+      "word": "扑",
+      "clean": "扑",
+      "start": 59.2433,
+      "end": 59.5633
+    },
+    {
+      "index": 176,
+      "word": "的",
+      "clean": "的",
+      "start": 59.5633,
+      "end": 59.8833
+    },
+    {
+      "index": 177,
+      "word": "打",
+      "clean": "打",
+      "start": 60.5233,
+      "end": 60.7632
+    },
+    {
+      "index": 178,
+      "word": "了",
+      "clean": "了",
+      "start": 60.7632,
+      "end": 60.8433
+    },
+    {
+      "index": 179,
+      "word": "个",
+      "clean": "个",
+      "start": 60.8433,
+      "end": 60.9233
+    },
+    {
+      "index": 180,
+      "word": "大",
+      "clean": "大",
+      "start": 60.9233,
+      "end": 61.1633
+    },
+    {
+      "index": 181,
+      "word": "哈",
+      "clean": "哈",
+      "start": 61.1633,
+      "end": 61.5633
+    },
+    {
+      "index": 182,
+      "word": "欠",
+      "clean": "欠",
+      "start": 61.5633,
+      "end": 61.8033
+    },
+    {
+      "index": 183,
+      "word": "阿",
+      "clean": "阿",
+      "start": 62.5517,
+      "end": 62.7918
+    },
+    {
+      "index": 184,
+      "word": "橘",
+      "clean": "橘",
+      "start": 62.7918,
+      "end": 63.3517
+    },
+    {
+      "index": 185,
+      "word": "踮",
+      "clean": "踮",
+      "start": 63.3517,
+      "end": 63.5917
+    },
+    {
+      "index": 186,
+      "word": "起",
+      "clean": "起",
+      "start": 63.5917,
+      "end": 63.7518
+    },
+    {
+      "index": 187,
+      "word": "脚",
+      "clean": "脚",
+      "start": 63.7518,
+      "end": 64.0717
+    },
+    {
+      "index": 188,
+      "word": "尖",
+      "clean": "尖",
+      "start": 64.0717,
+      "end": 64.4718
+    },
+    {
+      "index": 189,
+      "word": "把",
+      "clean": "把",
+      "start": 65.1917,
+      "end": 65.4317
+    },
+    {
+      "index": 190,
+      "word": "第",
+      "clean": "第",
+      "start": 65.4317,
+      "end": 65.7518
+    },
+    {
+      "index": 191,
+      "word": "一",
+      "clean": "一",
+      "start": 65.7518,
+      "end": 65.8317
+    },
+    {
+      "index": 192,
+      "word": "颗",
+      "clean": "颗",
+      "start": 65.8317,
+      "end": 66.0717
+    },
+    {
+      "index": 193,
+      "word": "小",
+      "clean": "小",
+      "start": 66.0717,
+      "end": 66.3118
+    },
+    {
+      "index": 194,
+      "word": "星",
+      "clean": "星",
+      "start": 66.3118,
+      "end": 66.7117
+    },
+    {
+      "index": 195,
+      "word": "星",
+      "clean": "星",
+      "start": 66.7117,
+      "end": 67.1118
+    },
+    {
+      "index": 196,
+      "word": "轻",
+      "clean": "轻",
+      "start": 67.5117,
+      "end": 67.8317
+    },
+    {
+      "index": 197,
+      "word": "轻",
+      "clean": "轻",
+      "start": 67.8317,
+      "end": 68.0717
+    },
+    {
+      "index": 198,
+      "word": "放",
+      "clean": "放",
+      "start": 68.0717,
+      "end": 68.3118
+    },
+    {
+      "index": 199,
+      "word": "在",
+      "clean": "在",
+      "start": 68.3118,
+      "end": 68.4718
+    },
+    {
+      "index": 200,
+      "word": "了",
+      "clean": "了",
+      "start": 68.4718,
+      "end": 68.6317
+    },
+    {
+      "index": 201,
+      "word": "小",
+      "clean": "小",
+      "start": 68.6317,
+      "end": 68.9518
+    },
+    {
+      "index": 202,
+      "word": "云",
+      "clean": "云",
+      "start": 68.9518,
+      "end": 69.1917
+    },
+    {
+      "index": 203,
+      "word": "朵",
+      "clean": "朵",
+      "start": 69.1917,
+      "end": 69.6718
+    },
+    {
+      "index": 204,
+      "word": "软",
+      "clean": "软",
+      "start": 69.9917,
+      "end": 70.3118
+    },
+    {
+      "index": 205,
+      "word": "软",
+      "clean": "软",
+      "start": 70.3118,
+      "end": 70.5517
+    },
+    {
+      "index": 206,
+      "word": "的",
+      "clean": "的",
+      "start": 70.5517,
+      "end": 70.6317
+    },
+    {
+      "index": 207,
+      "word": "头",
+      "clean": "头",
+      "start": 70.6317,
+      "end": 70.9518
+    },
+    {
+      "index": 208,
+      "word": "顶",
+      "clean": "顶",
+      "start": 70.9518,
+      "end": 71.2717
+    },
+    {
+      "index": 209,
+      "word": "上",
+      "clean": "上",
+      "start": 71.2717,
+      "end": 71.5917
+    },
+    {
+      "index": 210,
+      "word": "暖",
+      "clean": "暖",
+      "start": 72.3388,
+      "end": 72.6587
+    },
+    {
+      "index": 211,
+      "word": "黄",
+      "clean": "黄",
+      "start": 72.6587,
+      "end": 72.8188
+    },
+    {
+      "index": 212,
+      "word": "的",
+      "clean": "的",
+      "start": 72.8188,
+      "end": 72.8988
+    },
+    {
+      "index": 213,
+      "word": "星",
+      "clean": "星",
+      "start": 72.8988,
+      "end": 73.1388
+    },
+    {
+      "index": 214,
+      "word": "光",
+      "clean": "光",
+      "start": 73.1388,
+      "end": 73.6188
+    },
+    {
+      "index": 215,
+      "word": "一",
+      "clean": "一",
+      "start": 73.6988,
+      "end": 73.8588
+    },
+    {
+      "index": 216,
+      "word": "下",
+      "clean": "下",
+      "start": 73.8588,
+      "end": 74.0988
+    },
+    {
+      "index": 217,
+      "word": "子",
+      "clean": "子",
+      "start": 74.0988,
+      "end": 74.2588
+    },
+    {
+      "index": 218,
+      "word": "裹",
+      "clean": "裹",
+      "start": 74.2588,
+      "end": 74.4988
+    },
+    {
+      "index": 219,
+      "word": "住",
+      "clean": "住",
+      "start": 74.4988,
+      "end": 74.7388
+    },
+    {
+      "index": 220,
+      "word": "了",
+      "clean": "了",
+      "start": 74.7388,
+      "end": 74.8188
+    },
+    {
+      "index": 221,
+      "word": "它",
+      "clean": "它",
+      "start": 74.8188,
+      "end": 75.2987
+    },
+    {
+      "index": 222,
+      "word": "小",
+      "clean": "小",
+      "start": 76.0988,
+      "end": 76.3388
+    },
+    {
+      "index": 223,
+      "word": "云",
+      "clean": "云",
+      "start": 76.3388,
+      "end": 76.5787
+    },
+    {
+      "index": 224,
+      "word": "朵",
+      "clean": "朵",
+      "start": 76.5787,
+      "end": 77.1388
+    },
+    {
+      "index": 225,
+      "word": "变",
+      "clean": "变",
+      "start": 77.1388,
+      "end": 77.3788
+    },
+    {
+      "index": 226,
+      "word": "得",
+      "clean": "得",
+      "start": 77.3788,
+      "end": 77.4588
+    },
+    {
+      "index": 227,
+      "word": "像",
+      "clean": "像",
+      "start": 77.4588,
+      "end": 77.6988
+    },
+    {
+      "index": 228,
+      "word": "刚",
+      "clean": "刚",
+      "start": 77.6988,
+      "end": 77.9387
+    },
+    {
+      "index": 229,
+      "word": "晒",
+      "clean": "晒",
+      "start": 77.9387,
+      "end": 78.1788
+    },
+    {
+      "index": 230,
+      "word": "过",
+      "clean": "过",
+      "start": 78.1788,
+      "end": 78.2588
+    },
+    {
+      "index": 231,
+      "word": "太",
+      "clean": "太",
+      "start": 78.2588,
+      "end": 78.5787
+    },
+    {
+      "index": 232,
+      "word": "阳",
+      "clean": "阳",
+      "start": 78.5787,
+      "end": 78.7388
+    },
+    {
+      "index": 233,
+      "word": "的",
+      "clean": "的",
+      "start": 78.7388,
+      "end": 78.8188
+    },
+    {
+      "index": 234,
+      "word": "大",
+      "clean": "大",
+      "start": 78.8188,
+      "end": 78.9788
+    },
+    {
+      "index": 235,
+      "word": "棉",
+      "clean": "棉",
+      "start": 78.9788,
+      "end": 79.2188
+    },
+    {
+      "index": 236,
+      "word": "花",
+      "clean": "花",
+      "start": 79.2188,
+      "end": 79.3788
+    },
+    {
+      "index": 237,
+      "word": "糖",
+      "clean": "糖",
+      "start": 79.3788,
+      "end": 79.7788
+    },
+    {
+      "index": 238,
+      "word": "晚",
+      "clean": "晚",
+      "start": 80.6558,
+      "end": 80.7358
+    },
+    {
+      "index": 239,
+      "word": "安",
+      "clean": "安",
+      "start": 80.7358,
+      "end": 81.0558
+    },
+    {
+      "index": 240,
+      "word": "啦",
+      "clean": "啦",
+      "start": 81.0558,
+      "end": 81.4558
+    },
+    {
+      "index": 241,
+      "word": "小",
+      "clean": "小",
+      "start": 81.8558,
+      "end": 82.1758
+    },
+    {
+      "index": 242,
+      "word": "云",
+      "clean": "云",
+      "start": 82.1758,
+      "end": 82.4158
+    },
+    {
+      "index": 243,
+      "word": "朵",
+      "clean": "朵",
+      "start": 82.4158,
+      "end": 82.8958
+    },
+    {
+      "index": 244,
+      "word": "小",
+      "clean": "小",
+      "start": 83.1358,
+      "end": 83.3758
+    },
+    {
+      "index": 245,
+      "word": "星",
+      "clean": "星",
+      "start": 83.3758,
+      "end": 83.5358
+    },
+    {
+      "index": 246,
+      "word": "星",
+      "clean": "星",
+      "start": 83.5358,
+      "end": 83.7758
+    },
+    {
+      "index": 247,
+      "word": "陪",
+      "clean": "陪",
+      "start": 83.7758,
+      "end": 84.0158
+    },
+    {
+      "index": 248,
+      "word": "着",
+      "clean": "着",
+      "start": 84.0158,
+      "end": 84.1758
+    },
+    {
+      "index": 249,
+      "word": "你",
+      "clean": "你",
+      "start": 84.1758,
+      "end": 84.6558
+    },
+    {
+      "index": 250,
+      "word": "慢",
+      "clean": "慢",
+      "start": 85.0558,
+      "end": 85.2158
+    },
+    {
+      "index": 251,
+      "word": "慢",
+      "clean": "慢",
+      "start": 85.2158,
+      "end": 85.4558
+    },
+    {
+      "index": 252,
+      "word": "闭",
+      "clean": "闭",
+      "start": 85.4558,
+      "end": 85.6158
+    },
+    {
+      "index": 253,
+      "word": "上",
+      "clean": "上",
+      "start": 85.6158,
+      "end": 85.9358
+    },
+    {
+      "index": 254,
+      "word": "眼",
+      "clean": "眼",
+      "start": 85.9358,
+      "end": 86.3358
+    },
+    {
+      "index": 255,
+      "word": "呼",
+      "clean": "呼",
+      "start": 86.7358,
+      "end": 86.8958
+    },
+    {
+      "index": 256,
+      "word": "告",
+      "clean": "告",
+      "start": 88.8942,
+      "end": 89.1342
+    },
+    {
+      "index": 257,
+      "word": "别",
+      "clean": "别",
+      "start": 89.1342,
+      "end": 89.2942
+    },
+    {
+      "index": 258,
+      "word": "了",
+      "clean": "了",
+      "start": 89.2942,
+      "end": 89.3742
+    },
+    {
+      "index": 259,
+      "word": "小",
+      "clean": "小",
+      "start": 89.3742,
+      "end": 89.6142
+    },
+    {
+      "index": 260,
+      "word": "云",
+      "clean": "云",
+      "start": 89.6142,
+      "end": 89.8542
+    },
+    {
+      "index": 261,
+      "word": "朵",
+      "clean": "朵",
+      "start": 89.8542,
+      "end": 90.3342
+    },
+    {
+      "index": 262,
+      "word": "阿",
+      "clean": "阿",
+      "start": 90.8142,
+      "end": 90.9742
+    },
+    {
+      "index": 263,
+      "word": "橘",
+      "clean": "橘",
+      "start": 90.9742,
+      "end": 91.3742
+    },
+    {
+      "index": 264,
+      "word": "沿",
+      "clean": "沿",
+      "start": 91.3742,
+      "end": 91.5342
+    },
+    {
+      "index": 265,
+      "word": "着",
+      "clean": "着",
+      "start": 91.5342,
+      "end": 91.6942
+    },
+    {
+      "index": 266,
+      "word": "弯",
+      "clean": "弯",
+      "start": 91.6942,
+      "end": 91.9342
+    },
+    {
+      "index": 267,
+      "word": "弯",
+      "clean": "弯",
+      "start": 91.9342,
+      "end": 92.0942
+    },
+    {
+      "index": 268,
+      "word": "的",
+      "clean": "的",
+      "start": 92.0942,
+      "end": 92.1742
+    },
+    {
+      "index": 269,
+      "word": "石",
+      "clean": "石",
+      "start": 92.1742,
+      "end": 92.4142
+    },
+    {
+      "index": 270,
+      "word": "头",
+      "clean": "头",
+      "start": 92.4142,
+      "end": 92.5742
+    },
+    {
+      "index": 271,
+      "word": "小",
+      "clean": "小",
+      "start": 92.5742,
+      "end": 92.8942
+    },
+    {
+      "index": 272,
+      "word": "路",
+      "clean": "路",
+      "start": 92.8942,
+      "end": 93.2142
+    },
+    {
+      "index": 273,
+      "word": "来",
+      "clean": "来",
+      "start": 93.6942,
+      "end": 93.9342
+    },
+    {
+      "index": 274,
+      "word": "到",
+      "clean": "到",
+      "start": 93.9342,
+      "end": 94.1742
+    },
+    {
+      "index": 275,
+      "word": "绿",
+      "clean": "绿",
+      "start": 94.1742,
+      "end": 94.4142
+    },
+    {
+      "index": 276,
+      "word": "绿",
+      "clean": "绿",
+      "start": 94.4142,
+      "end": 94.6542
+    },
+    {
+      "index": 277,
+      "word": "的",
+      "clean": "的",
+      "start": 94.6542,
+      "end": 94.7342
+    },
+    {
+      "index": 278,
+      "word": "小",
+      "clean": "小",
+      "start": 94.7342,
+      "end": 94.9742
+    },
+    {
+      "index": 279,
+      "word": "山",
+      "clean": "山",
+      "start": 94.9742,
+      "end": 95.2142
+    },
+    {
+      "index": 280,
+      "word": "坡",
+      "clean": "坡",
+      "start": 95.2142,
+      "end": 95.4542
+    },
+    {
+      "index": 281,
+      "word": "旁",
+      "clean": "旁",
+      "start": 95.4542,
+      "end": 95.9342
+    },
+    {
+      "index": 282,
+      "word": "红",
+      "clean": "红",
+      "start": 96.6763,
+      "end": 96.9963
+    },
+    {
+      "index": 283,
+      "word": "蘑",
+      "clean": "蘑",
+      "start": 96.9963,
+      "end": 97.1563
+    },
+    {
+      "index": 284,
+      "word": "菇",
+      "clean": "菇",
+      "start": 97.1563,
+      "end": 97.3163
+    },
+    {
+      "index": 285,
+      "word": "小",
+      "clean": "小",
+      "start": 97.3163,
+      "end": 97.6363
+    },
+    {
+      "index": 286,
+      "word": "屋",
+      "clean": "屋",
+      "start": 97.6363,
+      "end": 97.7963
+    },
+    {
+      "index": 287,
+      "word": "的",
+      "clean": "的",
+      "start": 97.7963,
+      "end": 97.8763
+    },
+    {
+      "index": 288,
+      "word": "小",
+      "clean": "小",
+      "start": 97.8763,
+      "end": 98.0363
+    },
+    {
+      "index": 289,
+      "word": "烟",
+      "clean": "烟",
+      "start": 98.0363,
+      "end": 98.3563
+    },
+    {
+      "index": 290,
+      "word": "囱",
+      "clean": "囱",
+      "start": 98.3563,
+      "end": 98.7563
+    },
+    {
+      "index": 291,
+      "word": "冒",
+      "clean": "冒",
+      "start": 99.1563,
+      "end": 99.3963
+    },
+    {
+      "index": 292,
+      "word": "着",
+      "clean": "着",
+      "start": 99.3963,
+      "end": 99.4763
+    },
+    {
+      "index": 293,
+      "word": "淡",
+      "clean": "淡",
+      "start": 99.4763,
+      "end": 99.7163
+    },
+    {
+      "index": 294,
+      "word": "淡",
+      "clean": "淡",
+      "start": 99.7163,
+      "end": 99.8763
+    },
+    {
+      "index": 295,
+      "word": "的",
+      "clean": "的",
+      "start": 99.8763,
+      "end": 99.9563
+    },
+    {
+      "index": 296,
+      "word": "白",
+      "clean": "白",
+      "start": 99.9563,
+      "end": 100.1963
+    },
+    {
+      "index": 297,
+      "word": "烟",
+      "clean": "烟",
+      "start": 100.3563,
+      "end": 100.5163
+    },
+    {
+      "index": 298,
+      "word": "圆",
+      "clean": "圆",
+      "start": 101.5563,
+      "end": 101.7963
+    },
+    {
+      "index": 299,
+      "word": "圆",
+      "clean": "圆",
+      "start": 101.7963,
+      "end": 101.8763
+    },
+    {
+      "index": 300,
+      "word": "的",
+      "clean": "的",
+      "start": 101.8763,
+      "end": 101.9563
+    },
+    {
+      "index": 301,
+      "word": "窗",
+      "clean": "窗",
+      "start": 101.9563,
+      "end": 102.2763
+    },
+    {
+      "index": 302,
+      "word": "户",
+      "clean": "户",
+      "start": 102.2763,
+      "end": 102.4363
+    },
+    {
+      "index": 303,
+      "word": "亮",
+      "clean": "亮",
+      "start": 102.4363,
+      "end": 102.7563
+    },
+    {
+      "index": 304,
+      "word": "着",
+      "clean": "着",
+      "start": 102.7563,
+      "end": 103.3163
+    },
+    {
+      "index": 305,
+      "word": "暖",
+      "clean": "暖",
+      "start": 103.4763,
+      "end": 103.8763
+    },
+    {
+      "index": 306,
+      "word": "黄",
+      "clean": "黄",
+      "start": 103.8763,
+      "end": 104.1163
+    },
+    {
+      "index": 307,
+      "word": "的",
+      "clean": "的",
+      "start": 104.1163,
+      "end": 104.1963
+    },
+    {
+      "index": 308,
+      "word": "光",
+      "clean": "光",
+      "start": 104.1963,
+      "end": 104.5963
+    },
+    {
+      "index": 309,
+      "word": "一",
+      "clean": "一",
+      "start": 105.3456,
+      "end": 105.5056
+    },
+    {
+      "index": 310,
+      "word": "只",
+      "clean": "只",
+      "start": 105.5056,
+      "end": 105.9056
+    },
+    {
+      "index": 311,
+      "word": "穿",
+      "clean": "穿",
+      "start": 105.9056,
+      "end": 106.2256
+    },
+    {
+      "index": 312,
+      "word": "着",
+      "clean": "着",
+      "start": 106.2256,
+      "end": 106.3856
+    },
+    {
+      "index": 313,
+      "word": "浅",
+      "clean": "浅",
+      "start": 106.3856,
+      "end": 106.7056
+    },
+    {
+      "index": 314,
+      "word": "紫",
+      "clean": "紫",
+      "start": 106.7056,
+      "end": 106.9456
+    },
+    {
+      "index": 315,
+      "word": "色",
+      "clean": "色",
+      "start": 106.9456,
+      "end": 107.2656
+    },
+    {
+      "index": 316,
+      "word": "睡",
+      "clean": "睡",
+      "start": 107.2656,
+      "end": 107.5056
+    },
+    {
+      "index": 317,
+      "word": "衣",
+      "clean": "衣",
+      "start": 107.5056,
+      "end": 107.6656
+    },
+    {
+      "index": 318,
+      "word": "的",
+      "clean": "的",
+      "start": 107.6656,
+      "end": 107.7456
+    },
+    {
+      "index": 319,
+      "word": "小",
+      "clean": "小",
+      "start": 107.7456,
+      "end": 108.0656
+    },
+    {
+      "index": 320,
+      "word": "兔",
+      "clean": "兔",
+      "start": 108.0656,
+      "end": 108.3856
+    },
+    {
+      "index": 321,
+      "word": "子",
+      "clean": "子",
+      "start": 108.3856,
+      "end": 108.7856
+    },
+    {
+      "index": 322,
+      "word": "抱",
+      "clean": "抱",
+      "start": 109.1056,
+      "end": 109.2656
+    },
+    {
+      "index": 323,
+      "word": "紧",
+      "clean": "紧",
+      "start": 109.2656,
+      "end": 109.5056
+    },
+    {
+      "index": 324,
+      "word": "粉",
+      "clean": "粉",
+      "start": 109.5056,
+      "end": 109.7456
+    },
+    {
+      "index": 325,
+      "word": "粉",
+      "clean": "粉",
+      "start": 109.7456,
+      "end": 109.8256
+    },
+    {
+      "index": 326,
+      "word": "的",
+      "clean": "的",
+      "start": 109.8256,
+      "end": 109.9856
+    },
+    {
+      "index": 327,
+      "word": "软",
+      "clean": "软",
+      "start": 109.9856,
+      "end": 110.1456
+    },
+    {
+      "index": 328,
+      "word": "抱",
+      "clean": "抱",
+      "start": 110.1456,
+      "end": 110.3856
+    },
+    {
+      "index": 329,
+      "word": "枕",
+      "clean": "枕",
+      "start": 110.3856,
+      "end": 110.7856
+    },
+    {
+      "index": 330,
+      "word": "站",
+      "clean": "站",
+      "start": 111.1856,
+      "end": 111.4256
+    },
+    {
+      "index": 331,
+      "word": "在",
+      "clean": "在",
+      "start": 111.4256,
+      "end": 111.5856
+    },
+    {
+      "index": 332,
+      "word": "门",
+      "clean": "门",
+      "start": 111.5856,
+      "end": 111.7456
+    },
+    {
+      "index": 333,
+      "word": "口",
+      "clean": "口",
+      "start": 111.7456,
+      "end": 112.0656
+    },
+    {
+      "index": 334,
+      "word": "直",
+      "clean": "直",
+      "start": 112.0656,
+      "end": 112.2256
+    },
+    {
+      "index": 335,
+      "word": "打",
+      "clean": "打",
+      "start": 112.2256,
+      "end": 112.4656
+    },
+    {
+      "index": 336,
+      "word": "盹",
+      "clean": "盹",
+      "start": 112.4656,
+      "end": 112.7856
+    },
+    {
+      "index": 337,
+      "word": "阿",
+      "clean": "阿",
+      "start": 113.5343,
+      "end": 113.6943
+    },
+    {
+      "index": 338,
+      "word": "橘",
+      "clean": "橘",
+      "start": 113.6943,
+      "end": 114.0143
+    },
+    {
+      "index": 339,
+      "word": "把",
+      "clean": "把",
+      "start": 114.0143,
+      "end": 114.1743
+    },
+    {
+      "index": 340,
+      "word": "第",
+      "clean": "第",
+      "start": 114.1743,
+      "end": 114.3343
+    },
+    {
+      "index": 341,
+      "word": "二",
+      "clean": "二",
+      "start": 114.3343,
+      "end": 114.4943
+    },
+    {
+      "index": 342,
+      "word": "颗",
+      "clean": "颗",
+      "start": 114.4943,
+      "end": 114.6543
+    },
+    {
+      "index": 343,
+      "word": "小",
+      "clean": "小",
+      "start": 114.6543,
+      "end": 114.8143
+    },
+    {
+      "index": 344,
+      "word": "星",
+      "clean": "星",
+      "start": 114.8143,
+      "end": 115.1343
+    },
+    {
+      "index": 345,
+      "word": "星",
+      "clean": "星",
+      "start": 115.1343,
+      "end": 115.5343
+    },
+    {
+      "index": 346,
+      "word": "放",
+      "clean": "放",
+      "start": 115.5343,
+      "end": 115.6943
+    },
+    {
+      "index": 347,
+      "word": "在",
+      "clean": "在",
+      "start": 115.6943,
+      "end": 115.8543
+    },
+    {
+      "index": 348,
+      "word": "石",
+      "clean": "石",
+      "start": 115.8543,
+      "end": 116.0943
+    },
+    {
+      "index": 349,
+      "word": "阶",
+      "clean": "阶",
+      "start": 116.0943,
+      "end": 116.3343
+    },
+    {
+      "index": 350,
+      "word": "上",
+      "clean": "上",
+      "start": 116.3343,
+      "end": 116.6543
+    },
+    {
+      "index": 351,
+      "word": "像",
+      "clean": "像",
+      "start": 117.0543,
+      "end": 117.3743
+    },
+    {
+      "index": 352,
+      "word": "一",
+      "clean": "一",
+      "start": 117.3743,
+      "end": 117.4543
+    },
+    {
+      "index": 353,
+      "word": "盏",
+      "clean": "盏",
+      "start": 117.4543,
+      "end": 117.6943
+    },
+    {
+      "index": 354,
+      "word": "安",
+      "clean": "安",
+      "start": 117.6943,
+      "end": 117.9343
+    },
+    {
+      "index": 355,
+      "word": "心",
+      "clean": "心",
+      "start": 117.9343,
+      "end": 118.1743
+    },
+    {
+      "index": 356,
+      "word": "的",
+      "clean": "的",
+      "start": 118.1743,
+      "end": 118.2543
+    },
+    {
+      "index": 357,
+      "word": "小",
+      "clean": "小",
+      "start": 118.2543,
+      "end": 118.4143
+    },
+    {
+      "index": 358,
+      "word": "夜",
+      "clean": "夜",
+      "start": 118.4143,
+      "end": 118.5743
+    },
+    {
+      "index": 359,
+      "word": "灯",
+      "clean": "灯",
+      "start": 118.5743,
+      "end": 118.8943
+    },
+    {
+      "index": 360,
+      "word": "挥",
+      "clean": "挥",
+      "start": 119.4543,
+      "end": 119.7743
+    },
+    {
+      "index": 361,
+      "word": "手",
+      "clean": "手",
+      "start": 119.7743,
+      "end": 120.2543
+    },
+    {
+      "index": 362,
+      "word": "和",
+      "clean": "和",
+      "start": 120.2543,
+      "end": 120.4943
+    },
+    {
+      "index": 363,
+      "word": "小",
+      "clean": "小",
+      "start": 120.4943,
+      "end": 120.7343
+    },
+    {
+      "index": 364,
+      "word": "兔",
+      "clean": "兔",
+      "start": 120.7343,
+      "end": 120.8943
+    },
+    {
+      "index": 365,
+      "word": "子",
+      "clean": "子",
+      "start": 120.8943,
+      "end": 121.0543
+    },
+    {
+      "index": 366,
+      "word": "道",
+      "clean": "道",
+      "start": 121.0543,
+      "end": 121.2143
+    },
+    {
+      "index": 367,
+      "word": "别",
+      "clean": "别",
+      "start": 121.2143,
+      "end": 121.5343
+    },
+    {
+      "index": 368,
+      "word": "晚",
+      "clean": "晚",
+      "start": 122.328,
+      "end": 122.568
+    },
+    {
+      "index": 369,
+      "word": "安",
+      "clean": "安",
+      "start": 122.568,
+      "end": 122.728
+    },
+    {
+      "index": 370,
+      "word": "啦",
+      "clean": "啦",
+      "start": 122.728,
+      "end": 123.128
+    },
+    {
+      "index": 371,
+      "word": "小",
+      "clean": "小",
+      "start": 123.128,
+      "end": 123.368
+    },
+    {
+      "index": 372,
+      "word": "兔",
+      "clean": "兔",
+      "start": 123.368,
+      "end": 123.608
+    },
+    {
+      "index": 373,
+      "word": "子",
+      "clean": "子",
+      "start": 123.608,
+      "end": 124.008
+    },
+    {
+      "index": 374,
+      "word": "小",
+      "clean": "小",
+      "start": 124.328,
+      "end": 124.648
+    },
+    {
+      "index": 375,
+      "word": "星",
+      "clean": "星",
+      "start": 124.648,
+      "end": 124.888
+    },
+    {
+      "index": 376,
+      "word": "星",
+      "clean": "星",
+      "start": 124.888,
+      "end": 125.048
+    },
+    {
+      "index": 377,
+      "word": "陪",
+      "clean": "陪",
+      "start": 125.048,
+      "end": 125.288
+    },
+    {
+      "index": 378,
+      "word": "着",
+      "clean": "着",
+      "start": 125.288,
+      "end": 125.448
+    },
+    {
+      "index": 379,
+      "word": "你",
+      "clean": "你",
+      "start": 125.448,
+      "end": 125.768
+    },
+    {
+      "index": 380,
+      "word": "慢",
+      "clean": "慢",
+      "start": 126.408,
+      "end": 126.648
+    },
+    {
+      "index": 381,
+      "word": "慢",
+      "clean": "慢",
+      "start": 126.648,
+      "end": 126.888
+    },
+    {
+      "index": 382,
+      "word": "闭",
+      "clean": "闭",
+      "start": 126.888,
+      "end": 126.968
+    },
+    {
+      "index": 383,
+      "word": "上",
+      "clean": "上",
+      "start": 126.968,
+      "end": 127.208
+    },
+    {
+      "index": 384,
+      "word": "眼",
+      "clean": "眼",
+      "start": 127.208,
+      "end": 127.768
+    },
+    {
+      "index": 385,
+      "word": "呼",
+      "clean": "呼",
+      "start": 128.248,
+      "end": 128.968
+    },
+    {
+      "index": 386,
+      "word": "继",
+      "clean": "继",
+      "start": 130.2651,
+      "end": 130.4251
+    },
+    {
+      "index": 387,
+      "word": "续",
+      "clean": "续",
+      "start": 130.4251,
+      "end": 130.5851
+    },
+    {
+      "index": 388,
+      "word": "往",
+      "clean": "往",
+      "start": 130.5851,
+      "end": 130.8251
+    },
+    {
+      "index": 389,
+      "word": "前",
+      "clean": "前",
+      "start": 130.8251,
+      "end": 131.0651
+    },
+    {
+      "index": 390,
+      "word": "走",
+      "clean": "走",
+      "start": 131.0651,
+      "end": 131.3851
+    },
+    {
+      "index": 391,
+      "word": "呀",
+      "clean": "呀",
+      "start": 131.3851,
+      "end": 131.8651
+    },
+    {
+      "index": 392,
+      "word": "穿",
+      "clean": "穿",
+      "start": 132.5051,
+      "end": 132.8251
+    },
+    {
+      "index": 393,
+      "word": "过",
+      "clean": "过",
+      "start": 132.8251,
+      "end": 133.2251
+    },
+    {
+      "index": 394,
+      "word": "开",
+      "clean": "开",
+      "start": 133.2251,
+      "end": 133.5451
+    },
+    {
+      "index": 395,
+      "word": "满",
+      "clean": "满",
+      "start": 133.5451,
+      "end": 133.7851
+    },
+    {
+      "index": 396,
+      "word": "小",
+      "clean": "小",
+      "start": 133.7851,
+      "end": 134.0251
+    },
+    {
+      "index": 397,
+      "word": "花",
+      "clean": "花",
+      "start": 134.0251,
+      "end": 134.3451
+    },
+    {
+      "index": 398,
+      "word": "的",
+      "clean": "的",
+      "start": 134.3451,
+      "end": 134.4251
+    },
+    {
+      "index": 399,
+      "word": "草",
+      "clean": "草",
+      "start": 134.4251,
+      "end": 134.7451
+    },
+    {
+      "index": 400,
+      "word": "地",
+      "clean": "地",
+      "start": 134.7451,
+      "end": 135.2251
+    },
+    {
+      "index": 401,
+      "word": "来",
+      "clean": "来",
+      "start": 135.8651,
+      "end": 136.0251
+    },
+    {
+      "index": 402,
+      "word": "到",
+      "clean": "到",
+      "start": 136.0251,
+      "end": 136.2651
+    },
+    {
+      "index": 403,
+      "word": "了",
+      "clean": "了",
+      "start": 136.2651,
+      "end": 136.3451
+    },
+    {
+      "index": 404,
+      "word": "一",
+      "clean": "一",
+      "start": 136.3451,
+      "end": 136.5051
+    },
+    {
+      "index": 405,
+      "word": "片",
+      "clean": "片",
+      "start": 136.5051,
+      "end": 136.9051
+    },
+    {
+      "index": 406,
+      "word": "安",
+      "clean": "安",
+      "start": 136.9851,
+      "end": 137.2251
+    },
+    {
+      "index": 407,
+      "word": "静",
+      "clean": "静",
+      "start": 137.2251,
+      "end": 137.5451
+    },
+    {
+      "index": 408,
+      "word": "的",
+      "clean": "的",
+      "start": 137.5451,
+      "end": 137.7851
+    },
+    {
+      "index": 409,
+      "word": "月",
+      "clean": "月",
+      "start": 137.7851,
+      "end": 138.1051
+    },
+    {
+      "index": 410,
+      "word": "光",
+      "clean": "光",
+      "start": 138.1051,
+      "end": 138.4251
+    },
+    {
+      "index": 411,
+      "word": "荷",
+      "clean": "荷",
+      "start": 138.4251,
+      "end": 138.6651
+    },
+    {
+      "index": 412,
+      "word": "塘",
+      "clean": "塘",
+      "start": 138.6651,
+      "end": 139.2251
+    },
+    {
+      "index": 413,
+      "word": "弯",
+      "clean": "弯",
+      "start": 140.018,
+      "end": 140.258
+    },
+    {
+      "index": 414,
+      "word": "弯",
+      "clean": "弯",
+      "start": 140.258,
+      "end": 140.418
+    },
+    {
+      "index": 415,
+      "word": "的",
+      "clean": "的",
+      "start": 140.418,
+      "end": 140.498
+    },
+    {
+      "index": 416,
+      "word": "月",
+      "clean": "月",
+      "start": 140.498,
+      "end": 140.738
+    },
+    {
+      "index": 417,
+      "word": "亮",
+      "clean": "亮",
+      "start": 140.738,
+      "end": 141.138
+    },
+    {
+      "index": 418,
+      "word": "倒",
+      "clean": "倒",
+      "start": 141.138,
+      "end": 141.298
+    },
+    {
+      "index": 419,
+      "word": "映",
+      "clean": "映",
+      "start": 141.298,
+      "end": 141.458
+    },
+    {
+      "index": 420,
+      "word": "在",
+      "clean": "在",
+      "start": 141.458,
+      "end": 141.538
+    },
+    {
+      "index": 421,
+      "word": "水",
+      "clean": "水",
+      "start": 141.538,
+      "end": 141.778
+    },
+    {
+      "index": 422,
+      "word": "面",
+      "clean": "面",
+      "start": 141.778,
+      "end": 142.098
+    },
+    {
+      "index": 423,
+      "word": "上",
+      "clean": "上",
+      "start": 142.098,
+      "end": 142.498
+    },
+    {
+      "index": 424,
+      "word": "几",
+      "clean": "几",
+      "start": 143.058,
+      "end": 143.218
+    },
+    {
+      "index": 425,
+      "word": "朵",
+      "clean": "朵",
+      "start": 143.218,
+      "end": 143.378
+    },
+    {
+      "index": 426,
+      "word": "粉",
+      "clean": "粉",
+      "start": 143.378,
+      "end": 143.698
+    },
+    {
+      "index": 427,
+      "word": "色",
+      "clean": "色",
+      "start": 143.698,
+      "end": 143.778
+    },
+    {
+      "index": 428,
+      "word": "的",
+      "clean": "的",
+      "start": 143.778,
+      "end": 143.858
+    },
+    {
+      "index": 429,
+      "word": "荷",
+      "clean": "荷",
+      "start": 143.858,
+      "end": 144.018
+    },
+    {
+      "index": 430,
+      "word": "花",
+      "clean": "花",
+      "start": 144.018,
+      "end": 144.258
+    },
+    {
+      "index": 431,
+      "word": "苞",
+      "clean": "苞",
+      "start": 144.258,
+      "end": 144.578
+    },
+    {
+      "index": 432,
+      "word": "也",
+      "clean": "也",
+      "start": 144.818,
+      "end": 144.898
+    },
+    {
+      "index": 433,
+      "word": "合",
+      "clean": "合",
+      "start": 144.898,
+      "end": 145.138
+    },
+    {
+      "index": 434,
+      "word": "拢",
+      "clean": "拢",
+      "start": 145.138,
+      "end": 145.298
+    },
+    {
+      "index": 435,
+      "word": "花",
+      "clean": "花",
+      "start": 145.298,
+      "end": 145.538
+    },
+    {
+      "index": 436,
+      "word": "瓣",
+      "clean": "瓣",
+      "start": 145.538,
+      "end": 145.858
+    },
+    {
+      "index": 437,
+      "word": "睡",
+      "clean": "睡",
+      "start": 145.858,
+      "end": 146.098
+    },
+    {
+      "index": 438,
+      "word": "着",
+      "clean": "着",
+      "start": 146.098,
+      "end": 146.418
+    },
+    {
+      "index": 439,
+      "word": "了",
+      "clean": "了",
+      "start": 146.418,
+      "end": 146.658
+    },
+    {
+      "index": 440,
+      "word": "大",
+      "clean": "大",
+      "start": 147.454,
+      "end": 147.694
+    },
+    {
+      "index": 441,
+      "word": "大",
+      "clean": "大",
+      "start": 147.694,
+      "end": 147.934
+    },
+    {
+      "index": 442,
+      "word": "的",
+      "clean": "的",
+      "start": 147.934,
+      "end": 148.014
+    },
+    {
+      "index": 443,
+      "word": "荷",
+      "clean": "荷",
+      "start": 148.014,
+      "end": 148.254
+    },
+    {
+      "index": 444,
+      "word": "叶",
+      "clean": "叶",
+      "start": 148.254,
+      "end": 148.494
+    },
+    {
+      "index": 445,
+      "word": "上",
+      "clean": "上",
+      "start": 148.494,
+      "end": 149.134
+    },
+    {
+      "index": 446,
+      "word": "坐",
+      "clean": "坐",
+      "start": 149.374,
+      "end": 149.534
+    },
+    {
+      "index": 447,
+      "word": "着",
+      "clean": "着",
+      "start": 149.534,
+      "end": 149.694
+    },
+    {
+      "index": 448,
+      "word": "一",
+      "clean": "一",
+      "start": 149.694,
+      "end": 149.774
+    },
+    {
+      "index": 449,
+      "word": "只",
+      "clean": "只",
+      "start": 149.774,
+      "end": 150.014
+    },
+    {
+      "index": 450,
+      "word": "绿",
+      "clean": "绿",
+      "start": 150.014,
+      "end": 150.174
+    },
+    {
+      "index": 451,
+      "word": "绿",
+      "clean": "绿",
+      "start": 150.174,
+      "end": 150.334
+    },
+    {
+      "index": 452,
+      "word": "的",
+      "clean": "的",
+      "start": 150.334,
+      "end": 150.494
+    },
+    {
+      "index": 453,
+      "word": "小",
+      "clean": "小",
+      "start": 150.494,
+      "end": 150.654
+    },
+    {
+      "index": 454,
+      "word": "青",
+      "clean": "青",
+      "start": 150.654,
+      "end": 150.974
+    },
+    {
+      "index": 455,
+      "word": "蛙",
+      "clean": "蛙",
+      "start": 150.974,
+      "end": 151.214
+    },
+    {
+      "index": 456,
+      "word": "眯",
+      "clean": "眯",
+      "start": 151.934,
+      "end": 152.174
+    },
+    {
+      "index": 457,
+      "word": "起",
+      "clean": "起",
+      "start": 152.174,
+      "end": 152.334
+    },
+    {
+      "index": 458,
+      "word": "眼",
+      "clean": "眼",
+      "start": 152.414,
+      "end": 152.574
+    },
+    {
+      "index": 459,
+      "word": "睛",
+      "clean": "睛",
+      "start": 152.574,
+      "end": 152.734
+    },
+    {
+      "index": 460,
+      "word": "微",
+      "clean": "微",
+      "start": 152.734,
+      "end": 152.894
+    },
+    {
+      "index": 461,
+      "word": "笑",
+      "clean": "笑",
+      "start": 152.894,
+      "end": 153.294
+    },
+    {
+      "index": 462,
+      "word": "着",
+      "clean": "着",
+      "start": 153.294,
+      "end": 153.614
+    },
+    {
+      "index": 463,
+      "word": "一",
+      "clean": "一",
+      "start": 153.854,
+      "end": 154.174
+    },
+    {
+      "index": 464,
+      "word": "动",
+      "clean": "动",
+      "start": 154.174,
+      "end": 154.574
+    },
+    {
+      "index": 465,
+      "word": "也",
+      "clean": "也",
+      "start": 154.574,
+      "end": 154.734
+    },
+    {
+      "index": 466,
+      "word": "不",
+      "clean": "不",
+      "start": 154.734,
+      "end": 154.894
+    },
+    {
+      "index": 467,
+      "word": "想",
+      "clean": "想",
+      "start": 154.894,
+      "end": 155.214
+    },
+    {
+      "index": 468,
+      "word": "动",
+      "clean": "动",
+      "start": 155.214,
+      "end": 155.454
+    },
+    {
+      "index": 469,
+      "word": "阿",
+      "clean": "阿",
+      "start": 156.2469,
+      "end": 156.4069
+    },
+    {
+      "index": 470,
+      "word": "橘",
+      "clean": "橘",
+      "start": 156.4069,
+      "end": 157.0469
+    },
+    {
+      "index": 471,
+      "word": "轻",
+      "clean": "轻",
+      "start": 157.0469,
+      "end": 157.3669
+    },
+    {
+      "index": 472,
+      "word": "轻",
+      "clean": "轻",
+      "start": 157.3669,
+      "end": 157.6069
+    },
+    {
+      "index": 473,
+      "word": "跪",
+      "clean": "跪",
+      "start": 157.6069,
+      "end": 157.8469
+    },
+    {
+      "index": 474,
+      "word": "在",
+      "clean": "在",
+      "start": 157.8469,
+      "end": 158.0069
+    },
+    {
+      "index": 475,
+      "word": "木",
+      "clean": "木",
+      "start": 158.0069,
+      "end": 158.1669
+    },
+    {
+      "index": 476,
+      "word": "桥",
+      "clean": "桥",
+      "start": 158.1669,
+      "end": 158.4869
+    },
+    {
+      "index": 477,
+      "word": "边",
+      "clean": "边",
+      "start": 158.4869,
+      "end": 158.8069
+    },
+    {
+      "index": 478,
+      "word": "放",
+      "clean": "放",
+      "start": 159.2069,
+      "end": 159.4469
+    },
+    {
+      "index": 479,
+      "word": "飞",
+      "clean": "飞",
+      "start": 159.4469,
+      "end": 159.6069
+    },
+    {
+      "index": 480,
+      "word": "第",
+      "clean": "第",
+      "start": 159.6069,
+      "end": 159.7669
+    },
+    {
+      "index": 481,
+      "word": "三",
+      "clean": "三",
+      "start": 159.7669,
+      "end": 160.0069
+    },
+    {
+      "index": 482,
+      "word": "颗",
+      "clean": "颗",
+      "start": 160.0069,
+      "end": 160.1669
+    },
+    {
+      "index": 483,
+      "word": "小",
+      "clean": "小",
+      "start": 160.1669,
+      "end": 160.4069
+    },
+    {
+      "index": 484,
+      "word": "星",
+      "clean": "星",
+      "start": 160.4069,
+      "end": 160.7269
+    },
+    {
+      "index": 485,
+      "word": "星",
+      "clean": "星",
+      "start": 160.7269,
+      "end": 161.0469
+    },
+    {
+      "index": 486,
+      "word": "陪",
+      "clean": "陪",
+      "start": 161.9269,
+      "end": 162.0869
+    },
+    {
+      "index": 487,
+      "word": "萤",
+      "clean": "萤",
+      "start": 162.0869,
+      "end": 162.3269
+    },
+    {
+      "index": 488,
+      "word": "火",
+      "clean": "火",
+      "start": 162.3269,
+      "end": 162.4869
+    },
+    {
+      "index": 489,
+      "word": "虫",
+      "clean": "虫",
+      "start": 162.4869,
+      "end": 162.8869
+    },
+    {
+      "index": 490,
+      "word": "一",
+      "clean": "一",
+      "start": 163.2069,
+      "end": 163.3669
+    },
+    {
+      "index": 491,
+      "word": "起",
+      "clean": "起",
+      "start": 163.3669,
+      "end": 163.6069
+    },
+    {
+      "index": 492,
+      "word": "照",
+      "clean": "照",
+      "start": 163.6069,
+      "end": 163.8469
+    },
+    {
+      "index": 493,
+      "word": "亮",
+      "clean": "亮",
+      "start": 163.8469,
+      "end": 164.0869
+    },
+    {
+      "index": 494,
+      "word": "小",
+      "clean": "小",
+      "start": 164.0869,
+      "end": 164.3269
+    },
+    {
+      "index": 495,
+      "word": "小",
+      "clean": "小",
+      "start": 164.3269,
+      "end": 164.5669
+    },
+    {
+      "index": 496,
+      "word": "的",
+      "clean": "的",
+      "start": 164.5669,
+      "end": 164.6469
+    },
+    {
+      "index": 497,
+      "word": "荷",
+      "clean": "荷",
+      "start": 164.6469,
+      "end": 164.8069
+    },
+    {
+      "index": 498,
+      "word": "塘",
+      "clean": "塘",
+      "start": 164.8069,
+      "end": 165.3669
+    },
+    {
+      "index": 499,
+      "word": "晚",
+      "clean": "晚",
+      "start": 166.2131,
+      "end": 166.4531
+    },
+    {
+      "index": 500,
+      "word": "安",
+      "clean": "安",
+      "start": 166.4531,
+      "end": 166.6931
+    },
+    {
+      "index": 501,
+      "word": "啦",
+      "clean": "啦",
+      "start": 166.6931,
+      "end": 167.0931
+    },
+    {
+      "index": 502,
+      "word": "小",
+      "clean": "小",
+      "start": 167.0931,
+      "end": 167.4131
+    },
+    {
+      "index": 503,
+      "word": "青",
+      "clean": "青",
+      "start": 167.4131,
+      "end": 167.6531
+    },
+    {
+      "index": 504,
+      "word": "蛙",
+      "clean": "蛙",
+      "start": 167.6531,
+      "end": 167.9731
+    },
+    {
+      "index": 505,
+      "word": "小",
+      "clean": "小",
+      "start": 168.2931,
+      "end": 168.6131
+    },
+    {
+      "index": 506,
+      "word": "星",
+      "clean": "星",
+      "start": 168.6131,
+      "end": 168.7731
+    },
+    {
+      "index": 507,
+      "word": "星",
+      "clean": "星",
+      "start": 168.7731,
+      "end": 168.9331
+    },
+    {
+      "index": 508,
+      "word": "陪",
+      "clean": "陪",
+      "start": 168.9331,
+      "end": 169.2531
+    },
+    {
+      "index": 509,
+      "word": "着",
+      "clean": "着",
+      "start": 169.2531,
+      "end": 169.4131
+    },
+    {
+      "index": 510,
+      "word": "你",
+      "clean": "你",
+      "start": 169.4131,
+      "end": 169.8131
+    },
+    {
+      "index": 511,
+      "word": "慢",
+      "clean": "慢",
+      "start": 169.9731,
+      "end": 170.2131
+    },
+    {
+      "index": 512,
+      "word": "慢",
+      "clean": "慢",
+      "start": 170.2131,
+      "end": 170.4531
+    },
+    {
+      "index": 513,
+      "word": "闭",
+      "clean": "闭",
+      "start": 170.4531,
+      "end": 170.6131
+    },
+    {
+      "index": 514,
+      "word": "上",
+      "clean": "上",
+      "start": 170.6131,
+      "end": 170.8531
+    },
+    {
+      "index": 515,
+      "word": "眼",
+      "clean": "眼",
+      "start": 170.8531,
+      "end": 171.4131
+    },
+    {
+      "index": 516,
+      "word": "呼",
+      "clean": "呼",
+      "start": 172.4531,
+      "end": 172.7731
+    },
+    {
+      "index": 517,
+      "word": "再",
+      "clean": "再",
+      "start": 174.1722,
+      "end": 174.4122
+    },
+    {
+      "index": 518,
+      "word": "往",
+      "clean": "往",
+      "start": 174.4122,
+      "end": 174.7322
+    },
+    {
+      "index": 519,
+      "word": "森",
+      "clean": "森",
+      "start": 174.7322,
+      "end": 174.9722
+    },
+    {
+      "index": 520,
+      "word": "林",
+      "clean": "林",
+      "start": 174.9722,
+      "end": 175.1322
+    },
+    {
+      "index": 521,
+      "word": "深",
+      "clean": "深",
+      "start": 175.1322,
+      "end": 175.3722
+    },
+    {
+      "index": 522,
+      "word": "处",
+      "clean": "处",
+      "start": 175.3722,
+      "end": 175.5322
+    },
+    {
+      "index": 523,
+      "word": "走",
+      "clean": "走",
+      "start": 175.5322,
+      "end": 175.7722
+    },
+    {
+      "index": 524,
+      "word": "一",
+      "clean": "一",
+      "start": 175.7722,
+      "end": 175.8522
+    },
+    {
+      "index": 525,
+      "word": "点",
+      "clean": "点",
+      "start": 175.8522,
+      "end": 176.4122
+    },
+    {
+      "index": 526,
+      "word": "有",
+      "clean": "有",
+      "start": 176.8922,
+      "end": 177.0522
+    },
+    {
+      "index": 527,
+      "word": "一",
+      "clean": "一",
+      "start": 177.0522,
+      "end": 177.1322
+    },
+    {
+      "index": 528,
+      "word": "棵",
+      "clean": "棵",
+      "start": 177.1322,
+      "end": 177.3722
+    },
+    {
+      "index": 529,
+      "word": "长",
+      "clean": "长",
+      "start": 177.3722,
+      "end": 177.6122
+    },
+    {
+      "index": 530,
+      "word": "满",
+      "clean": "满",
+      "start": 177.6122,
+      "end": 177.7722
+    },
+    {
+      "index": 531,
+      "word": "青",
+      "clean": "青",
+      "start": 177.7722,
+      "end": 178.0122
+    },
+    {
+      "index": 532,
+      "word": "苔",
+      "clean": "苔",
+      "start": 178.0122,
+      "end": 178.3322
+    },
+    {
+      "index": 533,
+      "word": "和",
+      "clean": "和",
+      "start": 178.3322,
+      "end": 178.4922
+    },
+    {
+      "index": 534,
+      "word": "小",
+      "clean": "小",
+      "start": 178.4922,
+      "end": 178.6522
+    },
+    {
+      "index": 535,
+      "word": "橡",
+      "clean": "橡",
+      "start": 178.6522,
+      "end": 178.8922
+    },
+    {
+      "index": 536,
+      "word": "果",
+      "clean": "果",
+      "start": 178.8922,
+      "end": 179.0522
+    },
+    {
+      "index": 537,
+      "word": "的",
+      "clean": "的",
+      "start": 179.0522,
+      "end": 179.1322
+    },
+    {
+      "index": 538,
+      "word": "古",
+      "clean": "古",
+      "start": 179.1322,
+      "end": 179.3722
+    },
+    {
+      "index": 539,
+      "word": "老",
+      "clean": "老",
+      "start": 179.3722,
+      "end": 179.5322
+    },
+    {
+      "index": 540,
+      "word": "大",
+      "clean": "大",
+      "start": 179.5322,
+      "end": 179.7722
+    },
+    {
+      "index": 541,
+      "word": "树",
+      "clean": "树",
+      "start": 179.7722,
+      "end": 180.0922
+    },
+    {
+      "index": 542,
+      "word": "温",
+      "clean": "温",
+      "start": 180.9412,
+      "end": 181.1812
+    },
+    {
+      "index": 543,
+      "word": "暖",
+      "clean": "暖",
+      "start": 181.1812,
+      "end": 181.2612
+    },
+    {
+      "index": 544,
+      "word": "的",
+      "clean": "的",
+      "start": 181.2612,
+      "end": 181.4212
+    },
+    {
+      "index": 545,
+      "word": "树",
+      "clean": "树",
+      "start": 181.4212,
+      "end": 181.6612
+    },
+    {
+      "index": 546,
+      "word": "洞",
+      "clean": "洞",
+      "start": 181.6612,
+      "end": 181.9012
+    },
+    {
+      "index": 547,
+      "word": "里",
+      "clean": "里",
+      "start": 181.9012,
+      "end": 182.2212
+    },
+    {
+      "index": 548,
+      "word": "铺",
+      "clean": "铺",
+      "start": 182.3012,
+      "end": 182.4612
+    },
+    {
+      "index": 549,
+      "word": "着",
+      "clean": "着",
+      "start": 182.4612,
+      "end": 182.6212
+    },
+    {
+      "index": 550,
+      "word": "软",
+      "clean": "软",
+      "start": 182.6212,
+      "end": 182.8612
+    },
+    {
+      "index": 551,
+      "word": "软",
+      "clean": "软",
+      "start": 182.8612,
+      "end": 183.0212
+    },
+    {
+      "index": 552,
+      "word": "的",
+      "clean": "的",
+      "start": 183.0212,
+      "end": 183.1012
+    },
+    {
+      "index": 553,
+      "word": "枕",
+      "clean": "枕",
+      "start": 183.1012,
+      "end": 183.4212
+    },
+    {
+      "index": 554,
+      "word": "头",
+      "clean": "头",
+      "start": 183.4212,
+      "end": 183.8212
+    },
+    {
+      "index": 555,
+      "word": "一",
+      "clean": "一",
+      "start": 184.5412,
+      "end": 184.6212
+    },
+    {
+      "index": 556,
+      "word": "只",
+      "clean": "只",
+      "start": 184.6212,
+      "end": 184.7812
+    },
+    {
+      "index": 557,
+      "word": "小",
+      "clean": "小",
+      "start": 184.7812,
+      "end": 185.0212
+    },
+    {
+      "index": 558,
+      "word": "刺",
+      "clean": "刺",
+      "start": 185.0212,
+      "end": 185.3412
+    },
+    {
+      "index": 559,
+      "word": "猬",
+      "clean": "猬",
+      "start": 185.3412,
+      "end": 185.7412
+    },
+    {
+      "index": 560,
+      "word": "围",
+      "clean": "围",
+      "start": 185.7412,
+      "end": 185.9012
+    },
+    {
+      "index": 561,
+      "word": "着",
+      "clean": "着",
+      "start": 185.9012,
+      "end": 186.0612
+    },
+    {
+      "index": 562,
+      "word": "米",
+      "clean": "米",
+      "start": 186.0612,
+      "end": 186.2212
+    },
+    {
+      "index": 563,
+      "word": "白",
+      "clean": "白",
+      "start": 186.2212,
+      "end": 186.4612
+    },
+    {
+      "index": 564,
+      "word": "色",
+      "clean": "色",
+      "start": 186.4612,
+      "end": 186.6212
+    },
+    {
+      "index": 565,
+      "word": "小",
+      "clean": "小",
+      "start": 186.6212,
+      "end": 186.8612
+    },
+    {
+      "index": 566,
+      "word": "围",
+      "clean": "围",
+      "start": 186.8612,
+      "end": 187.0212
+    },
+    {
+      "index": 567,
+      "word": "巾",
+      "clean": "巾",
+      "start": 187.0212,
+      "end": 187.4212
+    },
+    {
+      "index": 568,
+      "word": "蜷",
+      "clean": "蜷",
+      "start": 187.4212,
+      "end": 187.7412
+    },
+    {
+      "index": 569,
+      "word": "在",
+      "clean": "在",
+      "start": 187.7412,
+      "end": 187.9012
+    },
+    {
+      "index": 570,
+      "word": "里",
+      "clean": "里",
+      "start": 187.9012,
+      "end": 188.1412
+    },
+    {
+      "index": 571,
+      "word": "面",
+      "clean": "面",
+      "start": 188.1412,
+      "end": 188.4612
+    },
+    {
+      "index": 572,
+      "word": "它",
+      "clean": "它",
+      "start": 189.3074,
+      "end": 189.4674
+    },
+    {
+      "index": 573,
+      "word": "盖",
+      "clean": "盖",
+      "start": 189.4674,
+      "end": 189.7074
+    },
+    {
+      "index": 574,
+      "word": "着",
+      "clean": "着",
+      "start": 189.7074,
+      "end": 189.8674
+    },
+    {
+      "index": 575,
+      "word": "金",
+      "clean": "金",
+      "start": 189.8674,
+      "end": 190.1874
+    },
+    {
+      "index": 576,
+      "word": "黄",
+      "clean": "黄",
+      "start": 190.1874,
+      "end": 190.4274
+    },
+    {
+      "index": 577,
+      "word": "色",
+      "clean": "色",
+      "start": 190.4274,
+      "end": 190.5874
+    },
+    {
+      "index": 578,
+      "word": "的",
+      "clean": "的",
+      "start": 190.5874,
+      "end": 190.7474
+    },
+    {
+      "index": 579,
+      "word": "落",
+      "clean": "落",
+      "start": 190.7474,
+      "end": 190.9074
+    },
+    {
+      "index": 580,
+      "word": "叶",
+      "clean": "叶",
+      "start": 190.9074,
+      "end": 191.0674
+    },
+    {
+      "index": 581,
+      "word": "小",
+      "clean": "小",
+      "start": 191.0674,
+      "end": 191.3874
+    },
+    {
+      "index": 582,
+      "word": "被",
+      "clean": "被",
+      "start": 191.3874,
+      "end": 191.7074
+    },
+    {
+      "index": 583,
+      "word": "子",
+      "clean": "子",
+      "start": 191.7074,
+      "end": 192.0274
+    },
+    {
+      "index": 584,
+      "word": "阿",
+      "clean": "阿",
+      "start": 192.6674,
+      "end": 192.9074
+    },
+    {
+      "index": 585,
+      "word": "橘",
+      "clean": "橘",
+      "start": 192.9074,
+      "end": 193.3074
+    },
+    {
+      "index": 586,
+      "word": "把",
+      "clean": "把",
+      "start": 193.3874,
+      "end": 193.5474
+    },
+    {
+      "index": 587,
+      "word": "第",
+      "clean": "第",
+      "start": 193.5474,
+      "end": 193.7074
+    },
+    {
+      "index": 588,
+      "word": "四",
+      "clean": "四",
+      "start": 193.7074,
+      "end": 193.8674
+    },
+    {
+      "index": 589,
+      "word": "颗",
+      "clean": "颗",
+      "start": 193.8674,
+      "end": 194.0274
+    },
+    {
+      "index": 590,
+      "word": "小",
+      "clean": "小",
+      "start": 194.0274,
+      "end": 194.2674
+    },
+    {
+      "index": 591,
+      "word": "星",
+      "clean": "星",
+      "start": 194.2674,
+      "end": 194.5074
+    },
+    {
+      "index": 592,
+      "word": "星",
+      "clean": "星",
+      "start": 194.5074,
+      "end": 194.9074
+    },
+    {
+      "index": 593,
+      "word": "安",
+      "clean": "安",
+      "start": 195.2274,
+      "end": 195.3874
+    },
+    {
+      "index": 594,
+      "word": "安",
+      "clean": "安",
+      "start": 195.3874,
+      "end": 195.5474
+    },
+    {
+      "index": 595,
+      "word": "静",
+      "clean": "静",
+      "start": 195.5474,
+      "end": 195.8674
+    },
+    {
+      "index": 596,
+      "word": "静",
+      "clean": "静",
+      "start": 195.8674,
+      "end": 196.1074
+    },
+    {
+      "index": 597,
+      "word": "地",
+      "clean": "地",
+      "start": 196.1074,
+      "end": 196.3474
+    },
+    {
+      "index": 598,
+      "word": "放",
+      "clean": "放",
+      "start": 196.5874,
+      "end": 196.9074
+    },
+    {
+      "index": 599,
+      "word": "在",
+      "clean": "在",
+      "start": 196.9074,
+      "end": 196.9874
+    },
+    {
+      "index": 600,
+      "word": "了",
+      "clean": "了",
+      "start": 196.9874,
+      "end": 197.1474
+    },
+    {
+      "index": 601,
+      "word": "木",
+      "clean": "木",
+      "start": 197.1474,
+      "end": 197.3074
+    },
+    {
+      "index": 602,
+      "word": "台",
+      "clean": "台",
+      "start": 197.3074,
+      "end": 197.4674
+    },
+    {
+      "index": 603,
+      "word": "阶",
+      "clean": "阶",
+      "start": 197.4674,
+      "end": 197.7874
+    },
+    {
+      "index": 604,
+      "word": "上",
+      "clean": "上",
+      "start": 197.7874,
+      "end": 198.0274
+    },
+    {
+      "index": 605,
+      "word": "晚",
+      "clean": "晚",
+      "start": 199.0036,
+      "end": 199.0836
+    },
+    {
+      "index": 606,
+      "word": "安",
+      "clean": "安",
+      "start": 199.0836,
+      "end": 199.3236
+    },
+    {
+      "index": 607,
+      "word": "啦",
+      "clean": "啦",
+      "start": 199.3236,
+      "end": 199.6436
+    },
+    {
+      "index": 608,
+      "word": "小",
+      "clean": "小",
+      "start": 199.6436,
+      "end": 199.8036
+    },
+    {
+      "index": 609,
+      "word": "刺",
+      "clean": "刺",
+      "start": 199.8036,
+      "end": 200.0436
+    },
+    {
+      "index": 610,
+      "word": "猬",
+      "clean": "猬",
+      "start": 200.0436,
+      "end": 200.3636
+    },
+    {
+      "index": 611,
+      "word": "小",
+      "clean": "小",
+      "start": 200.6036,
+      "end": 200.8436
+    },
+    {
+      "index": 612,
+      "word": "星",
+      "clean": "星",
+      "start": 200.8436,
+      "end": 201.0836
+    },
+    {
+      "index": 613,
+      "word": "星",
+      "clean": "星",
+      "start": 201.0836,
+      "end": 201.2436
+    },
+    {
+      "index": 614,
+      "word": "陪",
+      "clean": "陪",
+      "start": 201.2436,
+      "end": 201.4836
+    },
+    {
+      "index": 615,
+      "word": "着",
+      "clean": "着",
+      "start": 201.4836,
+      "end": 201.5636
+    },
+    {
+      "index": 616,
+      "word": "你",
+      "clean": "你",
+      "start": 201.5636,
+      "end": 201.9636
+    },
+    {
+      "index": 617,
+      "word": "慢",
+      "clean": "慢",
+      "start": 202.2836,
+      "end": 202.4436
+    },
+    {
+      "index": 618,
+      "word": "慢",
+      "clean": "慢",
+      "start": 202.4436,
+      "end": 202.6036
+    },
+    {
+      "index": 619,
+      "word": "闭",
+      "clean": "闭",
+      "start": 202.6036,
+      "end": 202.7636
+    },
+    {
+      "index": 620,
+      "word": "上",
+      "clean": "上",
+      "start": 202.7636,
+      "end": 202.9236
+    },
+    {
+      "index": 621,
+      "word": "眼",
+      "clean": "眼",
+      "start": 202.9236,
+      "end": 203.4836
+    },
+    {
+      "index": 622,
+      "word": "呼",
+      "clean": "呼",
+      "start": 204.2036,
+      "end": 204.2836
+    },
+    {
+      "index": 623,
+      "word": "现",
+      "clean": "现",
+      "start": 206.712,
+      "end": 207.032
+    },
+    {
+      "index": 624,
+      "word": "在",
+      "clean": "在",
+      "start": 207.032,
+      "end": 207.432
+    },
+    {
+      "index": 625,
+      "word": "棕",
+      "clean": "棕",
+      "start": 207.752,
+      "end": 207.992
+    },
+    {
+      "index": 626,
+      "word": "色",
+      "clean": "色",
+      "start": 207.992,
+      "end": 208.152
+    },
+    {
+      "index": 627,
+      "word": "邮",
+      "clean": "邮",
+      "start": 208.152,
+      "end": 208.312
+    },
+    {
+      "index": 628,
+      "word": "差",
+      "clean": "差",
+      "start": 208.312,
+      "end": 208.472
+    },
+    {
+      "index": 629,
+      "word": "包",
+      "clean": "包",
+      "start": 208.472,
+      "end": 208.712
+    },
+    {
+      "index": 630,
+      "word": "里",
+      "clean": "里",
+      "start": 208.712,
+      "end": 209.032
+    },
+    {
+      "index": 631,
+      "word": "只",
+      "clean": "只",
+      "start": 209.352,
+      "end": 209.432
+    },
+    {
+      "index": 632,
+      "word": "剩",
+      "clean": "剩",
+      "start": 209.432,
+      "end": 209.672
+    },
+    {
+      "index": 633,
+      "word": "下",
+      "clean": "下",
+      "start": 209.672,
+      "end": 209.912
+    },
+    {
+      "index": 634,
+      "word": "最",
+      "clean": "最",
+      "start": 209.912,
+      "end": 210.072
+    },
+    {
+      "index": 635,
+      "word": "后",
+      "clean": "后",
+      "start": 210.072,
+      "end": 210.312
+    },
+    {
+      "index": 636,
+      "word": "一",
+      "clean": "一",
+      "start": 210.312,
+      "end": 210.472
+    },
+    {
+      "index": 637,
+      "word": "颗",
+      "clean": "颗",
+      "start": 210.472,
+      "end": 210.952
+    },
+    {
+      "index": 638,
+      "word": "最",
+      "clean": "最",
+      "start": 211.272,
+      "end": 211.512
+    },
+    {
+      "index": 639,
+      "word": "暖",
+      "clean": "暖",
+      "start": 211.512,
+      "end": 212.232
+    },
+    {
+      "index": 640,
+      "word": "最",
+      "clean": "最",
+      "start": 212.472,
+      "end": 212.792
+    },
+    {
+      "index": 641,
+      "word": "温",
+      "clean": "温",
+      "start": 212.792,
+      "end": 213.032
+    },
+    {
+      "index": 642,
+      "word": "柔",
+      "clean": "柔",
+      "start": 213.032,
+      "end": 213.112
+    },
+    {
+      "index": 643,
+      "word": "的",
+      "clean": "的",
+      "start": 213.112,
+      "end": 213.272
+    },
+    {
+      "index": 644,
+      "word": "小",
+      "clean": "小",
+      "start": 213.272,
+      "end": 213.512
+    },
+    {
+      "index": 645,
+      "word": "星",
+      "clean": "星",
+      "start": 213.512,
+      "end": 213.752
+    },
+    {
+      "index": 646,
+      "word": "星",
+      "clean": "星",
+      "start": 213.752,
+      "end": 213.992
+    },
+    {
+      "index": 647,
+      "word": "啦",
+      "clean": "啦",
+      "start": 213.992,
+      "end": 214.312
+    },
+    {
+      "index": 648,
+      "word": "月",
+      "clean": "月",
+      "start": 215.211,
+      "end": 215.451
+    },
+    {
+      "index": 649,
+      "word": "亮",
+      "clean": "亮",
+      "start": 215.451,
+      "end": 215.691
+    },
+    {
+      "index": 650,
+      "word": "船",
+      "clean": "船",
+      "start": 215.691,
+      "end": 216.251
+    },
+    {
+      "index": 651,
+      "word": "停",
+      "clean": "停",
+      "start": 216.571,
+      "end": 216.811
+    },
+    {
+      "index": 652,
+      "word": "在",
+      "clean": "在",
+      "start": 216.811,
+      "end": 216.971
+    },
+    {
+      "index": 653,
+      "word": "安",
+      "clean": "安",
+      "start": 216.971,
+      "end": 217.211
+    },
+    {
+      "index": 654,
+      "word": "静",
+      "clean": "静",
+      "start": 217.211,
+      "end": 217.451
+    },
+    {
+      "index": 655,
+      "word": "的",
+      "clean": "的",
+      "start": 217.451,
+      "end": 217.531
+    },
+    {
+      "index": 656,
+      "word": "屋",
+      "clean": "屋",
+      "start": 217.531,
+      "end": 217.771
+    },
+    {
+      "index": 657,
+      "word": "顶",
+      "clean": "顶",
+      "start": 217.771,
+      "end": 218.011
+    },
+    {
+      "index": 658,
+      "word": "上",
+      "clean": "上",
+      "start": 218.011,
+      "end": 218.251
+    },
+    {
+      "index": 659,
+      "word": "方",
+      "clean": "方",
+      "start": 218.251,
+      "end": 218.651
+    },
+    {
+      "index": 660,
+      "word": "星",
+      "clean": "星",
+      "start": 219.531,
+      "end": 219.851
+    },
+    {
+      "index": 661,
+      "word": "河",
+      "clean": "河",
+      "start": 219.851,
+      "end": 220.091
+    },
+    {
+      "index": 662,
+      "word": "像",
+      "clean": "像",
+      "start": 220.091,
+      "end": 220.331
+    },
+    {
+      "index": 663,
+      "word": "亮",
+      "clean": "亮",
+      "start": 220.331,
+      "end": 220.571
+    },
+    {
+      "index": 664,
+      "word": "晶",
+      "clean": "晶",
+      "start": 220.571,
+      "end": 220.731
+    },
+    {
+      "index": 665,
+      "word": "晶",
+      "clean": "晶",
+      "start": 220.731,
+      "end": 220.891
+    },
+    {
+      "index": 666,
+      "word": "的",
+      "clean": "的",
+      "start": 220.891,
+      "end": 220.971
+    },
+    {
+      "index": 667,
+      "word": "彩",
+      "clean": "彩",
+      "start": 220.971,
+      "end": 221.291
+    },
+    {
+      "index": 668,
+      "word": "带",
+      "clean": "带",
+      "start": 221.291,
+      "end": 221.611
+    },
+    {
+      "index": 669,
+      "word": "一",
+      "clean": "一",
+      "start": 221.611,
+      "end": 221.611
+    },
+    {
+      "index": 670,
+      "word": "样",
+      "clean": "样",
+      "start": 221.611,
+      "end": 221.931
+    },
+    {
+      "index": 671,
+      "word": "铺",
+      "clean": "铺",
+      "start": 222.091,
+      "end": 222.331
+    },
+    {
+      "index": 672,
+      "word": "满",
+      "clean": "满",
+      "start": 222.331,
+      "end": 222.571
+    },
+    {
+      "index": 673,
+      "word": "夜",
+      "clean": "夜",
+      "start": 222.571,
+      "end": 222.731
+    },
+    {
+      "index": 674,
+      "word": "空",
+      "clean": "空",
+      "start": 222.731,
+      "end": 223.131
+    },
+    {
+      "index": 675,
+      "word": "阿",
+      "clean": "阿",
+      "start": 224.029,
+      "end": 224.189
+    },
+    {
+      "index": 676,
+      "word": "橘",
+      "clean": "橘",
+      "start": 224.189,
+      "end": 224.509
+    },
+    {
+      "index": 677,
+      "word": "捧",
+      "clean": "捧",
+      "start": 224.509,
+      "end": 224.669
+    },
+    {
+      "index": 678,
+      "word": "着",
+      "clean": "着",
+      "start": 224.669,
+      "end": 224.829
+    },
+    {
+      "index": 679,
+      "word": "小",
+      "clean": "小",
+      "start": 224.829,
+      "end": 225.069
+    },
+    {
+      "index": 680,
+      "word": "星",
+      "clean": "星",
+      "start": 225.069,
+      "end": 225.309
+    },
+    {
+      "index": 681,
+      "word": "星",
+      "clean": "星",
+      "start": 225.309,
+      "end": 225.789
+    },
+    {
+      "index": 682,
+      "word": "踮",
+      "clean": "踮",
+      "start": 225.949,
+      "end": 226.109
+    },
+    {
+      "index": 683,
+      "word": "起",
+      "clean": "起",
+      "start": 226.109,
+      "end": 226.349
+    },
+    {
+      "index": 684,
+      "word": "脚",
+      "clean": "脚",
+      "start": 226.349,
+      "end": 226.589
+    },
+    {
+      "index": 685,
+      "word": "尖",
+      "clean": "尖",
+      "start": 226.589,
+      "end": 226.909
+    },
+    {
+      "index": 686,
+      "word": "沿",
+      "clean": "沿",
+      "start": 227.549,
+      "end": 227.709
+    },
+    {
+      "index": 687,
+      "word": "着",
+      "clean": "着",
+      "start": 227.709,
+      "end": 227.789
+    },
+    {
+      "index": 688,
+      "word": "金",
+      "clean": "金",
+      "start": 227.789,
+      "end": 228.029
+    },
+    {
+      "index": 689,
+      "word": "色",
+      "clean": "色",
+      "start": 228.029,
+      "end": 228.269
+    },
+    {
+      "index": 690,
+      "word": "月",
+      "clean": "月",
+      "start": 228.269,
+      "end": 228.429
+    },
+    {
+      "index": 691,
+      "word": "光",
+      "clean": "光",
+      "start": 228.429,
+      "end": 228.669
+    },
+    {
+      "index": 692,
+      "word": "桥",
+      "clean": "桥",
+      "start": 228.669,
+      "end": 229.229
+    },
+    {
+      "index": 693,
+      "word": "轻",
+      "clean": "轻",
+      "start": 229.469,
+      "end": 229.709
+    },
+    {
+      "index": 694,
+      "word": "轻",
+      "clean": "轻",
+      "start": 229.709,
+      "end": 229.949
+    },
+    {
+      "index": 695,
+      "word": "走",
+      "clean": "走",
+      "start": 229.949,
+      "end": 230.189
+    },
+    {
+      "index": 696,
+      "word": "向",
+      "clean": "向",
+      "start": 230.189,
+      "end": 230.429
+    },
+    {
+      "index": 697,
+      "word": "你",
+      "clean": "你",
+      "start": 230.429,
+      "end": 230.509
+    },
+    {
+      "index": 698,
+      "word": "的",
+      "clean": "的",
+      "start": 230.509,
+      "end": 230.589
+    },
+    {
+      "index": 699,
+      "word": "窗",
+      "clean": "窗",
+      "start": 230.589,
+      "end": 230.909
+    },
+    {
+      "index": 700,
+      "word": "台",
+      "clean": "台",
+      "start": 230.909,
+      "end": 231.309
+    },
+    {
+      "index": 701,
+      "word": "窗",
+      "clean": "窗",
+      "start": 232.4561,
+      "end": 232.8561
+    },
+    {
+      "index": 702,
+      "word": "帘",
+      "clean": "帘",
+      "start": 232.8561,
+      "end": 233.0961
+    },
+    {
+      "index": 703,
+      "word": "被",
+      "clean": "被",
+      "start": 233.0961,
+      "end": 233.2561
+    },
+    {
+      "index": 704,
+      "word": "风",
+      "clean": "风",
+      "start": 233.2561,
+      "end": 233.4961
+    },
+    {
+      "index": 705,
+      "word": "轻",
+      "clean": "轻",
+      "start": 233.4961,
+      "end": 233.8161
+    },
+    {
+      "index": 706,
+      "word": "轻",
+      "clean": "轻",
+      "start": 233.8161,
+      "end": 234.0561
+    },
+    {
+      "index": 707,
+      "word": "吹",
+      "clean": "吹",
+      "start": 234.0561,
+      "end": 234.2961
+    },
+    {
+      "index": 708,
+      "word": "起",
+      "clean": "起",
+      "start": 234.2961,
+      "end": 234.8561
+    },
+    {
+      "index": 709,
+      "word": "阿",
+      "clean": "阿",
+      "start": 235.8961,
+      "end": 236.0561
+    },
+    {
+      "index": 710,
+      "word": "橘",
+      "clean": "橘",
+      "start": 236.0561,
+      "end": 236.3761
+    },
+    {
+      "index": 711,
+      "word": "悄",
+      "clean": "悄",
+      "start": 236.3761,
+      "end": 236.6161
+    },
+    {
+      "index": 712,
+      "word": "悄",
+      "clean": "悄",
+      "start": 236.6161,
+      "end": 236.8561
+    },
+    {
+      "index": 713,
+      "word": "走",
+      "clean": "走",
+      "start": 236.8561,
+      "end": 236.9361
+    },
+    {
+      "index": 714,
+      "word": "进",
+      "clean": "进",
+      "start": 236.9361,
+      "end": 237.0961
+    },
+    {
+      "index": 715,
+      "word": "房",
+      "clean": "房",
+      "start": 237.0961,
+      "end": 237.4161
+    },
+    {
+      "index": 716,
+      "word": "间",
+      "clean": "间",
+      "start": 237.4161,
+      "end": 237.7361
+    },
+    {
+      "index": 717,
+      "word": "看",
+      "clean": "看",
+      "start": 238.4561,
+      "end": 238.6961
+    },
+    {
+      "index": 718,
+      "word": "见",
+      "clean": "见",
+      "start": 238.6961,
+      "end": 238.9361
+    },
+    {
+      "index": 719,
+      "word": "你",
+      "clean": "你",
+      "start": 238.9361,
+      "end": 239.0161
+    },
+    {
+      "index": 720,
+      "word": "盖",
+      "clean": "盖",
+      "start": 239.0161,
+      "end": 239.1761
+    },
+    {
+      "index": 721,
+      "word": "着",
+      "clean": "着",
+      "start": 239.1761,
+      "end": 239.2561
+    },
+    {
+      "index": 722,
+      "word": "拼",
+      "clean": "拼",
+      "start": 239.2561,
+      "end": 239.4961
+    },
+    {
+      "index": 723,
+      "word": "布",
+      "clean": "布",
+      "start": 239.4961,
+      "end": 239.6561
+    },
+    {
+      "index": 724,
+      "word": "小",
+      "clean": "小",
+      "start": 239.6561,
+      "end": 239.8961
+    },
+    {
+      "index": 725,
+      "word": "被",
+      "clean": "被",
+      "start": 239.8961,
+      "end": 240.2161
+    },
+    {
+      "index": 726,
+      "word": "子",
+      "clean": "子",
+      "start": 240.2161,
+      "end": 240.6161
+    },
+    {
+      "index": 727,
+      "word": "睡",
+      "clean": "睡",
+      "start": 241.0961,
+      "end": 241.4961
+    },
+    {
+      "index": 728,
+      "word": "得",
+      "clean": "得",
+      "start": 241.4961,
+      "end": 241.5761
+    },
+    {
+      "index": 729,
+      "word": "正",
+      "clean": "正",
+      "start": 241.5761,
+      "end": 241.8161
+    },
+    {
+      "index": 730,
+      "word": "香",
+      "clean": "香",
+      "start": 241.8161,
+      "end": 242.2161
+    },
+    {
+      "index": 731,
+      "word": "床",
+      "clean": "床",
+      "start": 243.1655,
+      "end": 243.4855
+    },
+    {
+      "index": 732,
+      "word": "头",
+      "clean": "头",
+      "start": 243.4855,
+      "end": 243.6455
+    },
+    {
+      "index": 733,
+      "word": "柜",
+      "clean": "柜",
+      "start": 243.6455,
+      "end": 243.8855
+    },
+    {
+      "index": 734,
+      "word": "上",
+      "clean": "上",
+      "start": 243.8855,
+      "end": 244.0455
+    },
+    {
+      "index": 735,
+      "word": "的",
+      "clean": "的",
+      "start": 244.0455,
+      "end": 244.1255
+    },
+    {
+      "index": 736,
+      "word": "小",
+      "clean": "小",
+      "start": 244.1255,
+      "end": 244.3655
+    },
+    {
+      "index": 737,
+      "word": "提",
+      "clean": "提",
+      "start": 244.3655,
+      "end": 244.5255
+    },
+    {
+      "index": 738,
+      "word": "灯",
+      "clean": "灯",
+      "start": 244.5255,
+      "end": 244.9255
+    },
+    {
+      "index": 739,
+      "word": "亮",
+      "clean": "亮",
+      "start": 245.1655,
+      "end": 245.4055
+    },
+    {
+      "index": 740,
+      "word": "着",
+      "clean": "着",
+      "start": 245.4055,
+      "end": 245.4855
+    },
+    {
+      "index": 741,
+      "word": "柔",
+      "clean": "柔",
+      "start": 245.4855,
+      "end": 245.7255
+    },
+    {
+      "index": 742,
+      "word": "柔",
+      "clean": "柔",
+      "start": 245.7255,
+      "end": 245.8055
+    },
+    {
+      "index": 743,
+      "word": "的",
+      "clean": "的",
+      "start": 245.8855,
+      "end": 245.9655
+    },
+    {
+      "index": 744,
+      "word": "光",
+      "clean": "光",
+      "start": 245.9655,
+      "end": 246.2855
+    },
+    {
+      "index": 745,
+      "word": "阿",
+      "clean": "阿",
+      "start": 247.3255,
+      "end": 247.4855
+    },
+    {
+      "index": 746,
+      "word": "橘",
+      "clean": "橘",
+      "start": 247.4855,
+      "end": 247.8855
+    },
+    {
+      "index": 747,
+      "word": "把",
+      "clean": "把",
+      "start": 247.8855,
+      "end": 248.1255
+    },
+    {
+      "index": 748,
+      "word": "最",
+      "clean": "最",
+      "start": 248.1255,
+      "end": 248.2855
+    },
+    {
+      "index": 749,
+      "word": "后",
+      "clean": "后",
+      "start": 248.2855,
+      "end": 248.5255
+    },
+    {
+      "index": 750,
+      "word": "一",
+      "clean": "一",
+      "start": 248.5255,
+      "end": 248.6055
+    },
+    {
+      "index": 751,
+      "word": "颗",
+      "clean": "颗",
+      "start": 248.6055,
+      "end": 248.7655
+    },
+    {
+      "index": 752,
+      "word": "小",
+      "clean": "小",
+      "start": 248.7655,
+      "end": 249.0055
+    },
+    {
+      "index": 753,
+      "word": "星",
+      "clean": "星",
+      "start": 249.0055,
+      "end": 249.3255
+    },
+    {
+      "index": 754,
+      "word": "星",
+      "clean": "星",
+      "start": 249.3255,
+      "end": 249.7255
+    },
+    {
+      "index": 755,
+      "word": "放",
+      "clean": "放",
+      "start": 250.0455,
+      "end": 250.3655
+    },
+    {
+      "index": 756,
+      "word": "进",
+      "clean": "进",
+      "start": 250.3655,
+      "end": 250.6855
+    },
+    {
+      "index": 757,
+      "word": "你",
+      "clean": "你",
+      "start": 250.6855,
+      "end": 250.8455
+    },
+    {
+      "index": 758,
+      "word": "的",
+      "clean": "的",
+      "start": 250.8455,
+      "end": 250.9255
+    },
+    {
+      "index": 759,
+      "word": "小",
+      "clean": "小",
+      "start": 250.9255,
+      "end": 251.1655
+    },
+    {
+      "index": 760,
+      "word": "枕",
+      "clean": "枕",
+      "start": 251.1655,
+      "end": 251.3255
+    },
+    {
+      "index": 761,
+      "word": "头",
+      "clean": "头",
+      "start": 251.3255,
+      "end": 251.4055
+    },
+    {
+      "index": 762,
+      "word": "边",
+      "clean": "边",
+      "start": 251.4055,
+      "end": 251.7255
+    },
+    {
+      "index": 763,
+      "word": "你",
+      "clean": "你",
+      "start": 252.7244,
+      "end": 252.8844
+    },
+    {
+      "index": 764,
+      "word": "最",
+      "clean": "最",
+      "start": 252.8844,
+      "end": 253.2844
+    },
+    {
+      "index": 765,
+      "word": "喜",
+      "clean": "喜",
+      "start": 253.2844,
+      "end": 253.4444
+    },
+    {
+      "index": 766,
+      "word": "欢",
+      "clean": "欢",
+      "start": 253.4444,
+      "end": 253.6844
+    },
+    {
+      "index": 767,
+      "word": "的",
+      "clean": "的",
+      "start": 253.6844,
+      "end": 253.7644
+    },
+    {
+      "index": 768,
+      "word": "毛",
+      "clean": "毛",
+      "start": 253.7644,
+      "end": 254.0044
+    },
+    {
+      "index": 769,
+      "word": "绒",
+      "clean": "绒",
+      "start": 254.0044,
+      "end": 254.1644
+    },
+    {
+      "index": 770,
+      "word": "灰",
+      "clean": "灰",
+      "start": 254.1644,
+      "end": 254.4044
+    },
+    {
+      "index": 771,
+      "word": "色",
+      "clean": "色",
+      "start": 254.4044,
+      "end": 254.5644
+    },
+    {
+      "index": 772,
+      "word": "小",
+      "clean": "小",
+      "start": 254.5644,
+      "end": 254.8044
+    },
+    {
+      "index": 773,
+      "word": "花",
+      "clean": "花",
+      "start": 254.8044,
+      "end": 254.9644
+    },
+    {
+      "index": 774,
+      "word": "猫",
+      "clean": "猫",
+      "start": 254.9644,
+      "end": 255.2044
+    },
+    {
+      "index": 775,
+      "word": "花",
+      "clean": "花",
+      "start": 255.2044,
+      "end": 255.3644
+    },
+    {
+      "index": 776,
+      "word": "花",
+      "clean": "花",
+      "start": 255.3644,
+      "end": 255.7644
+    },
+    {
+      "index": 777,
+      "word": "正",
+      "clean": "正",
+      "start": 256.4044,
+      "end": 256.7244
+    },
+    {
+      "index": 778,
+      "word": "乖",
+      "clean": "乖",
+      "start": 256.7244,
+      "end": 256.9644
+    },
+    {
+      "index": 779,
+      "word": "乖",
+      "clean": "乖",
+      "start": 256.9644,
+      "end": 257.2044
+    },
+    {
+      "index": 780,
+      "word": "贴",
+      "clean": "贴",
+      "start": 257.2044,
+      "end": 257.5244
+    },
+    {
+      "index": 781,
+      "word": "在",
+      "clean": "在",
+      "start": 257.5244,
+      "end": 257.7644
+    },
+    {
+      "index": 782,
+      "word": "你",
+      "clean": "你",
+      "start": 257.7644,
+      "end": 257.9244
+    },
+    {
+      "index": 783,
+      "word": "的",
+      "clean": "的",
+      "start": 257.9244,
+      "end": 258.0044
+    },
+    {
+      "index": 784,
+      "word": "手",
+      "clean": "手",
+      "start": 258.0044,
+      "end": 258.3244
+    },
+    {
+      "index": 785,
+      "word": "边",
+      "clean": "边",
+      "start": 258.3244,
+      "end": 258.8044
+    },
+    {
+      "index": 786,
+      "word": "暖",
+      "clean": "暖",
+      "start": 259.5244,
+      "end": 259.8444
+    },
+    {
+      "index": 787,
+      "word": "暖",
+      "clean": "暖",
+      "start": 259.8444,
+      "end": 260.0844
+    },
+    {
+      "index": 788,
+      "word": "地",
+      "clean": "地",
+      "start": 260.0844,
+      "end": 260.1644
+    },
+    {
+      "index": 789,
+      "word": "陪",
+      "clean": "陪",
+      "start": 260.1644,
+      "end": 260.4844
+    },
+    {
+      "index": 790,
+      "word": "着",
+      "clean": "着",
+      "start": 260.4844,
+      "end": 260.6444
+    },
+    {
+      "index": 791,
+      "word": "你",
+      "clean": "你",
+      "start": 260.6444,
+      "end": 260.9644
+    },
+    {
+      "index": 792,
+      "word": "现",
+      "clean": "现",
+      "start": 262.0129,
+      "end": 262.2529
+    },
+    {
+      "index": 793,
+      "word": "在",
+      "clean": "在",
+      "start": 262.2529,
+      "end": 262.4929
+    },
+    {
+      "index": 794,
+      "word": "小",
+      "clean": "小",
+      "start": 262.4929,
+      "end": 262.6529
+    },
+    {
+      "index": 795,
+      "word": "脚",
+      "clean": "脚",
+      "start": 262.6529,
+      "end": 262.8129
+    },
+    {
+      "index": 796,
+      "word": "丫",
+      "clean": "丫",
+      "start": 262.8129,
+      "end": 262.9729
+    },
+    {
+      "index": 797,
+      "word": "暖",
+      "clean": "暖",
+      "start": 262.9729,
+      "end": 263.2929
+    },
+    {
+      "index": 798,
+      "word": "暖",
+      "clean": "暖",
+      "start": 263.2929,
+      "end": 263.6929
+    },
+    {
+      "index": 799,
+      "word": "的",
+      "clean": "的",
+      "start": 263.6929,
+      "end": 264.0129
+    },
+    {
+      "index": 800,
+      "word": "小",
+      "clean": "小",
+      "start": 264.4129,
+      "end": 264.7329
+    },
+    {
+      "index": 801,
+      "word": "手",
+      "clean": "手",
+      "start": 264.7329,
+      "end": 265.1329
+    },
+    {
+      "index": 802,
+      "word": "轻",
+      "clean": "轻",
+      "start": 265.1329,
+      "end": 265.3729
+    },
+    {
+      "index": 803,
+      "word": "轻",
+      "clean": "轻",
+      "start": 265.3729,
+      "end": 265.5329
+    },
+    {
+      "index": 804,
+      "word": "松",
+      "clean": "松",
+      "start": 265.5329,
+      "end": 265.7729
+    },
+    {
+      "index": 805,
+      "word": "开",
+      "clean": "开",
+      "start": 265.7729,
+      "end": 266.1729
+    },
+    {
+      "index": 806,
+      "word": "小",
+      "clean": "小",
+      "start": 266.7329,
+      "end": 266.9729
+    },
+    {
+      "index": 807,
+      "word": "肚",
+      "clean": "肚",
+      "start": 266.9729,
+      "end": 267.2129
+    },
+    {
+      "index": 808,
+      "word": "子",
+      "clean": "子",
+      "start": 267.2129,
+      "end": 267.6129
+    },
+    {
+      "index": 809,
+      "word": "像",
+      "clean": "像",
+      "start": 267.6129,
+      "end": 267.7729
+    },
+    {
+      "index": 810,
+      "word": "小",
+      "clean": "小",
+      "start": 267.7729,
+      "end": 267.9329
+    },
+    {
+      "index": 811,
+      "word": "波",
+      "clean": "波",
+      "start": 267.9329,
+      "end": 268.1729
+    },
+    {
+      "index": 812,
+      "word": "浪",
+      "clean": "浪",
+      "start": 268.1729,
+      "end": 268.4129
+    },
+    {
+      "index": 813,
+      "word": "一",
+      "clean": "一",
+      "start": 268.4129,
+      "end": 268.4929
+    },
+    {
+      "index": 814,
+      "word": "样",
+      "clean": "样",
+      "start": 268.4929,
+      "end": 268.8129
+    },
+    {
+      "index": 815,
+      "word": "慢",
+      "clean": "慢",
+      "start": 269.1329,
+      "end": 269.3729
+    },
+    {
+      "index": 816,
+      "word": "慢",
+      "clean": "慢",
+      "start": 269.3729,
+      "end": 269.8529
+    },
+    {
+      "index": 817,
+      "word": "一",
+      "clean": "一",
+      "start": 269.9329,
+      "end": 270.0929
+    },
+    {
+      "index": 818,
+      "word": "起",
+      "clean": "起",
+      "start": 270.0929,
+      "end": 270.4129
+    },
+    {
+      "index": 819,
+      "word": "一",
+      "clean": "一",
+      "start": 270.4129,
+      "end": 270.6529
+    },
+    {
+      "index": 820,
+      "word": "伏",
+      "clean": "伏",
+      "start": 270.6529,
+      "end": 271.0529
+    },
+    {
+      "index": 821,
+      "word": "阿",
+      "clean": "阿",
+      "start": 272.2019,
+      "end": 272.4419
+    },
+    {
+      "index": 822,
+      "word": "橘",
+      "clean": "橘",
+      "start": 272.4419,
+      "end": 273.0019
+    },
+    {
+      "index": 823,
+      "word": "站",
+      "clean": "站",
+      "start": 273.1619,
+      "end": 273.3219
+    },
+    {
+      "index": 824,
+      "word": "在",
+      "clean": "在",
+      "start": 273.3219,
+      "end": 273.4819
+    },
+    {
+      "index": 825,
+      "word": "地",
+      "clean": "地",
+      "start": 273.4819,
+      "end": 273.6419
+    },
+    {
+      "index": 826,
+      "word": "毯",
+      "clean": "毯",
+      "start": 273.6419,
+      "end": 273.9619
+    },
+    {
+      "index": 827,
+      "word": "上",
+      "clean": "上",
+      "start": 273.9619,
+      "end": 274.5219
+    },
+    {
+      "index": 828,
+      "word": "轻",
+      "clean": "轻",
+      "start": 274.6819,
+      "end": 274.9219
+    },
+    {
+      "index": 829,
+      "word": "轻",
+      "clean": "轻",
+      "start": 274.9219,
+      "end": 275.0819
+    },
+    {
+      "index": 830,
+      "word": "挥",
+      "clean": "挥",
+      "start": 275.0819,
+      "end": 275.2419
+    },
+    {
+      "index": 831,
+      "word": "挥",
+      "clean": "挥",
+      "start": 275.2419,
+      "end": 275.4819
+    },
+    {
+      "index": 832,
+      "word": "手",
+      "clean": "手",
+      "start": 275.4819,
+      "end": 275.8819
+    },
+    {
+      "index": 833,
+      "word": "踮",
+      "clean": "踮",
+      "start": 276.6819,
+      "end": 276.8419
+    },
+    {
+      "index": 834,
+      "word": "着",
+      "clean": "着",
+      "start": 276.8419,
+      "end": 277.0019
+    },
+    {
+      "index": 835,
+      "word": "脚",
+      "clean": "脚",
+      "start": 277.0019,
+      "end": 277.4819
+    },
+    {
+      "index": 836,
+      "word": "走",
+      "clean": "走",
+      "start": 277.6419,
+      "end": 277.8019
+    },
+    {
+      "index": 837,
+      "word": "出",
+      "clean": "出",
+      "start": 277.8019,
+      "end": 278.0419
+    },
+    {
+      "index": 838,
+      "word": "房",
+      "clean": "房",
+      "start": 278.0419,
+      "end": 278.2819
+    },
+    {
+      "index": 839,
+      "word": "间",
+      "clean": "间",
+      "start": 278.2819,
+      "end": 278.6019
+    },
+    {
+      "index": 840,
+      "word": "留",
+      "clean": "留",
+      "start": 279.5619,
+      "end": 279.8019
+    },
+    {
+      "index": 841,
+      "word": "下",
+      "clean": "下",
+      "start": 279.8019,
+      "end": 280.2819
+    },
+    {
+      "index": 842,
+      "word": "一",
+      "clean": "一",
+      "start": 280.4419,
+      "end": 280.5219
+    },
+    {
+      "index": 843,
+      "word": "屋",
+      "clean": "屋",
+      "start": 280.5219,
+      "end": 280.8419
+    },
+    {
+      "index": 844,
+      "word": "子",
+      "clean": "子",
+      "start": 280.8419,
+      "end": 280.9219
+    },
+    {
+      "index": 845,
+      "word": "软",
+      "clean": "软",
+      "start": 280.9219,
+      "end": 281.1619
+    },
+    {
+      "index": 846,
+      "word": "软",
+      "clean": "软",
+      "start": 281.1619,
+      "end": 281.3219
+    },
+    {
+      "index": 847,
+      "word": "的",
+      "clean": "的",
+      "start": 281.3219,
+      "end": 281.4019
+    },
+    {
+      "index": 848,
+      "word": "月",
+      "clean": "月",
+      "start": 281.4019,
+      "end": 281.6419
+    },
+    {
+      "index": 849,
+      "word": "光",
+      "clean": "光",
+      "start": 281.6419,
+      "end": 281.9619
+    },
+    {
+      "index": 850,
+      "word": "看",
+      "clean": "看",
+      "start": 283.509,
+      "end": 283.829
+    },
+    {
+      "index": 851,
+      "word": "呀",
+      "clean": "呀",
+      "start": 283.829,
+      "end": 284.309
+    },
+    {
+      "index": 852,
+      "word": "花",
+      "clean": "花",
+      "start": 284.549,
+      "end": 285.029
+    },
+    {
+      "index": 853,
+      "word": "花",
+      "clean": "花",
+      "start": 285.029,
+      "end": 285.509
+    },
+    {
+      "index": 854,
+      "word": "已",
+      "clean": "已",
+      "start": 285.509,
+      "end": 285.749
+    },
+    {
+      "index": 855,
+      "word": "经",
+      "clean": "经",
+      "start": 285.749,
+      "end": 285.909
+    },
+    {
+      "index": 856,
+      "word": "安",
+      "clean": "安",
+      "start": 285.909,
+      "end": 286.069
+    },
+    {
+      "index": 857,
+      "word": "心",
+      "clean": "心",
+      "start": 286.069,
+      "end": 286.309
+    },
+    {
+      "index": 858,
+      "word": "睡",
+      "clean": "睡",
+      "start": 286.309,
+      "end": 286.549
+    },
+    {
+      "index": 859,
+      "word": "着",
+      "clean": "着",
+      "start": 286.549,
+      "end": 286.789
+    },
+    {
+      "index": 860,
+      "word": "了",
+      "clean": "了",
+      "start": 286.789,
+      "end": 287.189
+    },
+    {
+      "index": 861,
+      "word": "粉",
+      "clean": "粉",
+      "start": 287.749,
+      "end": 287.989
+    },
+    {
+      "index": 862,
+      "word": "色",
+      "clean": "色",
+      "start": 287.989,
+      "end": 288.149
+    },
+    {
+      "index": 863,
+      "word": "的",
+      "clean": "的",
+      "start": 288.149,
+      "end": 288.229
+    },
+    {
+      "index": 864,
+      "word": "小",
+      "clean": "小",
+      "start": 288.229,
+      "end": 288.469
+    },
+    {
+      "index": 865,
+      "word": "肉",
+      "clean": "肉",
+      "start": 288.469,
+      "end": 288.629
+    },
+    {
+      "index": 866,
+      "word": "垫",
+      "clean": "垫",
+      "start": 288.629,
+      "end": 288.949
+    },
+    {
+      "index": 867,
+      "word": "软",
+      "clean": "软",
+      "start": 288.949,
+      "end": 289.109
+    },
+    {
+      "index": 868,
+      "word": "软",
+      "clean": "软",
+      "start": 289.109,
+      "end": 289.509
+    },
+    {
+      "index": 869,
+      "word": "的",
+      "clean": "的",
+      "start": 289.509,
+      "end": 289.749
+    },
+    {
+      "index": 870,
+      "word": "小",
+      "clean": "小",
+      "start": 290.229,
+      "end": 290.549
+    },
+    {
+      "index": 871,
+      "word": "星",
+      "clean": "星",
+      "start": 290.549,
+      "end": 290.789
+    },
+    {
+      "index": 872,
+      "word": "星",
+      "clean": "星",
+      "start": 290.789,
+      "end": 291.349
+    },
+    {
+      "index": 873,
+      "word": "就",
+      "clean": "就",
+      "start": 291.429,
+      "end": 291.589
+    },
+    {
+      "index": 874,
+      "word": "在",
+      "clean": "在",
+      "start": 291.589,
+      "end": 291.749
+    },
+    {
+      "index": 875,
+      "word": "它",
+      "clean": "它",
+      "start": 291.749,
+      "end": 291.989
+    },
+    {
+      "index": 876,
+      "word": "脸",
+      "clean": "脸",
+      "start": 291.989,
+      "end": 292.229
+    },
+    {
+      "index": 877,
+      "word": "颊",
+      "clean": "颊",
+      "start": 292.229,
+      "end": 292.549
+    },
+    {
+      "index": 878,
+      "word": "边",
+      "clean": "边",
+      "start": 292.549,
+      "end": 292.869
+    },
+    {
+      "index": 879,
+      "word": "守",
+      "clean": "守",
+      "start": 292.869,
+      "end": 293.189
+    },
+    {
+      "index": 880,
+      "word": "护",
+      "clean": "护",
+      "start": 293.189,
+      "end": 293.589
+    },
+    {
+      "index": 881,
+      "word": "着",
+      "clean": "着",
+      "start": 293.589,
+      "end": 293.829
+    },
+    {
+      "index": 882,
+      "word": "晚",
+      "clean": "晚",
+      "start": 295.6705,
+      "end": 295.8305
+    },
+    {
+      "index": 883,
+      "word": "安",
+      "clean": "安",
+      "start": 295.8305,
+      "end": 296.4705
+    },
+    {
+      "index": 884,
+      "word": "啦",
+      "clean": "啦",
+      "start": 296.4705,
+      "end": 296.4705
+    },
+    {
+      "index": 885,
+      "word": "花",
+      "clean": "花",
+      "start": 296.4705,
+      "end": 297.1905
+    },
+    {
+      "index": 886,
+      "word": "花",
+      "clean": "花",
+      "start": 297.1905,
+      "end": 297.1905
+    },
+    {
+      "index": 887,
+      "word": "小",
+      "clean": "小",
+      "start": 297.5105,
+      "end": 297.8305
+    },
+    {
+      "index": 888,
+      "word": "星",
+      "clean": "星",
+      "start": 297.8305,
+      "end": 298.0705
+    },
+    {
+      "index": 889,
+      "word": "星",
+      "clean": "星",
+      "start": 298.0705,
+      "end": 298.2305
+    },
+    {
+      "index": 890,
+      "word": "陪",
+      "clean": "陪",
+      "start": 298.2305,
+      "end": 298.4705
+    },
+    {
+      "index": 891,
+      "word": "着",
+      "clean": "着",
+      "start": 298.4705,
+      "end": 298.6305
+    },
+    {
+      "index": 892,
+      "word": "你",
+      "clean": "你",
+      "start": 298.6305,
+      "end": 299.1105
+    },
+    {
+      "index": 893,
+      "word": "慢",
+      "clean": "慢",
+      "start": 299.4305,
+      "end": 299.5905
+    },
+    {
+      "index": 894,
+      "word": "慢",
+      "clean": "慢",
+      "start": 299.5905,
+      "end": 299.9105
+    },
+    {
+      "index": 895,
+      "word": "闭",
+      "clean": "闭",
+      "start": 299.9105,
+      "end": 299.9905
+    },
+    {
+      "index": 896,
+      "word": "上",
+      "clean": "上",
+      "start": 299.9905,
+      "end": 300.2305
+    },
+    {
+      "index": 897,
+      "word": "眼",
+      "clean": "眼",
+      "start": 300.2305,
+      "end": 300.7905
+    },
+    {
+      "index": 898,
+      "word": "呼",
+      "clean": "呼",
+      "start": 301.2705,
+      "end": 301.8305
+    },
+    {
+      "index": 899,
+      "word": "晚",
+      "clean": "晚",
+      "start": 304.0777,
+      "end": 304.3177
+    },
+    {
+      "index": 900,
+      "word": "安",
+      "clean": "安",
+      "start": 304.3177,
+      "end": 304.5577
+    },
+    {
+      "index": 901,
+      "word": "啦",
+      "clean": "啦",
+      "start": 304.6377,
+      "end": 304.8777
+    },
+    {
+      "index": 902,
+      "word": "桃",
+      "clean": "桃",
+      "start": 304.8777,
+      "end": 305.1177
+    },
+    {
+      "index": 903,
+      "word": "子",
+      "clean": "子",
+      "start": 305.1177,
+      "end": 305.2777
+    },
+    {
+      "index": 904,
+      "word": "妹",
+      "clean": "妹",
+      "start": 305.2777,
+      "end": 305.4377
+    },
+    {
+      "index": 905,
+      "word": "妹",
+      "clean": "妹",
+      "start": 305.4377,
+      "end": 305.8377
+    },
+    {
+      "index": 906,
+      "word": "做",
+      "clean": "做",
+      "start": 306.1577,
+      "end": 306.3977
+    },
+    {
+      "index": 907,
+      "word": "个",
+      "clean": "个",
+      "start": 306.3977,
+      "end": 306.4777
+    },
+    {
+      "index": 908,
+      "word": "香",
+      "clean": "香",
+      "start": 306.4777,
+      "end": 306.7977
+    },
+    {
+      "index": 909,
+      "word": "香",
+      "clean": "香",
+      "start": 306.7977,
+      "end": 307.0377
+    },
+    {
+      "index": 910,
+      "word": "甜",
+      "clean": "甜",
+      "start": 307.0377,
+      "end": 307.2777
+    },
+    {
+      "index": 911,
+      "word": "甜",
+      "clean": "甜",
+      "start": 307.2777,
+      "end": 307.4377
+    },
+    {
+      "index": 912,
+      "word": "的",
+      "clean": "的",
+      "start": 307.4377,
+      "end": 307.5177
+    },
+    {
+      "index": 913,
+      "word": "好",
+      "clean": "好",
+      "start": 307.5177,
+      "end": 307.7577
+    },
+    {
+      "index": 914,
+      "word": "梦",
+      "clean": "梦",
+      "start": 307.7577,
+      "end": 307.9977
+    },
+    {
+      "index": 915,
+      "word": "吧",
+      "clean": "吧",
+      "start": 307.9977,
+      "end": 308.3177
+    }
+  ],
+  "captions": [
+    {
+      "start": 1.2,
+      "end": 9.242,
+      "text": "天慢慢黑下来啦，桃子妹妹，窗外的小风也停下来休息了。",
+      "shot": 1
+    },
+    {
+      "start": 9.652,
+      "end": 17.621,
+      "text": "你把香香的小被子拉到下巴边，怀里紧紧抱着软软的小花猫花花。",
+      "shot": 1
+    },
+    {
+      "start": 18.031,
+      "end": 26.389,
+      "text": "快看窗外，一艘木头做的月亮船，挂着发光的小星灯，轻轻划过云海。",
+      "shot": 1
+    },
+    {
+      "start": 26.799,
+      "end": 37.006,
+      "text": "戴着橘色毛线帽的小橘猫阿橘，背上棕色邮差包，手里捧着一颗暖暖的小星星。",
+      "shot": 1
+    },
+    {
+      "start": 37.416,
+      "end": 45.465,
+      "text": "今晚它的任务，是把五颗迷路的小星星，一颗一颗送回睡觉的地方。",
+      "shot": 1
+    },
+    {
+      "start": 46.175,
+      "end": 51.823,
+      "text": "月亮船飘呀飘，先停在了一片紫色的云朵海边。",
+      "shot": 2
+    },
+    {
+      "start": 52.283,
+      "end": 62.092,
+      "text": "一朵胖乎乎的小云朵闭着眼睛，粉粉的脸蛋红扑扑的，打了个大哈欠。",
+      "shot": 2
+    },
+    {
+      "start": 62.552,
+      "end": 71.879,
+      "text": "阿橘踮起脚尖，把第一颗小星星，轻轻放在了小云朵软软的头顶上。",
+      "shot": 2
+    },
+    {
+      "start": 72.339,
+      "end": 80.066,
+      "text": "暖黄的星光一下子裹住了它，小云朵变得像刚晒过太阳的大棉花糖。",
+      "shot": 2
+    },
+    {
+      "start": 80.576,
+      "end": 87.984,
+      "text": "晚安啦，小云朵，小星星陪着你，慢慢闭上眼，呼——",
+      "shot": 2
+    },
+    {
+      "start": 88.894,
+      "end": 96.216,
+      "text": "告别了小云朵，阿橘沿着弯弯的石头小路，来到绿绿的小山坡旁。",
+      "shot": 3
+    },
+    {
+      "start": 96.676,
+      "end": 104.886,
+      "text": "红蘑菇小屋的小烟囱冒着淡淡的白烟，圆圆的窗户亮着暖黄的光。",
+      "shot": 3
+    },
+    {
+      "start": 105.346,
+      "end": 113.074,
+      "text": "一只穿着浅紫色睡衣的小兔子，抱紧粉粉的软抱枕，站在门口直打盹。",
+      "shot": 3
+    },
+    {
+      "start": 113.534,
+      "end": 121.818,
+      "text": "阿橘把第二颗小星星放在石阶上，像一盏安心的小夜灯，挥手和小兔子道别。",
+      "shot": 3
+    },
+    {
+      "start": 122.328,
+      "end": 129.255,
+      "text": "晚安啦，小兔子，小星星陪着你，慢慢闭上眼，呼——",
+      "shot": 3
+    },
+    {
+      "start": 130.265,
+      "end": 139.508,
+      "text": "继续往前走呀，穿过开满小花的草地，来到了一片安静的月光荷塘。",
+      "shot": 4
+    },
+    {
+      "start": 140.018,
+      "end": 146.944,
+      "text": "弯弯的月亮倒映在水面上，几朵粉色的荷花苞也合拢花瓣睡着了。",
+      "shot": 4
+    },
+    {
+      "start": 147.454,
+      "end": 155.737,
+      "text": "大大的荷叶上坐着一只绿绿的小青蛙，眯起眼睛微笑着，一动也不想动。",
+      "shot": 4
+    },
+    {
+      "start": 156.247,
+      "end": 165.653,
+      "text": "阿橘轻轻跪在木桥边，放飞第三颗小星星，陪萤火虫一起照亮小小的荷塘。",
+      "shot": 4
+    },
+    {
+      "start": 166.213,
+      "end": 173.062,
+      "text": "晚安啦，小青蛙，小星星陪着你，慢慢闭上眼，呼——",
+      "shot": 4
+    },
+    {
+      "start": 174.172,
+      "end": 180.381,
+      "text": "再往森林深处走一点，有一棵长满青苔和小橡果的古老大树。",
+      "shot": 5
+    },
+    {
+      "start": 180.941,
+      "end": 188.747,
+      "text": "温暖的树洞里铺着软软的枕头，一只小刺猬围着米白色小围巾蜷在里面。",
+      "shot": 5
+    },
+    {
+      "start": 189.307,
+      "end": 198.314,
+      "text": "它盖着金黄色的落叶小被子，阿橘把第四颗小星星安安静静地放在了木台阶上。",
+      "shot": 5
+    },
+    {
+      "start": 198.924,
+      "end": 205.452,
+      "text": "晚安啦，小刺猬，小星星陪着你，慢慢闭上眼，呼——",
+      "shot": 5
+    },
+    {
+      "start": 206.712,
+      "end": 214.601,
+      "text": "现在，棕色邮差包里，只剩下最后一颗，最暖最温柔的小星星啦。",
+      "shot": 6
+    },
+    {
+      "start": 215.211,
+      "end": 223.419,
+      "text": "月亮船停在安静的屋顶上方，星河像亮晶晶的彩带一样铺满夜空。",
+      "shot": 6
+    },
+    {
+      "start": 224.029,
+      "end": 231.596,
+      "text": "阿橘捧着小星星，踮起脚尖，沿着金色月光桥，轻轻走向你的窗台。",
+      "shot": 6
+    },
+    {
+      "start": 232.456,
+      "end": 242.505,
+      "text": "窗帘被风轻轻吹起，阿橘悄悄走进房间，看见你盖着拼布小被子睡得正香。",
+      "shot": 7
+    },
+    {
+      "start": 243.165,
+      "end": 252.014,
+      "text": "床头柜上的小提灯亮着柔柔的光，阿橘把最后一颗小星星放进你的小枕头边。",
+      "shot": 7
+    },
+    {
+      "start": 252.724,
+      "end": 261.253,
+      "text": "你最喜欢的毛绒灰色小花猫花花，正乖乖贴在你的手边，暖暖地陪着你。",
+      "shot": 7
+    },
+    {
+      "start": 262.013,
+      "end": 271.342,
+      "text": "现在小脚丫暖暖的，小手轻轻松开，小肚子像小波浪一样慢慢一起一伏。",
+      "shot": 7
+    },
+    {
+      "start": 272.202,
+      "end": 282.249,
+      "text": "阿橘站在地毯上轻轻挥挥手，踮着脚走出房间，留下一屋子软软的月光。",
+      "shot": 7
+    },
+    {
+      "start": 283.509,
+      "end": 294.111,
+      "text": "看呀，花花已经安心睡着了，粉色的小肉垫软软的，小星星就在它脸颊边守护着。",
+      "shot": 8
+    },
+    {
+      "start": 295.671,
+      "end": 302.118,
+      "text": "晚安啦，花花，小星星陪着你，慢慢闭上眼，呼——",
+      "shot": 8
+    },
+    {
+      "start": 304.078,
+      "end": 308.366,
+      "text": "晚安啦，桃子妹妹，做个香香甜甜的好梦吧。",
+      "shot": 8
+    }
+  ],
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0.0,
+      "end": 45.82
+    },
+    {
+      "shot": 2,
+      "start": 45.82,
+      "end": 88.439
+    },
+    {
+      "shot": 3,
+      "start": 88.439,
+      "end": 129.76
+    },
+    {
+      "shot": 4,
+      "start": 129.76,
+      "end": 173.617
+    },
+    {
+      "shot": 5,
+      "start": 173.617,
+      "end": 206.082
+    },
+    {
+      "shot": 6,
+      "start": 206.082,
+      "end": 232.026
+    },
+    {
+      "shot": 7,
+      "start": 232.026,
+      "end": 282.879
+    },
+    {
+      "shot": 8,
+      "start": 282.879,
+      "end": 315.866
+    }
+  ],
+  "qc": {
+    "modelSize": "1b7",
+    "instructSupported": true,
+    "charsPerSecMin": 2.51,
+    "charsPerSecMax": 4.19,
+    "charsPerSecAvg": 3.33,
+    "maxRmsJumpDb": 5.24,
+    "maxF0JumpHz": 43.8,
+    "lines": [
+      {
+        "line": 0,
+        "seed": 5001,
+        "attempts": 1,
+        "gapAfterSec": 0.65,
+        "chars": 23,
+        "durSec": 7.802,
+        "charsPerSec": 2.95,
+        "rmsDb": -26.76,
+        "medianF0Hz": 222.2
+      },
+      {
+        "line": 1,
+        "seed": 6015,
+        "attempts": 2,
+        "gapAfterSec": 0.65,
+        "chars": 27,
+        "durSec": 7.729,
+        "charsPerSec": 3.49,
+        "rmsDb": -25.26,
+        "medianF0Hz": 247.4
+      },
+      {
+        "line": 2,
+        "seed": 5035,
+        "attempts": 1,
+        "gapAfterSec": 0.65,
+        "chars": 27,
+        "durSec": 8.118,
+        "charsPerSec": 3.33,
+        "rmsDb": -27.71,
+        "medianF0Hz": 233.0
+      },
+      {
+        "line": 3,
+        "seed": 5052,
+        "attempts": 1,
+        "gapAfterSec": 0.65,
+        "chars": 32,
+        "durSec": 9.967,
+        "charsPerSec": 3.21,
+        "rmsDb": -26.23,
+        "medianF0Hz": 212.4
+      },
+      {
+        "line": 4,
+        "seed": 6066,
+        "attempts": 2,
+        "gapAfterSec": 0.95,
+        "chars": 27,
+        "durSec": 7.809,
+        "charsPerSec": 3.46,
+        "rmsDb": -28.31,
+        "medianF0Hz": 224.3
+      },
+      {
+        "line": 5,
+        "seed": 5086,
+        "attempts": 1,
+        "gapAfterSec": 0.7,
+        "chars": 19,
+        "durSec": 5.408,
+        "charsPerSec": 3.51,
+        "rmsDb": -23.13,
+        "medianF0Hz": 237.6
+      },
+      {
+        "line": 6,
+        "seed": 5103,
+        "attempts": 1,
+        "gapAfterSec": 0.7,
+        "chars": 28,
+        "durSec": 9.569,
+        "charsPerSec": 2.93,
+        "rmsDb": -22.9,
+        "medianF0Hz": 212.4
+      },
+      {
+        "line": 7,
+        "seed": 5120,
+        "attempts": 1,
+        "gapAfterSec": 0.7,
+        "chars": 27,
+        "durSec": 9.087,
+        "charsPerSec": 2.97,
+        "rmsDb": -25.22,
+        "medianF0Hz": 212.4
+      },
+      {
+        "line": 8,
+        "seed": 5137,
+        "attempts": 1,
+        "gapAfterSec": 0.75,
+        "chars": 28,
+        "durSec": 7.487,
+        "charsPerSec": 3.74,
+        "rmsDb": -24.15,
+        "medianF0Hz": 214.3
+      },
+      {
+        "line": 9,
+        "seed": 5154,
+        "attempts": 1,
+        "gapAfterSec": 1.15,
+        "chars": 18,
+        "durSec": 7.168,
+        "charsPerSec": 2.51,
+        "rmsDb": -29.39,
+        "medianF0Hz": 258.1
+      },
+      {
+        "line": 10,
+        "seed": 5171,
+        "attempts": 1,
+        "gapAfterSec": 0.7,
+        "chars": 26,
+        "durSec": 7.082,
+        "charsPerSec": 3.67,
+        "rmsDb": -24.38,
+        "medianF0Hz": 218.2
+      },
+      {
+        "line": 11,
+        "seed": 5188,
+        "attempts": 1,
+        "gapAfterSec": 0.7,
+        "chars": 27,
+        "durSec": 7.969,
+        "charsPerSec": 3.39,
+        "rmsDb": -26.57,
+        "medianF0Hz": 212.4
+      },
+      {
+        "line": 12,
+        "seed": 7199,
+        "attempts": 3,
+        "gapAfterSec": 0.7,
+        "chars": 28,
+        "durSec": 7.489,
+        "charsPerSec": 3.74,
+        "rmsDb": -26.88,
+        "medianF0Hz": 233.0
+      },
+      {
+        "line": 13,
+        "seed": 7216,
+        "attempts": 3,
+        "gapAfterSec": 0.75,
+        "chars": 31,
+        "durSec": 8.044,
+        "charsPerSec": 3.85,
+        "rmsDb": -25.22,
+        "medianF0Hz": 233.0
+      },
+      {
+        "line": 14,
+        "seed": 6236,
+        "attempts": 2,
+        "gapAfterSec": 1.25,
+        "chars": 18,
+        "durSec": 6.687,
+        "charsPerSec": 2.69,
+        "rmsDb": -24.68,
+        "medianF0Hz": 252.6
+      },
+      {
+        "line": 15,
+        "seed": 6253,
+        "attempts": 2,
+        "gapAfterSec": 0.75,
+        "chars": 27,
+        "durSec": 9.003,
+        "charsPerSec": 3.0,
+        "rmsDb": -26.64,
+        "medianF0Hz": 222.2
+      },
+      {
+        "line": 16,
+        "seed": 5273,
+        "attempts": 1,
+        "gapAfterSec": 0.75,
+        "chars": 27,
+        "durSec": 6.686,
+        "charsPerSec": 4.04,
+        "rmsDb": -24.93,
+        "medianF0Hz": 263.7
+      },
+      {
+        "line": 17,
+        "seed": 5290,
+        "attempts": 1,
+        "gapAfterSec": 0.75,
+        "chars": 29,
+        "durSec": 8.043,
+        "charsPerSec": 3.61,
+        "rmsDb": -25.48,
+        "medianF0Hz": 242.4
+      },
+      {
+        "line": 18,
+        "seed": 5307,
+        "attempts": 1,
+        "gapAfterSec": 0.8,
+        "chars": 30,
+        "durSec": 9.166,
+        "charsPerSec": 3.27,
+        "rmsDb": -26.42,
+        "medianF0Hz": 220.2
+      },
+      {
+        "line": 19,
+        "seed": 7318,
+        "attempts": 3,
+        "gapAfterSec": 1.35,
+        "chars": 18,
+        "durSec": 6.609,
+        "charsPerSec": 2.72,
+        "rmsDb": -26.45,
+        "medianF0Hz": 237.6
+      },
+      {
+        "line": 20,
+        "seed": 6338,
+        "attempts": 2,
+        "gapAfterSec": 0.8,
+        "chars": 25,
+        "durSec": 5.969,
+        "charsPerSec": 4.19,
+        "rmsDb": -26.36,
+        "medianF0Hz": 235.3
+      },
+      {
+        "line": 21,
+        "seed": 5358,
+        "attempts": 1,
+        "gapAfterSec": 0.8,
+        "chars": 30,
+        "durSec": 7.566,
+        "charsPerSec": 3.96,
+        "rmsDb": -25.37,
+        "medianF0Hz": 216.2
+      },
+      {
+        "line": 22,
+        "seed": 5375,
+        "attempts": 1,
+        "gapAfterSec": 0.85,
+        "chars": 33,
+        "durSec": 8.766,
+        "charsPerSec": 3.76,
+        "rmsDb": -26.56,
+        "medianF0Hz": 258.1
+      },
+      {
+        "line": 23,
+        "seed": 5392,
+        "attempts": 1,
+        "gapAfterSec": 1.5,
+        "chars": 18,
+        "durSec": 6.288,
+        "charsPerSec": 2.86,
+        "rmsDb": -27.49,
+        "medianF0Hz": 260.9
+      },
+      {
+        "line": 24,
+        "seed": 8400,
+        "attempts": 4,
+        "gapAfterSec": 0.85,
+        "chars": 25,
+        "durSec": 7.649,
+        "charsPerSec": 3.27,
+        "rmsDb": -25.2,
+        "medianF0Hz": 230.8
+      },
+      {
+        "line": 25,
+        "seed": 5426,
+        "attempts": 1,
+        "gapAfterSec": 0.85,
+        "chars": 27,
+        "durSec": 7.968,
+        "charsPerSec": 3.39,
+        "rmsDb": -24.85,
+        "medianF0Hz": 220.2
+      },
+      {
+        "line": 26,
+        "seed": 5443,
+        "attempts": 1,
+        "gapAfterSec": 1.1,
+        "chars": 26,
+        "durSec": 7.327,
+        "charsPerSec": 3.55,
+        "rmsDb": -25.75,
+        "medianF0Hz": 218.2
+      },
+      {
+        "line": 27,
+        "seed": 5460,
+        "attempts": 1,
+        "gapAfterSec": 0.9,
+        "chars": 30,
+        "durSec": 9.809,
+        "charsPerSec": 3.06,
+        "rmsDb": -27.68,
+        "medianF0Hz": 228.6
+      },
+      {
+        "line": 28,
+        "seed": 5477,
+        "attempts": 1,
+        "gapAfterSec": 0.95,
+        "chars": 32,
+        "durSec": 8.609,
+        "charsPerSec": 3.72,
+        "rmsDb": -25.95,
+        "medianF0Hz": 233.0
+      },
+      {
+        "line": 29,
+        "seed": 5494,
+        "attempts": 1,
+        "gapAfterSec": 1.0,
+        "chars": 29,
+        "durSec": 8.288,
+        "charsPerSec": 3.5,
+        "rmsDb": -23.72,
+        "medianF0Hz": 224.3
+      },
+      {
+        "line": 30,
+        "seed": 5511,
+        "attempts": 1,
+        "gapAfterSec": 1.1,
+        "chars": 29,
+        "durSec": 9.089,
+        "charsPerSec": 3.19,
+        "rmsDb": -25.1,
+        "medianF0Hz": 220.2
+      },
+      {
+        "line": 31,
+        "seed": 9516,
+        "attempts": 5,
+        "gapAfterSec": 1.5,
+        "chars": 29,
+        "durSec": 9.807,
+        "charsPerSec": 2.96,
+        "rmsDb": -26.85,
+        "medianF0Hz": 208.7
+      },
+      {
+        "line": 32,
+        "seed": 7539,
+        "attempts": 3,
+        "gapAfterSec": 1.8,
+        "chars": 32,
+        "durSec": 10.362,
+        "charsPerSec": 3.09,
+        "rmsDb": -26.64,
+        "medianF0Hz": 230.8
+      },
+      {
+        "line": 33,
+        "seed": 6559,
+        "attempts": 2,
+        "gapAfterSec": 2.2,
+        "chars": 17,
+        "durSec": 6.207,
+        "charsPerSec": 2.74,
+        "rmsDb": -26.75,
+        "medianF0Hz": 252.6
+      },
+      {
+        "line": 34,
+        "seed": 9567,
+        "attempts": 5,
+        "gapAfterSec": 0.0,
+        "chars": 17,
+        "durSec": 4.288,
+        "charsPerSec": 3.96,
+        "rmsDb": -26.13,
+        "medianF0Hz": 263.7
+      }
+    ]
+  }
+}

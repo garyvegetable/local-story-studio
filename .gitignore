@@ -15,12 +15,22 @@ assets/b-audio-library/audio/
 assets/b6/studio/reference/
 assets/b6/studio/sound/
 
-# Project scratch / duplicated media intermediates (keep final MP4s, PNGs, scripts, JSON & CREDITS.md)
+# Experimental / superseded pilot scratch folders (kept locally, not tracked)
+projects/aju-sleep-v2-qwen3/
+projects/aju-v3-pilot/
+projects/huahua-b6-pilot/
+projects/star-postman-bedtime/
+
+# Project scratch / large 5-min renders & reproducible audio intermediates
 projects/*/silent*.mp4
 projects/*/mixed*.wav
 projects/*/narration.wav
 projects/*/narration.m4a
 projects/*/tts_lines/
+projects/*/tts_qwen3/
+projects/*/tts_t80/
+projects/*/pilot_*/
+projects/*/qc_frames/
 projects/*/audio/audio/
 projects/*/audio/*.mp3
 projects/*/audio/*.wav
@@ -28,3 +38,17 @@ projects/*/audio/*.ogg
 projects/*/audio/*.flac
 projects/*/audio/evidence/
 projects/*/audio/licenses/
+projects/star-postman-5min/taozi_huahua_bedtime_*.mp4
+
+# HuaHua Studio: ignore debug intermediates, silent tracks & 5-min full MP4 (keep 6MB Phase 3 demo + engine + asset pack + episode JSON/QC)
+projects/huahua-studio/debug_*.png
+projects/huahua-studio/diag_*.png
+projects/huahua-studio/phase2_audio.wav
+projects/huahua-studio/huahua_v1_*.mp4
+projects/huahua-studio/huahua_phase2_*.mp4
+projects/huahua-studio/huahua_phase3_1core_bench.mp4
+projects/huahua-studio/episodes/*/*.mp4
+projects/huahua-studio/episodes/*/*.wav
+projects/huahua-studio/episodes/*/tts_qwen3/
+projects/huahua-studio/episodes/*/tts_t80/
+projects/huahua-studio/episodes/*/timings_raw.json
