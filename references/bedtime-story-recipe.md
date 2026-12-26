@@ -77,6 +77,7 @@
 ---
 
 ## 5. 可直接复用的脚本与流程
+- **本地零 API 绘本底图生成（已实测闭环）**：`scripts/mflux-plates.py` + `uv tool install mflux`（`flux2-klein-4b-mflux-q4`，磁盘 `4.62 GB`，Apple M5 16GB 峰值 MLX 内存 `4.55 GB`、`0 swaps`，`1344×752` 4 步约 `48–61s/张`；支持单/双角色多参考图锁定，注意提示词里对关键单件物品写 `only one single ...` 防重复生成，且 `FLUX.2` 不支持 `--negative-prompt`）。示例配置见 `projects/star-postman-5min/plates_mflux.json`。
 - `scripts/qwen3-tts-narrate.py`（支持 `--model` / `--trim-db` / `--cps-min` / `--cps-max` / `--max-retries` / 逐句独立种子与连续性 `qc` 报告）
 - `apply_cal_t80.py` 参考逻辑（本地私人项目内实现）：对每条 `tts_qwen3/line_XX.wav` 施加上述 `atempo=0.80` + 暖毡 EQ 滤镜，按渐增留白曲线拼接 `48kHz` `narration.wav`，并按实际时长比例重算 `words.json` / `captions.json` / `shots` / `rms.json`
 - 渲染与混音：`@napi-rs/canvas` `24fps` 2.5D 绘本动效 + 最后 `95s` 渐变暗灯 + 无字幕收尾；FFmpeg `10s acrossfade` 拼接钢琴曲 + 立体声 `ylmir-rain` + `-18.5 LUFS` 哄睡响度

@@ -12,8 +12,13 @@ description: "零 API 成本、中文优先的本地动画与绘本视频工坊�
 | 路线 | 入口模块 | 依赖栈 | 适用场景 |
 | :--- | :--- | :--- | :--- |
 | **① 阿橘矢量骨骼引擎** | `assets/ip/a_ju.mjs` + `projects/aju-sleep-v2/` | Node 22 + `@napi-rs/canvas` + FFmpeg | 知识科普、心理、商业、快节奏口播日更 |
-| **② 绘本插画电影流** | `projects/star-postman-5min/render_5min.mjs` + `apply_cal_t80.py` + `mix_5min.mjs` | Node 22 + Python 3.12 + FFmpeg | 高审美静态绘本、睡前故事、情绪短片 |
+| **② 绘本插画电影流** | `scripts/mflux-plates.py` + `projects/star-postman-5min/render_5min.mjs` + `apply_cal_t80.py` + `mix_5min.mjs` | `mflux` (`uv tool`) + Node 22 + Python 3.12 + FFmpeg | 高审美静态绘本、睡前故事、情绪短片（**已实现 100% 本地生图闭环**） |
 | **③ 花花 2D 水彩骨骼 + 程序化场景引擎** | `projects/huahua-studio/story_runner.py` + `engine/` + `characters/huahua/` | Python 3.12 + NumPy/SciPy/Pillow/`resvg-py` + FFmpeg | 带真实中文 8 口型、肢体表演与可复用多场景的系列 IP 动画 |
+
+### 路线 ②（绘本插画电影流 · 本机 `mflux` 全离线生图）
+- **安装**：`uv tool install mflux`（命令位于 `~/.local/bin/mflux-generate-flux2` / `mflux-generate-flux2-edit`），模型 `mflux-community/flux2-klein-4b-mflux-q4`（磁盘约 `4.62 GB`，Apple M5 16GB 实测峰值 MLX 内存 **`4.55 GB`、`0 swaps`**，单张 `1344×752` 4 步耗时 `48–61s`）。
+- **零外部图闭环**：新角色先用 `mode: "t2i"`（`mflux-generate-flux2`）本机文生定妆照，再用 `mode: "edit"`（`mflux-generate-flux2-edit --image-paths ...`）批量出多场景/双角色一致绘本底图。
+- **批量运行**：`.venv/bin/python scripts/mflux-plates.py projects/star-postman-5min/plates_mflux.json --skip-existing --sheet plates_contact.png`（需在可访问 Metal GPU 的非沙盒环境运行；`FLUX.2` 禁止传 `--negative-prompt`，宽高保持 `16` 的倍数如 `1344×752`）。
 
 ### 路线 ③（花花水彩引擎）核心工作流
 1. **固定角色资产包**：`projects/huahua-studio/characters/huahua/manifest.json`（64 张分层 RGBA，站姿分体 `0.00px` 肚子牵连、趴卧预变形锁脸 `0.17px`、3/4 真转头、蜷睡呼吸）。

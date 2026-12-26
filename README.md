@@ -12,7 +12,7 @@
 | 路线 | 代表作品 / 目录 | 渲染架构 | 最适合的场景 | 关键亮点 |
 | :--- | :--- | :--- | :--- | :--- |
 | **① 阿橘矢量骨骼引擎** | [`assets/ip/a_ju.mjs`](assets/ip/a_ju.mjs)<br>[`projects/aju-sleep-v2/`](projects/aju-sleep-v2/) | Node `@napi-rs/canvas` (Skia 2D) | 知识科普、职场心理、商业解说、高频日更 | 纯代码矢量角色零漂移、7 表情 + 5 站姿、真实词级逐字金色高亮、`-16.4 LUFS` 侧链闪避 |
-| **② 绘本插画电影流** | [`projects/star-postman-5min/`](projects/star-postman-5min/) | 16:9 绘本底图 + `@napi-rs/canvas` 2.5D 动效 | 高审美儿童绘本、情绪短片、极简催眠视频 | 柔和 Ken Burns 运镜、星尘/萤火虫、最后 95s 渐变暗灯、无字幕睡前尾声 |
+| **② 绘本插画电影流** | [`projects/star-postman-5min/`](projects/star-postman-5min/)<br>[`scripts/mflux-plates.py`](scripts/mflux-plates.py) | 本机 `mflux` (`FLUX.2 Klein 4B Q4`) 生图 + `@napi-rs/canvas` 2.5D 动效 | 高审美儿童绘本、睡前故事、情绪短片 | **100% 本地离线生图**（16GB M5 峰值仅 `4.55 GB` MLX 内存、单张 `1344×752` 约 `50s`）、多参考图跨场景锁角、Ken Burns 运镜、最后 95s 渐变暗灯 |
 | **③ 花花 2D 水彩骨骼 + 程序化场景引擎** | [`projects/huahua-studio/`](projects/huahua-studio/) | Python 2D ARAP 网格变形 + `resvg_py` 程序化水彩场景 | 带真实中文口型、肢体表演、多场景复用的系列 IP 动画 | 64 件分层水彩资产包（`0.00px` 肚子牵连、`0.17px` 趴卧锁脸）、8 口型中文强制对齐、4 套参数化水彩背景 + 可复用故事配角、`story_runner.py` 6 秒极速预览 & 多核并行渲染 |
 
 ---
@@ -58,7 +58,11 @@ npm install --omit=dev
 python3.12 -m venv .venv
 .venv/bin/pip install pillow numpy scipy resvg-py edge-tts
 
-# 3. 可选：拉取 890 个离线 CC0/CC-BY 音效与 BGM（约 248 MB）
+# 3. 安装路线 ② 本机离线生图引擎 mflux（Apple Silicon MLX，首次运行自动拉取 ~4.62 GB Q4 权重）
+brew install uv
+uv tool install mflux
+
+# 4. 可选：拉取 890 个离线 CC0/CC-BY 音效与 BGM（约 248 MB）
 chmod +x scripts/fetch-audio-library.sh
 ./scripts/fetch-audio-library.sh
 ```
@@ -66,6 +70,15 @@ chmod +x scripts/fetch-audio-library.sh
 ### 按路线一键试跑
 
 ```bash
+# 路线 ① · 阿橘 IP 科普解说（100% 纯代码矢量）
+node scripts/edge-tts-narrate.mjs projects/aju-sleep-v2/script.json projects/aju-sleep-v2
+node projects/aju-sleep-v2/render_aju_v2.mjs
+node projects/aju-sleep-v2/mix_v2_ducked.mjs
+
+# 路线 ② · 绘本插画电影流（本机 mflux FLUX.2 Klein 4B Q4 生图 → 2.5D 运镜混音）
+.venv/bin/python scripts/mflux-plates.py projects/star-postman-5min/plates_mflux.json --dry-run
+.venv/bin/python scripts/mflux-plates.py projects/star-postman-5min/plates_mflux.json --skip-existing --sheet plates_contact.png
+
 # 路线 ③ · 花花 2D 水彩骨骼动画（先 4 秒预览分镜，再 4–6 核并行渲染 1080p）
 .venv/bin/python projects/huahua-studio/test_character_pack.py
 .venv/bin/python projects/huahua-studio/test_phase3_engine.py
@@ -73,11 +86,6 @@ chmod +x scripts/fetch-audio-library.sh
   projects/huahua-studio/stories/phase3_demo.json \
   --preview projects/huahua-studio/phase3_preview.png \
   --output projects/huahua-studio/huahua_phase3_demo_1080p.mp4 --workers 4
-
-# 路线 ① · 阿橘 IP 科普解说
-node scripts/edge-tts-narrate.mjs projects/aju-sleep-v2/script.json projects/aju-sleep-v2
-node projects/aju-sleep-v2/render_aju_v2.mjs
-node projects/aju-sleep-v2/mix_v2_ducked.mjs
 ```
 
 > 离线配音与睡前黄金暖声配方（`Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit` `serena` + `atempo=0.80` 暖毡 EQ + `ForcedAligner`）详见 [`SKILL.md`](SKILL.md) 与 [`references/bedtime-story-recipe.md`](references/bedtime-story-recipe.md)。

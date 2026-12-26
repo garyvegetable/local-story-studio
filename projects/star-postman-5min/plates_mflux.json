@@ -1,0 +1,60 @@
+{
+  "title": "晚安，桃子妹妹和花花（mflux FLUX.2 Klein 4B 本地零API 8图绘本模板）",
+  "model": "flux2-klein-4b",
+  "quantize": 4,
+  "steps": 4,
+  "width": 1344,
+  "height": 752,
+  "metadata": true,
+  "out_dir": "plates_mflux",
+  "style_prefix": "Children's picture-book illustration, soft watercolor and colored-pencil texture, warm night lighting, tender bedtime atmosphere.",
+  "style_suffix": "16:9 storybook plate, rich paper grain, cozy cinematic composition, no text, no watermark.",
+  "refs": [
+    "../huahua-studio/characters/huahua/assets/pose_sleeping.png",
+    "../huahua-studio/characters/huahua/assets/head_front.png"
+  ],
+  "plates": [
+    {
+      "id": "plate_01_bedroom_depart",
+      "output": "plate_01_bedroom_depart.png",
+      "seed": 42,
+      "prompt": "Keep the exact same fluffy silver-gray striped tabby kitten from the reference images: soft gray mackerel stripes, white muzzle and cream belly, pink nose, dark espresso outline. New bedroom scene, do not copy the reference backgrounds: the kitten stands gently beside a wooden bed with a patchwork quilt and plump pillow, looking up toward an arched moonlit window with sheer curtains and four tiny stars twinkling outside, warm bedside brass lantern glow."
+    },
+    {
+      "id": "plate_02_cloud_sea",
+      "output": "plate_02_cloud_sea.png",
+      "seed": 43,
+      "prompt": "Keep the exact same fluffy silver-gray striped tabby kitten from the reference images. New scene: the kitten sails in a cozy small wooden crescent boat with a tiny hanging bow lantern across a dreamy lavender-and-cream watercolor cloud sea, reaching out a paw to place only one single glowing golden star gently onto the head of a plump sleepy little cloud with closed eyes and rosy cheeks, giant warm cream moon in twilight sky."
+    },
+    {
+      "id": "plate_03_bunny_cottage",
+      "output": "plate_03_bunny_cottage.png",
+      "seed": 44,
+      "prompt": "Keep the exact same fluffy silver-gray striped tabby kitten from the reference images. New scene: in a tranquil moonlit garden beside lush dark-teal watercolor trees, a sleepy white bunny in soft lavender pajamas sits on the stone doorstep of a cozy mushroom-roof cottage with a glowing round window, hugging a pink pillow; the gray tabby kitten gently places only one single glowing star beside the doorstep like a warm nightlight."
+    },
+    {
+      "id": "plate_04_lotus_pond",
+      "output": "plate_04_lotus_pond.png",
+      "seed": 45,
+      "prompt": "Keep the exact same fluffy silver-gray striped tabby kitten from the reference images. New scene: the kitten stands on a mossy wooden bank under draping weeping willow branches at the edge of a quiet moonlit lotus pond, releasing only one single glowing golden star to float above a smiling little green frog sitting peacefully on a large lily pad beside closed pink lotus buds, fireflies and shimmering moon reflections on deep teal water."
+    },
+    {
+      "id": "plate_05_star_river_home",
+      "output": "plate_05_star_river_home.png",
+      "seed": 46,
+      "prompt": "Keep the exact same fluffy silver-gray striped tabby kitten from the reference images. New scene: the kitten rides home in the small wooden crescent moon boat gliding along a luminous starry Milky Way cloud river, gently holding only one single warm golden star close to its chest, soft glowing stardust trail and peaceful moonlit rooftops in the distance."
+    },
+    {
+      "id": "plate_06_bedroom_return",
+      "output": "plate_06_bedroom_return.png",
+      "seed": 47,
+      "prompt": "Keep the exact same fluffy silver-gray striped tabby kitten from the reference images. New bedroom scene: moonlight streams through an arched window with softly billowing sheer white curtains; the gray tabby kitten stands beside a cozy wooden bed and gently places only one single warm glowing star onto the corner of a plump cream pillow next to a folded patchwork quilt, soft warm bedside lamp glow."
+    },
+    {
+      "id": "plate_07_snuggle_sleep",
+      "output": "plate_07_snuggle_sleep.png",
+      "seed": 48,
+      "prompt": "Keep the exact same fluffy silver-gray striped tabby kitten from the reference images. New intimate close-up bedroom scene: the gray tabby kitten is curled up fast asleep on a soft quilted bed right against a plump cream pillow, eyes peacefully closed with a gentle smile and soft pink paw pads tucked in, only one single warm glowing little star resting quietly beside its cheek, dim hushed twilight lullaby lighting."
+    }
+  ]
+}
